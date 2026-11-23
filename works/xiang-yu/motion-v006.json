@@ -1,0 +1,18 @@
+{
+  "version": 6,
+  "baseEdit": "motion-v005.json",
+  "approvedShelter": {
+    "asset": "rain-shelter-canopy-v006.png",
+    "sha256": "e6a697c5b8a37e73ec8a64da9a6a682c533c46aac15b67cc0a41f74cbd855593",
+    "mask": "shelter-rain-mask-v006.svg",
+    "maskSha256": "f21e9d197d36d5a52db51aa74c257115ad1201380c1b4c573ad1114b54ba7721",
+    "userDecision": "采用当前修正披风并用于 MV（推荐）",
+    "date": "2026-11-08"
+  },
+  "shotOverrides": {
+    "shelter-two": {"asset": "rain-shelter-canopy-v006.png"}
+  },
+  "weatherMasks": {
+    "shelter-two": "shelter-rain-mask-v006.svg"
+  }
+}

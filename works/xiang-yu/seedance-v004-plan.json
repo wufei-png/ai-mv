@@ -1,0 +1,319 @@
+{
+  "version": 1,
+  "project": "xiang-yu",
+  "asOf": "2026-11-08",
+  "status": "planning_and_keyframe_review",
+  "provider": "Volcengine Ark",
+  "modelId": "doubao-seedance-2-0-260128",
+  "consoleUrl": "https://console.volcengine.com/ark/region:cn-beijing/experience/gen_video?model=doubao-seedance-2-0-260128",
+  "output": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "ratio": "16:9",
+    "sound": false,
+    "inputVideoSeconds": 0,
+    "assumption": "first-frame image only; no reference video"
+  },
+  "price": {
+    "sourceUrl": "https://docs.volcengine.com/docs/ark/model-pricing?lang=zh",
+    "yuanPerMillionTokens": 51,
+    "formula": "(input_video_seconds + output_seconds) * output_width * output_height * output_fps / 1024 * yuan_per_million_tokens / 1000000",
+    "yuanPerSecondEstimate": "2.478600",
+    "consoleQuoteForOne4SecondTaskYuan": "9.914",
+    "consoleQuoteInputState": "no prompt or reference uploaded; actual submission quote must be rechecked"
+  },
+  "assumedBalanceYuan": "75",
+  "assumedBalanceSource": "user statement; not verified in account during this review",
+  "scenarios": {
+    "firstThreeFourSecondsEach": {
+      "jobs": 3,
+      "outputSeconds": 12,
+      "estimatedYuan": "29.743200",
+      "notes": "4s hair clip leaves approximately 1.25s of its current 5.25s shot to cover without stretching the motion."
+    },
+    "firstThreeHairSixSeconds": {
+      "jobs": 3,
+      "outputSeconds": 14,
+      "estimatedYuan": "34.700400",
+      "notes": "6s hair clip can cover its current shot before transition overlaps; farewell is trimmed and bow requires edit timing review."
+    },
+    "fourteenActionsFourSecondsEach": {
+      "jobs": 14,
+      "outputSeconds": 56,
+      "estimatedYuan": "138.801600",
+      "notes": "scope is the 14 listed action types; clips longer than 4s need editing or holds; no retries or video-reference input."
+    },
+    "fourteenActionsCoverCurrentShotLengths": {
+      "jobs": 14,
+      "outputSeconds": 79,
+      "estimatedYuan": "195.809400",
+      "notes": "min 4 seconds per clip; rounded upward per shot, ignores transition overlap, repeated-motif variation and retries."
+    },
+    "allCurrentShotsOnePerShot": {
+      "jobs": 57,
+      "outputSeconds": 297,
+      "notes": "illustrative full generative replacement; 57 shots, rounded up to seconds and at least 4s each, no reuse, transitions or retries.",
+      "estimatedYuan": "736.144200"
+    }
+  },
+  "entries": [
+    {
+      "number": 1,
+      "shotId": "spring-creek",
+      "title": "溪边洗布",
+      "startSeconds": 24.21,
+      "nextShotSeconds": 29.55,
+      "timelineSeconds": 5.34,
+      "candidateFrame": "assets/xiang-yu/spring-washing-v001.png",
+      "sha256": "7aff38c6888d9e6ab1c545bbf884a40cd67790bdea92beceea603cd953a4a2a4",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "motionIntent": "让布和双手缓慢动作，水面自然起纹。",
+      "scope": "cost_scenario",
+      "frameUseReview": "not_submitted_for_generation",
+      "costScenarioOutputSeconds": 6
+    },
+    {
+      "number": 2,
+      "shotId": "spring-hands",
+      "title": "溪边拭手",
+      "startSeconds": 39.6,
+      "nextShotSeconds": 43.84,
+      "timelineSeconds": 4.24,
+      "candidateFrame": "assets/xiang-yu/spring-mud-v001.png",
+      "sha256": "db6c15126da9fa5fe72b4af54165d7a31568a6bfa8faeaa617f07bb970886aaf",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "motionIntent": "沿现有接触关系轻拭手指，不增加手指。",
+      "scope": "cost_scenario",
+      "frameUseReview": "not_submitted_for_generation",
+      "costScenarioOutputSeconds": 5
+    },
+    {
+      "number": 3,
+      "shotId": "mending",
+      "title": "帐中缝补",
+      "startSeconds": 54.84,
+      "nextShotSeconds": 60.87,
+      "timelineSeconds": 6.03,
+      "candidateFrame": "assets/xiang-yu/mending-v001.png",
+      "sha256": "d3c7fa8bec66918a939437a720b5b55f75916fdd8d61ade16cdfc4b810b2dd6c",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "motionIntent": "虞姬小幅缝补，项羽稳住长枪。",
+      "scope": "cost_scenario",
+      "frameUseReview": "not_submitted_for_generation",
+      "costScenarioOutputSeconds": 7
+    },
+    {
+      "number": 4,
+      "shotId": "concern",
+      "title": "查看肩伤",
+      "startSeconds": 60.87,
+      "nextShotSeconds": 67.88,
+      "timelineSeconds": 7.01,
+      "candidateFrame": "assets/xiang-yu/concern-v001.png",
+      "sha256": "6426fa8c1730e9eb5ba6660db628a8ec0187eac469561e6d222dabadad1adfd1",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "motionIntent": "虞姬沿甲面伤痕轻触，人物神情保持克制。",
+      "scope": "cost_scenario",
+      "frameUseReview": "not_submitted_for_generation",
+      "costScenarioOutputSeconds": 8
+    },
+    {
+      "number": 5,
+      "shotId": "refrain-one-farewell",
+      "title": "执绸相别",
+      "startSeconds": 75.33,
+      "nextShotSeconds": 78.1,
+      "timelineSeconds": 2.77,
+      "candidateFrame": "assets/xiang-yu/quality-v004-samples/farewell-candidate-v004.png",
+      "sha256": "9042c109267c08d0eaa5e805d516487599a273de8ad12a02a06eda3fe601db26",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "motionIntent": "两人由垂眼缓缓抬眼相望，维持两手与同一红绸接触。",
+      "scope": "first_batch",
+      "frameUseReview": "pending_for_first_batch",
+      "costScenarioOutputSeconds": 4
+    },
+    {
+      "number": 6,
+      "shotId": "shelter-one",
+      "title": "雨中庇护",
+      "startSeconds": 93.9,
+      "nextShotSeconds": 96.6,
+      "timelineSeconds": 2.7,
+      "candidateFrame": "assets/xiang-yu/rain-shelter-v001.png",
+      "sha256": "7de47585836bc911c44fa0ef6a4df1757b117f8421fde56942f96e68a3ab56a8",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "motionIntent": "保持已撑起的披风，风雨中微微收拢。",
+      "scope": "cost_scenario",
+      "frameUseReview": "not_submitted_for_generation",
+      "costScenarioOutputSeconds": 4
+    },
+    {
+      "number": 7,
+      "shotId": "bind-hair",
+      "title": "营帐束发",
+      "startSeconds": 136.23,
+      "nextShotSeconds": 141.48,
+      "timelineSeconds": 5.25,
+      "candidateFrame": "assets/xiang-yu/hair-binding-v001.png",
+      "sha256": "48a34b7d2c93c29c2d10525851896a82fcdac6a9141dd9ec93c76a02400495a2",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "motionIntent": "两手顺着当前姿态轻拉并固定红绳，项羽保持安静。",
+      "scope": "first_batch",
+      "frameUseReview": "pending_for_first_batch",
+      "costScenarioOutputSeconds": 6
+    },
+    {
+      "number": 8,
+      "shotId": "turn-away",
+      "title": "含泪侧目",
+      "startSeconds": 151.53,
+      "nextShotSeconds": 157.56,
+      "timelineSeconds": 6.03,
+      "candidateFrame": "assets/xiang-yu/warrior-tear-v001.png",
+      "sha256": "653889aea138cf188583709c7cf322f471762f58c8791ea8f4606de25aa6725a",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "motionIntent": "在现有侧脸上轻微垂眼，避免大幅转身。",
+      "scope": "cost_scenario",
+      "frameUseReview": "not_submitted_for_generation",
+      "costScenarioOutputSeconds": 7
+    },
+    {
+      "number": 9,
+      "shotId": "morning-ride",
+      "title": "晨雾骑行",
+      "startSeconds": 157.56,
+      "nextShotSeconds": 162.84,
+      "timelineSeconds": 5.28,
+      "candidateFrame": "assets/xiang-yu/riding-mist-v001.png",
+      "sha256": "f24d5ed09aa33cde62e59a8b6c0cd65067adeb304544f75d99ecb6d19cd64d84",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "motionIntent": "人马姿态连贯，缓慢前行。",
+      "scope": "cost_scenario",
+      "frameUseReview": "not_submitted_for_generation",
+      "costScenarioOutputSeconds": 6
+    },
+    {
+      "number": 10,
+      "shotId": "willow-farewell",
+      "title": "折柳赠别",
+      "startSeconds": 162.84,
+      "nextShotSeconds": 166.86,
+      "timelineSeconds": 4.02,
+      "candidateFrame": "assets/xiang-yu/willow-v001.png",
+      "sha256": "c655b24e305f225929cf72e9ffb472f1b2d0f7a98f97276766f80a61369db09d",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "motionIntent": "沿现有接触位置将柳枝轻轻安放在甲带处。",
+      "scope": "cost_scenario",
+      "frameUseReview": "not_submitted_for_generation",
+      "costScenarioOutputSeconds": 5
+    },
+    {
+      "number": 11,
+      "shotId": "snow-hairpin",
+      "title": "雪夜插簪",
+      "startSeconds": 172.89,
+      "nextShotSeconds": 181.89,
+      "timelineSeconds": 9.0,
+      "candidateFrame": "assets/xiang-yu/snow-hairpin-v001.png",
+      "sha256": "d7c43180685b6233db1a49d2887b7caeaa3bf7028aa74bd0209106b68d7ec111",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "motionIntent": "沿当前发簪位置缓慢调整，人物与手部保持稳定。",
+      "scope": "cost_scenario",
+      "frameUseReview": "not_submitted_for_generation",
+      "costScenarioOutputSeconds": 9
+    },
+    {
+      "number": 12,
+      "shotId": "refrain-two-camp",
+      "title": "营帐低头",
+      "startSeconds": 184.6,
+      "nextShotSeconds": 187.29,
+      "timelineSeconds": 2.69,
+      "candidateFrame": "assets/xiang-yu/quality-v004-candidates/camp-bow-keyframe-v004.png",
+      "sha256": "5655d90edfeaec6857dbbc79bdb6ad7137a2f1b64285de4f46f8fcbe5bfe2bf1",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "motionIntent": "两人缓慢低头，停留，不立即抬起。",
+      "scope": "first_batch",
+      "frameUseReview": "approved",
+      "costScenarioOutputSeconds": 4
+    },
+    {
+      "number": 13,
+      "shotId": "refrain-two-ribbon",
+      "title": "红绸双手近景",
+      "startSeconds": 190.0,
+      "nextShotSeconds": 192.57,
+      "timelineSeconds": 2.57,
+      "candidateFrame": "assets/xiang-yu/ribbon-hands-v003.png",
+      "sha256": "96eac863cba5abc0141b667360680d3f6c7033ec50f1f6ed31a344780a7217c9",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "motionIntent": "保持两手握同一红绸，布料轻缓松弛。",
+      "scope": "cost_scenario",
+      "frameUseReview": "not_submitted_for_generation",
+      "costScenarioOutputSeconds": 4
+    },
+    {
+      "number": 14,
+      "shotId": "shelter-two",
+      "title": "雨中披风近景",
+      "startSeconds": 205.8,
+      "nextShotSeconds": 208.62,
+      "timelineSeconds": 2.82,
+      "candidateFrame": "assets/xiang-yu/rain-cloak-detail-v003.png",
+      "sha256": "d10afdb9207f1948fb685a2f959a3681e90f68512534a43dbd549a324f2e9eac",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "motionIntent": "保持两只手和披风关系，雨水和布料轻动。",
+      "scope": "cost_scenario",
+      "frameUseReview": "not_submitted_for_generation",
+      "costScenarioOutputSeconds": 4
+    }
+  ],
+  "statusNotes": [
+    "No generation, upload, or billing has been performed.",
+    "The second bow currently has 2.69s until the next shot; preserve its held pose through a later edit, not by speeding the 4s video.",
+    "Approved images are not proof of AI motion quality."
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "version": 15,
+  "baseComposition": "XiangYuMotionV014",
+  "status": "local-review-pending",
+  "title": {
+    "source": ".local/xiang-yu/publication-v007/cover-v007-no-scar.jpg",
+    "sha256": "c86d8960989cf456ed13cd0cbff4a69463d4bcd0468cb1da414010aef0681f7d",
+    "coverCrop": {"x": 575, "y": 620, "width": 450, "height": 230},
+    "method": "filtered cover pixels revealed along hand-traced strokes",
+    "oldTopLeftTitle": false
+  },
+  "seedanceMarkers": "preserved",
+  "seedanceUse": "local experience draft; public distribution requires clarification or replacement"
+}

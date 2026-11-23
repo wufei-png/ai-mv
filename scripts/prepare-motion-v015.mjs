@@ -1,0 +1,20 @@
+import {execFileSync} from 'node:child_process';
+import {createHash} from 'node:crypto';
+import {copyFileSync, existsSync, mkdirSync, readFileSync} from 'node:fs';
+import {dirname, join, resolve} from 'node:path';
+import {fileURLToPath} from 'node:url';
+
+const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
+const name = 'cover-v007-no-scar.jpg';
+const expected = 'c86d8960989cf456ed13cd0cbff4a69463d4bcd0468cb1da414010aef0681f7d';
+const source = join(root, '.local/xiang-yu/publication-v007', name);
+const dir = join(root, 'engines/remotion/public/runtime/title-v015');
+const target = join(dir, name);
+const digest = (file) => createHash('sha256').update(readFileSync(file)).digest('hex');
+if (!existsSync(source) || digest(source) !== expected) throw new Error('Missing or changed approved cover.');
+execFileSync(process.execPath, [join(root, 'scripts/prepare-motion-v011.mjs')], {stdio: 'inherit'});
+mkdirSync(dir, {recursive: true});
+if (existsSync(target) && digest(target) !== expected) throw new Error('Existing V015 title source differs.');
+if (!existsSync(target)) copyFileSync(source, target);
+if (digest(target) !== expected) throw new Error('Copied V015 title source differs.');
+console.log('V015 prepared: approved cover and V014 inputs; Seedance labels retained.');

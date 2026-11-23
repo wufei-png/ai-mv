@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "model": "hum-ma/Wan2.2-TI2V-5B-Turbo-GGUF/Wan2_2-TI2V-5B-Turbo-Q4_K_S.gguf",
+  "runtime": "stable-diffusion.cpp 77b72a2efed78f55de26892c7e909cee001e8b83, Metal",
+  "decoder": "madebyollin/taehv taew2_2.safetensors",
+  "width": 832,
+  "height": 480,
+  "fps": 24,
+  "frames": 97,
+  "steps": 4,
+  "cfgScale": 1,
+  "flowShift": 3,
+  "negativePrompt": "morphing, visual corruption, flicker, extra hands, deformed faces, duplicate people, text, blur",
+  "clips": [
+    {
+      "shotId": "spring-creek",
+      "file": "wan-spring-v001.mp4",
+      "source": "spring-washing-v001.png",
+      "seed": 4242,
+      "trim": {"frames": 48, "file": "wan-spring-short-v001.mp4"},
+      "prompt": "A gentle pixel art animation. The woman slowly washes a cloth in the stream, moving her hands slightly while keeping her face, hair, costume and the entire scene stable. Soft natural water ripples. Fixed camera, consistent 16-bit pixel art."
+    },
+    {
+      "shotId": "mending",
+      "file": "wan-mending-v001.mp4",
+      "source": "mending-v001.png",
+      "seed": 4243,
+      "postProcess": {"file": "wan-mending-stable-v001.mp4", "filter": "deflicker=s=16:m=am,tmix=frames=3:weights='1 2 1'"},
+      "prompt": "A gentle 16-bit pixel art animation. The woman carefully sews the dark cloth in her lap with small, believable hand movements. The seated warrior moves his hand slightly along the spear and watches her. The lamplight flickers softly. Fixed camera; preserve both faces, clothing and the tent."
+    },
+    {
+      "shotId": "bind-hair",
+      "file": "wan-hair-v001.mp4",
+      "source": "hair-binding-v001.png",
+      "seed": 4244,
+      "trim": {"frames": 70, "file": "wan-hair-trim-v002.mp4"},
+      "postProcess": {"file": "wan-hair-stable-v002.mp4", "filter": "deflicker=s=16:m=am,tmix=frames=3:weights='1 2 1'"},
+      "prompt": "A gentle 16-bit pixel art animation. The woman slowly ties the seated warrior's long hair with a red ribbon using small, natural hand movements; he stays still. The lamp flickers. Fixed camera, preserve both faces, hair, clothing and the tent; no new characters."
+    },
+    {
+      "shotId": "willow-farewell",
+      "file": "wan-willow-v001.mp4",
+      "source": "willow-v001.png",
+      "seed": 4245,
+      "trim": {"frames": 72, "file": "wan-willow-trim-v001.mp4"},
+      "postProcess": {"file": "wan-willow-stable-v001.mp4", "filter": "deflicker=s=16:m=am,tmix=frames=3:weights='1 2 1'"},
+      "prompt": "A gentle 16-bit pixel art animation. The woman slowly tucks the small green willow sprig into the warrior's shoulder strap; her hands move subtly and naturally while both figures remain steady. Fixed camera, preserve both faces, armor, robe and the background."
+    },
+    {
+      "shotId": "morning-ride",
+      "file": "wan-ride-v001.mp4",
+      "source": "riding-mist-v001.png",
+      "seed": 4246,
+      "prompt": "A cinematic 16-bit pixel art animation. The warrior rides his black horse slowly away down the path into the morning mist, the horse's legs take natural steps and the cloak sways in the breeze. The woman stays still beneath the willow. Fixed camera, preserve the identities, colors and setting."
+    },
+    {
+      "shotId": "shelter-one",
+      "file": "wan-rain-v001.mp4",
+      "source": "rain-shelter-v001.png",
+      "seed": 4247,
+      "trim": {"frames": 56, "file": "wan-rain-trim-v001.mp4"},
+      "prompt": "A tender 16-bit pixel art animation. The warrior gently lifts the cloak to shelter the woman, rain falls naturally and the cloth moves slightly in the wind. Both faces and their costumes stay consistent. Fixed camera, no other people, preserve the composition."
+    },
+    {
+      "shotId": "spring-hands",
+      "file": "wan-hands-v001.mp4",
+      "source": "spring-mud-v001.png",
+      "seed": 4248,
+      "postProcess": {"file": "wan-hands-stable-v001.mp4", "filter": "deflicker=s=16:m=am,tmix=frames=3:weights='1 2 1'"},
+      "prompt": "A delicate 16-bit pixel art animation. The warrior gently wipes a small spot of mud from the woman's fingertip with the cloth, using small careful movements; her hand stays still in his. Soft stream ripples in the background. Fixed camera, preserve both faces, costumes, hands and the scene; no extra people."
+    },
+    {
+      "shotId": "concern",
+      "file": "wan-concern-v001.mp4",
+      "source": "concern-v001.png",
+      "seed": 4249,
+      "trim": {"frames": 56, "file": "wan-concern-trim-v001.mp4"},
+      "postProcess": {"file": "wan-concern-stable-v001.mp4", "filter": "deflicker=s=16:m=am,tmix=frames=3:weights='1 2 1'"},
+      "prompt": "A restrained 16-bit pixel art animation. The woman gently traces the scratch on the warrior's shoulder armor with her fingertips and looks concerned; he slowly glances toward her. The lamplight is soft. Fixed camera, preserve their faces, armor, clothing and hands; no extra people."
+    },
+    {
+      "shotId": "refrain-one-farewell",
+      "file": "wan-farewell-v001.mp4",
+      "source": "farewell-v001.png",
+      "seed": 4250,
+      "trim": {"frames": 56, "file": "wan-farewell-trim-v001.mp4"},
+      "postProcess": {"file": "wan-farewell-stable-v001.mp4", "filter": "deflicker=s=16:m=am,tmix=frames=3:weights='1 2 1'"},
+      "prompt": "A tender 16-bit pixel art animation. The two people gently hold the ends of the same crimson ribbon, making small natural movements with their hands as the cloth stirs. They slowly raise their eyes toward each other with a quiet sad expression. Fixed camera, preserve both faces, clothes, ribbon and the tent; no extra people."
+    },
+    {
+      "shotId": "turn-away",
+      "file": "wan-turn-v001.mp4",
+      "source": "warrior-tear-v001.png",
+      "seed": 4251,
+      "postProcess": {"file": "wan-turn-stable-v001.mp4", "filter": "deflicker=s=16:m=am,tmix=frames=3:weights='1 2 1'"},
+      "prompt": "A quiet 16-bit pixel art animation. The warrior lowers his eyes and slowly turns his gaze away toward the moonlit river, holding back emotion. His red hair ribbon moves softly in the breeze. Fixed camera, preserve his face, hairstyle, armor and the background; no extra people."
+    },
+    {
+      "shotId": "snow-hairpin",
+      "file": "wan-hairpin-v001.mp4",
+      "source": "snow-hairpin-v001.png",
+      "seed": 4252,
+      "trim": {"frames": 64, "file": "wan-hairpin-trim-v001.mp4"},
+      "postProcess": {"file": "wan-hairpin-stable-v001.mp4", "filter": "deflicker=s=16:m=am,tmix=frames=3:weights='1 2 1'"},
+      "prompt": "A gentle 16-bit pixel art animation. The warrior carefully slides the small golden hairpin into the woman's hair, with slow natural hand movements; she sits still and smiles faintly. Snow drifts down outside the window. Fixed camera, preserve both faces, hair, clothes and hands; no extra people."
+    },
+    {
+      "shotId": "jiangnan-one",
+      "file": "wan-jiangnan-v001.mp4",
+      "source": "jiangnan-dream-v001.png",
+      "seed": 4253,
+      "postProcess": {"file": "wan-jiangnan-stable-v001.mp4", "filter": "deflicker=s=16:m=am,tmix=frames=3:weights='1 2 1'"},
+      "prompt": "A serene 16-bit pixel art animation. Rain falls on the canal and makes soft ripples, willow branches move in the breeze, and the couple standing under the umbrella gently shift closer together. A few petals drift through the air. Fixed camera, keep the bridge, buildings, umbrella and both figures stable; no extra people."
+    }
+  ]
+}

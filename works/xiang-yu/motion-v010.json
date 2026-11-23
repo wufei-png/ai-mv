@@ -1,0 +1,19 @@
+{
+  "version": 10,
+  "baseComposition": "XiangYuMotionV009",
+  "status": "candidate-pending-user-review",
+  "shotOverrides": {
+    "shelter-one": {"asset": "rain-umbrella-wide-v010.png", "motion": "still"},
+    "shelter-two": {"asset": "rain-umbrella-close-v010.png", "motion": "still"}
+  },
+  "weatherMasks": {
+    "shelter-one": "rain-umbrella-wide-mask-v010.svg",
+    "shelter-two": "rain-umbrella-close-mask-v010.svg"
+  },
+  "assetSha256": {
+    "rain-umbrella-wide-v010.png": "209da81eca521a63d9e7d528c669ef9c36d6fe20d5c303b63065cede2e19d06c",
+    "rain-umbrella-close-v010.png": "61893213ea0122bf898e51e55a0db4deca43625236f1857932622c633c1e7ea3",
+    "rain-umbrella-wide-mask-v010.svg": "d0b102d9025f6510a120dba38e8e02612aae810b5dcbe686fb099331b2970805",
+    "rain-umbrella-close-mask-v010.svg": "16e6cc4ae6394a824ae28604253775ae11090ed13041020c0f6bf7f0e47f3c16"
+  }
+}

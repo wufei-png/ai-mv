@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "transitionFrames": 9,
+  "shots": [
+    {"id":"camp-wide", "startFrame":0, "asset":"camp-v001.png", "stage":"camp", "light":"warm", "camera":{"scaleFrom":1.04,"scaleTo":1.10,"xFrom":-8,"xTo":12,"yFrom":0,"yTo":-4}},
+    {"id":"warrior-close", "startFrame":84, "asset":"warrior-close-v002.png", "stage":"none", "light":"warm", "camera":{"scaleFrom":1.03,"scaleTo":1.09,"xFrom":10,"xTo":-10,"yFrom":0,"yTo":-5}},
+    {"id":"farewell", "startFrame":163, "asset":"farewell-v001.png", "stage":"none", "light":"warm", "camera":{"scaleFrom":1.035,"scaleTo":1.10,"xFrom":-10,"xTo":8,"yFrom":0,"yTo":-4}},
+    {"id":"ribbon", "startFrame":246, "asset":"ribbon-v002.png", "stage":"none", "light":"warm", "camera":{"scaleFrom":1.02,"scaleTo":1.10,"xFrom":-8,"xTo":8,"yFrom":4,"yTo":-6}},
+    {"id":"departure", "startFrame":320, "asset":"departure-v002.png", "stage":"none", "light":"cool", "camera":{"scaleFrom":1.10,"scaleTo":1.035,"xFrom":-20,"xTo":14,"yFrom":-6,"yTo":0}},
+    {"id":"yuji-close", "startFrame":420, "asset":"yuji-close-v002.png", "stage":"none", "light":"warm", "camera":{"scaleFrom":1.03,"scaleTo":1.10,"xFrom":-8,"xTo":6,"yFrom":0,"yTo":-6}},
+    {"id":"river-coda", "startFrame":555, "asset":"river-v001.png", "stage":"none", "light":"cool", "camera":{"scaleFrom":1.06,"scaleTo":1.02,"xFrom":8,"xTo":-8,"yFrom":0,"yTo":0}}
+  ]
+}

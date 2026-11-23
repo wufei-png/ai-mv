@@ -1,0 +1,13 @@
+{
+  "version": 11,
+  "baseComposition": "XiangYuMotionV010",
+  "status": "candidate-pending-user-review",
+  "shotOverrides": {
+    "shelter-one": {"asset": "rain-umbrella-wide-v011.png"},
+    "shelter-two": {"asset": "rain-umbrella-close-v011.png"}
+  },
+  "assetSha256": {
+    "rain-umbrella-wide-v011.png": "deeb6cca1b6d98b4e78bc4b1a431fabfe65c00b460fbc0ab53d46230f8733406",
+    "rain-umbrella-close-v011.png": "eb0e944387ff9294c123d25d29ff1ca93ec8068bb462e5803a984d3db853fad8"
+  }
+}

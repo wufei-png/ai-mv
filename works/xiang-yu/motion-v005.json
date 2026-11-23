@@ -1,0 +1,46 @@
+{
+  "version": 5,
+  "baseEdit": "motion-v004.json",
+  "waterStyle": "calm-glints",
+  "approvedRider": {
+    "asset": "departure-riding-v005.png",
+    "sha256": "a9ee99e986e210d73011760f23ec0354194af39e84635d4fda1af9e1b799e575",
+    "userDecision": "采用骑马图（推荐）",
+    "date": "2026-11-08"
+  },
+  "approvedHands": {
+    "clip": "spring-hands-local-v005.mp4",
+    "sha256": "1cb7ec6fda8d66d4ed5397bed957b35daa1012868eebe7c05ae75912496bafe2",
+    "keyframe": "spring-hands-keyframe-v005.png",
+    "keyframeSha256": "2dd0bdd2f9175dc3128730931e966ce27dc748768e8bad9388c1601357be3937",
+    "userDecision": "审核通过，采用这组动作",
+    "date": "2026-11-08"
+  },
+  "shotOverrides": {
+    "refrain-one-distance": {"asset": "departure-riding-v005.png"},
+    "refrain-two-distance": {"asset": "departure-riding-v005.png"}
+  },
+  "staticShots": [
+    "spring-creek", "spring-hands", "spring-pause", "mending", "concern",
+    "shelter-one", "jiangnan-one", "jiangnan-rain-one", "jiangnan-two", "outro-dream",
+    "turn-away", "refrain-two-turn", "willow-farewell", "snow-hairpin",
+    "refrain-two-ribbon", "shelter-two", "refrain-one-distance", "refrain-two-distance"
+  ],
+  "insertAfter": {
+    "snow-hairpin": [
+      {"id": "snow-hairpin-detail", "at": 177.2, "asset": "hairpin-close-v003.png", "motion": "still", "tone": "dream", "beat": "A closer view of the promised hairpin."}
+    ]
+  },
+  "sceneOverrides": [
+    {
+      "shotId": "spring-hands", "kind": "video", "video": "spring-hands-local-v005.mp4",
+      "videoDir": "motion-v005", "videoDurationSeconds": 2.2666666667, "freezeAtFrame": 67
+    },
+    {
+      "shotId": "morning-ride", "kind": "riding-cycle", "plate": "riding-plate-v002.png",
+      "atlas": "horse-cycle-alpha-v002.png", "columns": 4, "rows": 2, "frameHold": 4,
+      "placement": {"left": 1130, "top": 370, "width": 440, "height": 440}
+    }
+  ],
+  "transitions": {"snow-hairpin-detail": {"type": "cut", "frames": 0}}
+}

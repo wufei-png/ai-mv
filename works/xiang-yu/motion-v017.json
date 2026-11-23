@@ -1,0 +1,15 @@
+{
+  "version": 17,
+  "status": "published",
+  "baseComposition": "XiangYuMotionV016",
+  "titleSource": {
+    "path": ".local/xiang-yu/publication-v007/cover-v007-no-scar.jpg",
+    "sha256": "c86d8960989cf456ed13cd0cbff4a69463d4bcd0468cb1da414010aef0681f7d"
+  },
+  "opening": {"writingStartsFrame": 34, "fadeEndsFrame": 252},
+  "closing": {"timelineOriginFrame": 7265, "writingStartsFrame": 7299, "fadeEndsFrame": 7518},
+  "correction": "Prevent two detached inner-stroke fragments from appearing during earlier strokes; restore them as the matching strokes are drawn.",
+  "publication": "Published after user review; provider experience-material distribution permission remains unverified.",
+  "publishedUrl": "https://www.bilibili.com/video/BV1mUWa6AEdd/",
+  "publishedDate": "2026-11-13"
+}

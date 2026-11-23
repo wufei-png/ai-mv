@@ -1,0 +1,116 @@
+{
+  "version": 12,
+  "baseComposition": "XiangYuMotionV011",
+  "status": "rejected-by-user-scar-effect-removed",
+  "scarAsset": "scar-sprite-v012.png",
+  "scarAssetSha256": "a1e76925ff78e15c8c5b78ad5bd369538c52a43150a5d031ac230d49eb1b2bad",
+  "trackDataSha256": "842f5a29f2beb6237447af26fb1f4a940fc1fe24b4a77f86c3dedd95962014f3",
+  "crop": [
+    830,
+    360,
+    210,
+    110
+  ],
+  "sourceDimensions": [
+    1870,
+    841
+  ],
+  "colorMatrix": [
+    1.25,
+    0.75,
+    0.75,
+    0.8
+  ],
+  "staticShots": {
+    "spring-question": [
+      570,
+      220,
+      21,
+      15
+    ],
+    "spring-hands": [
+      636,
+      315,
+      21,
+      15
+    ],
+    "concern": [
+      600,
+      298,
+      21,
+      15
+    ],
+    "refrain-one-warrior": [
+      624,
+      274,
+      33,
+      23
+    ],
+    "bind-hair-reaction": [
+      624,
+      274,
+      33,
+      23
+    ],
+    "refrain-two-warrior": [
+      624,
+      274,
+      33,
+      23
+    ],
+    "shelter-one": [
+      690,
+      302,
+      18,
+      13
+    ],
+    "shelter-two": [
+      695,
+      336,
+      21,
+      15
+    ],
+    "turn-away": [
+      785,
+      325,
+      19,
+      14
+    ],
+    "refrain-two-turn": [
+      785,
+      325,
+      19,
+      14
+    ],
+    "willow-farewell": [
+      600,
+      266,
+      21,
+      15
+    ],
+    "snow-hairpin": [
+      564,
+      215,
+      18,
+      13
+    ]
+  },
+  "trackedShots": {
+    "bind-hair": {
+      "track": "hair",
+      "freezeAtFrame": 44
+    },
+    "refrain-one-farewell": {
+      "track": "farewell",
+      "freezeAtFrame": 120
+    },
+    "refrain-two-camp": {
+      "track": "bow",
+      "freezeAtFrame": 120
+    }
+  },
+  "inputImageDimensions": [
+    1672,
+    941
+  ]
+}
