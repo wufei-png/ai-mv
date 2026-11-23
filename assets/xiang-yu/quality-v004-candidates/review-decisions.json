@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "project": "xiang-yu",
+  "date": "2026-11-08",
+  "userFeedback": "可以，没明显改善的就保留原图，之前选的 A、B 保持不变。营帐低头首帧也可以",
+  "summary": {
+    "existingSources": 51,
+    "approvedSamples": 2,
+    "selectedOriginals": 49,
+    "unselectedNewCleanupCandidates": 15,
+    "additionalApprovedActionKeyframes": 1
+  },
+  "selectionSource": "audit-inventory.json",
+  "approvedKeyframe": {
+    "repoPath": "assets/xiang-yu/quality-v004-candidates/camp-bow-keyframe-v004.png",
+    "purpose": "second camp bow",
+    "reviewStatus": "approved"
+  },
+  "integrationStatus": "integrated_in_v004_full_local_render_pending_playback_review",
+  "videoJobStatus": "first_three_submitted_and_downloaded",
+  "lastUpdated": "2026-11-08"
+}

@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "asset": "departure-riding-v005.png",
+  "userDecision": "采用骑马图（推荐）",
+  "date": "2026-11-08",
+  "steps": [
+    {
+      "name": "night-rider-v001.png",
+      "inputs": [
+        {
+          "path": "assets/xiang-yu/departure-v002.png",
+          "role": "exact edit target",
+          "sha256": "675a000e78de44f9a2fd91949b0e534fba75b19f5cb46a0af6dd3b69ece16427",
+          "dimensions": [
+            1672,
+            941
+          ]
+        },
+        {
+          "path": "assets/xiang-yu/riding-mist-v001.png",
+          "role": "horse and rider anatomy reference only",
+          "sha256": "f24d5ed09aa33cde62e59a8b6c0cd65067adeb304544f75d99ecb6d19cd64d84",
+          "dimensions": [
+            1672,
+            941
+          ]
+        }
+      ],
+      "prompt": "Use case: precise-object-edit, a pending 16:9 keyframe for a Chinese historical pixel-art music video. Image 1 is the exact edit target, Image 2 is only a supporting reference for the rear-facing armored rider and a dark horse, not for its dawn lighting. In Image 1, change only the small distant warrior on the left half: he is now seated naturally on ONE dark horse, both seen from behind and traveling away on the existing curved riverbank path toward the distant camp. Preserve the warrior's dark blue-bronze armor, red hair ribbon and cloak. The horse must have coherent anatomy, four plausible legs, saddle and natural contact with the path. Keep the woman in red in the right foreground unchanged, with the same position, identity, face, posture and ribbon. Preserve Image 1's precise night setting, moon, mountains, river, shoreline, lantern, tree, banner, color palette, perspective, composition and restrained atmosphere; do not add rain. Match the existing crisp cinematic 16-bit pixel-art rendering and restrained highlights, preserving meaningful details without fine noise or global smoothing. Single full-frame illustration, no panels, no text or extra people.",
+      "output": {
+        "path": ".local/xiang-yu/motion-v005-candidates/night-rider-v001.png",
+        "role": "unapproved generated candidate",
+        "sha256": "33277a9ff5e40b37e64381191c11c64808e653b009992e6f914c778d7daf3ad6",
+        "dimensions": [
+          1671,
+          941
+        ]
+      },
+      "reviewStatus": "pending_user_review",
+      "generator": "built-in imagegen",
+      "transparentBackground": false
+    },
+    {
+      "name": "night-rider-v002.png",
+      "inputs": [
+        {
+          "path": ".local/xiang-yu/motion-v005-candidates/night-rider-v001.png",
+          "role": "exact edit target",
+          "sha256": "33277a9ff5e40b37e64381191c11c64808e653b009992e6f914c778d7daf3ad6",
+          "dimensions": [
+            1671,
+            941
+          ]
+        },
+        {
+          "path": "assets/xiang-yu/departure-v002.png",
+          "role": "original scene reference",
+          "sha256": "675a000e78de44f9a2fd91949b0e534fba75b19f5cb46a0af6dd3b69ece16427",
+          "dimensions": [
+            1672,
+            941
+          ]
+        }
+      ],
+      "prompt": "Use case: precise-object-edit. Image 1 is the exact edit target, Image 2 is the original scene reference. Make only a small targeted correction to the distant horse's legs in Image 1: a single black horse is naturally walking away from the camera along the curved riverbank road, with anatomically coherent forelegs and hindlegs and four believable hooves in natural staggered contact or stride. Rear-view occlusion is acceptable but avoid fused joints, impossible extra legs, floating hooves or ambiguous duplicated limbs. Keep the existing horse's scale, position, body, head and rider, and keep the rider's armor, cloak and red hair ribbons. Preserve the woman, her face, pose and dress, the whole moonlit scene, the exact night colors, lighting, water, foliage, banner, lantern, composition, and crisp 16-bit pixel-art style from Image 1. Do not brighten or change the scene or introduce distracting noise; no extra people, text or panels.",
+      "output": {
+        "path": "assets/xiang-yu/departure-riding-v005.png",
+        "role": "user-approved mounted-departure image",
+        "sha256": "a9ee99e986e210d73011760f23ec0354194af39e84635d4fda1af9e1b799e575",
+        "dimensions": [
+          1671,
+          941
+        ]
+      },
+      "reviewStatus": "approved_by_user",
+      "generator": "built-in imagegen",
+      "transparentBackground": false,
+      "userDecision": "采用骑马图（推荐）",
+      "approvedProjectAsset": "assets/xiang-yu/departure-riding-v005.png"
+    }
+  ],
+  "note": "The first generated frame remains an unapproved local intermediate; the final image was explicitly selected by the user."
+}

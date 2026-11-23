@@ -1,0 +1,118 @@
+{
+  "version": 3,
+  "generator": "built-in image_gen",
+  "jobs": [
+    {
+      "asset": "bow-couple-cycle-v003.png",
+      "references": [
+        "characters-v001.png"
+      ],
+      "transparent": true,
+      "prompt": "Use case: illustration-story. Asset: production sprite sheet for a quiet Chinese historical pixel-art music video. Image 1 is the authoritative character reference. Create exactly four evenly spaced animation cells in a strict 2 by 2 grid, reading left to right then top to bottom, with NO visible grid, panel, words, or background. In every cell show BOTH original full-body characters together, man on the left facing right and woman on the right facing left, separated by a little space. Preserve their exact recognizable dark blue-and-bronze warrior armor, red sash, dark cape and tied long hair; and her crimson embroidered long robe, long black hair and small gold floral hair ornaments. Keep their bodies, clothing, feet positions, relative sizes, camera, scale, spacing and ground line fixed in all four cells; leave ample transparent margins inside each cell. The only change is a gentle deliberate bow: cell 1 both meet each other's gaze upright; cell 2 both begin to lower their heads a little; cell 3 both lower their heads further; cell 4 both hold the lowered-head pose, bodies upright and still. Clear readable differences between the ordered poses; no limb deformation, new props, changing identity, partial bodies, overlaps between cells, outlines of boxes, text, scenery, floor or ground shadows. Match the reference's restrained, detailed 16-bit pixel-art aesthetic. Actual transparent alpha around the isolated figures."
+    },
+    {
+      "asset": "ribbon-hands-v003.png",
+      "references": [
+        "farewell-v001.png"
+      ],
+      "transparent": false,
+      "prompt": "Use case: illustration-story. Create one NEW 16:9 cinematic shot for the same historical pixel-art music video. Image 1 is the identity, color and clothing reference, not the requested camera angle. Tight close-up on the two people's hands gently holding the same narrow crimson ribbon between them: from left a warrior's hand in dark blue sleeve with bronze armor cuff, from right a woman's hand in a deep red embroidered silk sleeve; hands anatomically natural and tender, exactly two hands. The moonlit riverside tent is softly out of focus behind. Frame the ribbon and hands centrally, leave the lower quarter dark and uncluttered for subtitles, no visible faces, no writing, no other people, no collage. Match the reference's detailed warm-and-cool 16-bit pixel-art lighting, proportions and restrained melancholy. No bronze vessel."
+    },
+    {
+      "asset": "jiangnan-eaves-v003.png",
+      "references": [
+        "jiangnan-dream-v001.png"
+      ],
+      "transparent": false,
+      "prompt": "Use case: illustration-story. Create one NEW 16:9 shot of the same imagined Jiangnan home from Image 1, which is the palette and art-direction reference. Change viewpoint completely: view a rainy canal and the distant little stone bridge from beneath a wooden riverside house eave; two humble empty tea cups rest on a windowsill in foreground, a single folded paper umbrella leans beside them, willow and peach blossoms reflected in rippled water. No characters in the foreground and no repetition of the original back-view couple. Warm lantern light against misty blue-gray rain, a quietly hopeful imagined future, bittersweet restraint. Detailed cinematic 16-bit pixel-art style and matching pixel texture; lower quarter dark and unobstructed for subtitles. No text, logos, modern objects or collage."
+    },
+    {
+      "asset": "reverse-parting-v003.png",
+      "references": [
+        "departure-v002.png"
+      ],
+      "transparent": false,
+      "prompt": "Use case: illustration-story. Create one NEW 16:9 shot of the same moonlit riverside farewell in Image 1. Reverse the viewpoint: we see the dark blue armored warrior with red hair tie in the near foreground from behind and slightly to one side, pausing at the tent opening; across a short distance the woman in her crimson embroidered robe stands by a small lantern with the river visible behind her. Her expression is composed and sad, no tears streaming, no exaggerated gestures. Keep their costume and identity consistent with the reference. Deep cinematic staging, gentle night mist and wind, restrained dark-blue and amber 16-bit pixel-art; leave lower quarter dark for subtitles. No text, modern details, collage, or bronze vessel."
+    },
+    {
+      "asset": "hairpin-close-v003.png",
+      "references": [
+        "snow-hairpin-v001.png"
+      ],
+      "transparent": false,
+      "prompt": "Use case: illustration-story. Create one NEW 16:9 close-up shot of the same people and gold flower hairpin shown in Image 1, matching its detailed 16-bit pixel-art palette and costume. A warrior's hand emerging from a dark-blue sleeve gently fixes the tiny golden floral hairpin in the back of the woman's black hair. We see only the side/back of her head, a small edge of her red embroidered robe, and exactly one natural hand. Outside the window snow falls against a blue moonlit landscape; warm lamp bokeh glows softly to one side. Intimate, unhurried, bittersweet. Lower quarter dark and clear for lyrics. No text, no duplicate fingers, no collage or new characters."
+    },
+    {
+      "asset": "battle-banner-v003.png",
+      "references": [
+        "battle-dawn-v001.png"
+      ],
+      "transparent": false,
+      "prompt": "Use case: illustration-story. Create one NEW 16:9 historical pixel-art shot in the same world and colors as Image 1, with a different composition: low-angle close view from behind a wind-torn crimson military banner and the edge of a dark-blue armored rider's cloak, looking toward a distant dawn river and silhouettes of a few tiny tents in mist. The foreground banner moves diagonally across one side and the river carries light toward the horizon; no bodies in combat, no gore, no text. A feeling of distance and resolve rather than spectacle, elegant restrained detailed 16-bit pixel art. Leave the lower quarter dark for subtitles. No bronze vessel."
+    },
+    {
+      "asset": "ribbon-hands-plate-v003.png",
+      "references": [
+        "ribbon-hands-v003.png"
+      ],
+      "transparent": false,
+      "prompt": "Use case: precise-object-edit. Image 1 is the edit target and the visual reference. Remove both foreground hands, both arms and the red ribbon completely, and naturally reconstruct the moonlit riverside tent behind them: dark tent curtains overhead and sides, distant camp lamps, moon and water. Preserve the reference's same fixed camera position, framing, 16:9 size, lighting, palette and detailed restrained pixel-art style. The center and lower foreground must be clear for a separate animated hands layer. No people, no arms, no ribbon, no text, no collage."
+    },
+    {
+      "asset": "ribbon-hands-cycle-v003.png",
+      "references": [
+        "ribbon-hands-v003.png"
+      ],
+      "transparent": true,
+      "prompt": "Use case: illustration-story. Animation asset, transparent foreground layer for the exact scene in Image 1. Produce exactly four equal and separated sprite cells in a precise 2-by-2 layout, read left-to-right top-to-bottom. Every cell shows ONLY the same warrior's left-side hand and blue bronze armored forearm, the same woman's right-side hand with red embroidered sleeve, and the same long crimson ribbon between their fingertips, matching Image 1. Hands and forearms are in exactly the same places and scale in each cell, as if camera and elbows are locked; only fingers and the gently hanging ribbon move. Cell 1 both hold it softly, cell 2 fingers relax slightly, cell 3 the ribbon dips a little as they loosen their grip, cell 4 a tiny still hold on the loosened gesture. Keep exactly two anatomically plausible hands in every cell, same identity, fine pixel-art line work, colors and lighting. Keep the entire foreground group inside each cell with transparent padding; actual transparent alpha everywhere else. No scenery, text, dividers, borders, extraneous hands or objects, no detached effects."
+    },
+    {
+      "asset": "river-reflection-v003.png",
+      "references": [
+        "river-v001.png"
+      ],
+      "transparent": false,
+      "prompt": "Use case: illustration-story. Create one fresh 16:9 shot for the same moonlit historical pixel-art MV, using Image 1 for palette and setting. Change the angle to a low close view at the water's edge: the moon's reflection stretches over gently rippling dark river water, reeds enter softly from the foreground, a single small leaf drifts, and the distant camp is only a tiny warm light. No people, no ribbon and no words. Restrained blue-silver melancholy, delicate 16-bit pixel art, dark lower quarter for subtitles, no collage."
+    },
+    {
+      "asset": "yuji-profile-v003.png",
+      "references": [
+        "yuji-close-v002.png"
+      ],
+      "transparent": false,
+      "prompt": "Use case: identity-preserve. Create one fresh 16:9 cinematic shot of the same woman in Image 1: same East Asian face, black hair with small golden flower ornaments, red embroidered historical robe and red ribbon. Frame her from behind and in quiet three-quarter profile, looking out through the dark tent opening toward the silver moonlit river; she gently holds the red ribbon at her side. Place her on the left third, showing a different, wider perspective than the reference. Subtle sadness with no exaggerated tears, detailed restrained 16-bit pixel-art style and warm lamplight on blue night, no text or modern objects, lower quarter dark for subtitles."
+    },
+    {
+      "asset": "rain-cloak-detail-v003.png",
+      "references": [
+        "rain-shelter-v001.png"
+      ],
+      "transparent": false,
+      "prompt": "Use case: illustration-story. Create one new 16:9 close-detail shot from the same rain-shelter scene in Image 1. Show only the warrior's bronze armored shoulder, his hand holding the edge of the dark cloak above the woman's red silk sleeve, and a few raindrops striking the cloth and armor. Her hand lightly holds the cloak near her chest. No faces, no extra hands, no other people; exact same costume colors and materials as the reference. Rainy blue night and one warm lamplight in soft background, restrained 16-bit pixel art, no text, dark lower quarter for subtitles. A sheltered, intimate feeling."
+    },
+    {
+      "asset": "camp-arrival-v003.png",
+      "references": [
+        "camp-v001.png"
+      ],
+      "transparent": false,
+      "prompt": "Use case: historical-scene. Create a fresh 16:9 wide exterior view of the SAME moonlit riverside camp suggested by Image 1. From the outside, a modest canvas tent glows amber beside the dark river; a few quiet banners sway at the entrance, a black horse rests nearby and two tiny figures, a dark-blue armored warrior and a woman in crimson, approach the shelter together. Evening mist, weathered timber and warm lamplight, subtle sense of a long journey. Detailed restrained 16-bit pixel art matching the reference, no text, no large spectacle, lower quarter dark for subtitles."
+    },
+    {
+      "asset": "armor-detail-v003.png",
+      "references": [
+        "concern-v001.png"
+      ],
+      "transparent": false,
+      "prompt": "Use case: illustration-story. Create one new 16:9 close-up for the same historical pixel-art story as Image 1. The woman's natural hand in a red embroidered sleeve gently places a small green willow sprig beside a scratch on the warrior's dark-blue-and-bronze shoulder armor. Only her hand and the armor are visible, no faces or other limbs. Warm tent light with a hint of night blue and river in the out-of-focus background. Match costume, detailed 16-bit pixel-art style, restrained emotion, dark lower quarter for lyrics, no text or collage."
+    },
+    {
+      "asset": "spring-meeting-v003.png",
+      "references": [
+        "spring-horse-v001.png"
+      ],
+      "transparent": false,
+      "prompt": "Use case: illustration-story. Create one new 16:9 shot in the same spring landscape and historical pixel-art style as Image 1. A quiet close composition of a black horse's head at the near edge under hanging willow leaves, its ears alert; far across the bright stream the small woman in blue-green pauses among pale blossoms, with the armored warrior partly seen from behind. Emphasize a fresh camera angle, spring light and anticipation, not a duplicate of the reference. No words, no extra people, no exaggerated action, dark lower quarter for subtitles."
+    }
+  ]
+}

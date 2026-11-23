@@ -1,0 +1,48 @@
+{
+  "created": "2026-11-06",
+  "tool": "Built-in image generation",
+  "assets": [
+    {
+      "file": "hair-plate-v002.png",
+      "references": ["hair-binding-v001.png"],
+      "transparent": false,
+      "prompt": "Edit the supplied original 16:9 historical Chinese pixel-art frame into a background plate for animation. Remove the two people and all parts of their bodies completely, reconstructing the tent, low seat, river and drapery behind them. Preserve the warm lamp, mirror, furniture, palette, composition and dark lower fifth. No people, text, lettering or watermark."
+    },
+    {
+      "file": "hair-cycle-v002.png",
+      "references": ["hair-binding-v001.png", "characters-v001.png"],
+      "transparent": true,
+      "prompt": "Use case: illustration-story. Create one transparent 4-column by 2-row pixel-art animation sprite atlas, EXACTLY 8 equal cells. In every cell show the SAME pair from reference 1 as a complete isolated group: Xiang Yu in dark blue-bronze armor seated in profile, Yu Ji in the SAME deep-red robe standing directly behind him. Her two hands gently tie his long hair into the same topknot. The eight cells are consecutive phases of the small tying gesture, wrists and ribbon shift gradually while bodies and faces stay stable; last joins first. Same size, same orientation, same fixed ground line and generous transparent gaps in every cell, no clipping. Coherent 16-bit pixel art matching reference, authentic transparent background, no scenery, no text, no borders or watermark."
+    },
+    {
+      "file": "willow-plate-v002.png",
+      "references": ["willow-v001.png"],
+      "transparent": false,
+      "prompt": "Edit the supplied original 16:9 historical Chinese pixel-art frame into a clean animation plate. Remove the two people and their hands completely; reconstruct the tent, curtains, sunset river and background where they were. Preserve the scene's warm-to-cool palette, light and composition, and keep its lower fifth calm. No people, no text, no watermark."
+    },
+    {
+      "file": "willow-cycle-v002.png",
+      "references": ["willow-v001.png", "characters-v001.png"],
+      "transparent": true,
+      "prompt": "Use case: illustration-story. Create one transparent-background pixel-art sprite animation sheet, EXACTLY 4 equal columns by 2 equal rows with eight discrete cells. Each cell shows the SAME complete waist-up pair from reference 1, same positions and scale: the warrior in dark blue-bronze armor facing the woman in her deep-red robe as she gently places a fresh green willow sprig at his shoulder strap. The eight consecutive phases show only her hands and the sprig moving gently toward and into the strap, while both bodies and faces remain consistent; last can loop back to first. Center the complete pair in each cell with generous transparent gaps, consistent positions, no clipping, real transparent background, visible 16-bit pixel clusters, no setting, labels, grid, text or watermark."
+    },
+    {
+      "file": "willow-cycle-alpha-v002.png",
+      "references": ["willow-cycle-v002.png"],
+      "transparent": true,
+      "prompt": "Edit the supplied 4-by-2 pixel-art sprite sheet. Remove the entire white and gray background and all drop shadows between and behind the eight pairs of characters; output a real transparent alpha channel with fully transparent empty areas. Preserve every figure, the green willow sprig, their exact poses, positions, scale, palette, outlines, and the 4-by-2 layout. No scenery, no background, no border, no labels or text."
+    },
+    {
+      "file": "ribbon-plate-v002.png",
+      "references": ["ribbon-river-v001.png"],
+      "transparent": false,
+      "prompt": "Edit the supplied original 16:9 pixel-art riverbank frame into a clean animation plate. Remove the crimson ribbon completely, reconstructing the slender willow branch and moonlit river behind it. Preserve the willow branch, the red-leaved tree at left, path, lantern, distant river, mist and original colors. No people, no added objects, no text or watermark."
+    },
+    {
+      "file": "ribbon-cycle-v002.png",
+      "references": ["ribbon-river-v001.png", "ribbon-v002.png"],
+      "transparent": true,
+      "prompt": "Use case: illustration-story. Create a clean transparent-background 16-bit pixel-art sprite animation atlas with EXACTLY 4 equal columns and 2 equal rows. Each cell contains one single narrow folded crimson ribbon tied at its TOP and trailing downward to the left in a soft wind, matching the ribbon in the references. Eight successive frames show the SAME cloth gently fluttering in a smooth loop, knot fixed in exactly the same place and color, tip moving subtly, no people, no branch, no scenery, transparent gaps, no text, borders, numbers or watermark. Preserve the same object scale and placement in all cells."
+    }
+  ]
+}

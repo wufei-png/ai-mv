@@ -1,0 +1,103 @@
+{
+  "created": "2026-11-06",
+  "tool": "Built-in image generation",
+  "instructions": "For each asset, submit common + scene as one prompt and attach the reference images in the listed order. The images are part of the project artwork; they are not covered by the code's MIT license.",
+  "common": "Use case: illustration-story. Create ONE new original 16:9 cinematic keyframe for the same historical Chinese music video as the attached reference images. Use their consistent characters and costumes when they appear: the dignified young adult warrior Xiang Yu with tied black hair and dark blue-bronze armor, and the young adult woman Yu Ji with dark hair and a restrained, thoughtful expression. Match the references' coherent painterly 16-bit pixel art with visible crisp pixel clusters, cinematic natural lighting and careful anatomy. Avoid chibi, modern objects, typography, logos, watermarks, gore and violence. Leave the lower fifth calm and relatively dark for subtitles added later. ",
+  "assets": [
+    {
+      "file": "spring-washing-v001.png",
+      "references": ["farewell-v001.png", "characters-v001.png"],
+      "scene": "Scene: a tender memory of early spring, years before the night camp. Yu Ji is alone at the edge of a clear shallow creek, kneeling and washing a piece of pale fabric by hand. She wears a historically inspired simple blue-green Han-style robe, with her dark hair in a modest young-adult style; preserve the recognizable face from the reference. Willow branches and soft new leaves frame the creek, with reflected pale sunlight. Full, coherent body and believable hands, poetic Chinese historical-drama mood; no other people."
+    },
+    {
+      "file": "spring-horse-v001.png",
+      "references": ["farewell-v001.png", "characters-v001.png"],
+      "scene": "Scene: the early-spring creek memory. The same warrior leads a single healthy black horse by a loose rein along a willow-lined river path; his armor is slightly lighter and he pauses quietly. Farther ahead, the same woman in a simple blue-green robe is visible near the water. The two are separated by a respectful distance. One anatomically plausible horse with four legs, no duplicated humans, serene daylight and a hopeful but restrained feeling."
+    },
+    {
+      "file": "spring-mud-v001.png",
+      "references": ["farewell-v001.png", "characters-v001.png"],
+      "scene": "Scene: an intimate early-spring encounter at the creek. In a medium close two-shot, the same warrior gently cleans a little spring mud from the woman's fingertip using a small cloth. She wears a simple blue-green robe and looks at him with quiet surprise. Their faces and gesture are readable, hands anatomically believable, soft willows and water behind them, no other characters."
+    },
+    {
+      "file": "march-v001.png",
+      "references": ["farewell-v001.png", "characters-v001.png"],
+      "scene": "Scene: a long journey during troubled times. The same armored warrior leads one black horse along a distant mountain road while the same woman in her deep-red robe walks beside him, small against layered hills and faraway camp banners in the sunset haze. One coherent horse with four legs, two people only, moving forward together; no battle or injury shown."
+    },
+    {
+      "file": "mending-v001.png",
+      "references": ["farewell-v001.png", "characters-v001.png"],
+      "scene": "Scene: the same pair in a modest military tent at night. Yu Ji sits by an oil lamp carefully sewing a dark worn cloak across her lap; nearby Xiang Yu sits maintaining a long sheathed spear, with a quiet affectionate glance toward her. Their familiar deep-red robe and blue-bronze armor are visible, full believable hands, low amber light and a tranquil domestic mood."
+    },
+    {
+      "file": "concern-v001.png",
+      "references": ["farewell-v001.png", "characters-v001.png"],
+      "scene": "Scene: a close, restrained moment inside the lamplit tent. The same woman in a deep-red robe tenderly checks a scuff on the warrior's blue-bronze shoulder armor while he looks down at her with quiet gratitude. Show care and worry through posture and gaze, no open wounds or blood, no extra people, visually coherent hands."
+    },
+    {
+      "file": "rain-shelter-v001.png",
+      "references": ["farewell-v001.png", "characters-v001.png"],
+      "scene": "Scene: the same warrior uses a dark cloak held above the same woman to shelter her from wind and rain on the edge of the camp. Their faces and costumes remain recognizable; she holds the crimson ribbon. Rain is gently visible against distant banners and a blue-gray sky. The protective gesture is clear, both hands believable; no fighting or injury."
+    },
+    {
+      "file": "jiangnan-dream-v001.png",
+      "references": ["farewell-v001.png", "characters-v001.png"],
+      "scene": "Scene: a brief imagined peaceful future in Jiangnan. The same couple are seen from behind under one small oil-paper umbrella beside a quiet canal and old stone bridge in soft spring rain, distant white-walled houses and willows. Their understated red and dark blue clothing alludes to their familiar costumes. Muted pearl-gray mist and warm light, delicate wistful mood, no battle, no text."
+    },
+    {
+      "file": "rain-armor-v001.png",
+      "references": ["farewell-v001.png", "characters-v001.png"],
+      "scene": "Scene: a symbolic detail of the warrior's familiar dark blue-bronze shoulder armor resting beneath the tent eaves as fine rain washes away ordinary mud and dust. Amber lamplight meets cool blue rain; a red ribbon lies nearby. No person, no blood, no weapon, contemplative historical-drama composition."
+    },
+    {
+      "file": "hair-binding-v001.png",
+      "references": ["farewell-v001.png", "characters-v001.png"],
+      "scene": "Scene: the same Yu Ji in a deep-red robe stands behind Xiang Yu inside the lamplit tent, gently tying his long black hair into the familiar topknot before he leaves. The warrior sits in his familiar blue-bronze armor, looking thoughtful. A small mirror and wind-stirred drapery suggest the hour, with two believable hands and only these two characters."
+    },
+    {
+      "file": "horse-ruins-v001.png",
+      "references": ["farewell-v001.png", "characters-v001.png"],
+      "scene": "Scene: the same warrior leads a single black horse past the silhouette of a weathered broken city wall and a distant old war horn beneath a night sky. The same woman in deep-red stands a few steps behind, watching. One physically coherent horse with four legs, two people only, solemn moonlit historical setting; no battle or injury."
+    },
+    {
+      "file": "sea-dream-v001.png",
+      "references": ["farewell-v001.png", "characters-v001.png"],
+      "scene": "Scene: a gentle imagined memory of the same couple standing together on a quiet seashore, seen from behind, watching a rising tide at dawn. The warrior's dark cloak and the woman's deep-red robe make them recognizable. Fine waves and an open horizon, pale mist and subdued hope; exactly two people and no boat or modern objects."
+    },
+    {
+      "file": "willow-v001.png",
+      "references": ["farewell-v001.png", "characters-v001.png"],
+      "scene": "Scene: a meaningful farewell gesture at dawn. In a medium close two-shot, the same woman gently tucks one small fresh willow sprig into the shoulder strap of the same warrior's blue-bronze armor. He stands still and looks at her; her deep-red sleeve, the green willow and their faces are clearly visible. Carefully rendered believable hands, muted early morning light, no other figures."
+    },
+    {
+      "file": "riding-mist-v001.png",
+      "references": ["farewell-v001.png", "characters-v001.png"],
+      "scene": "Scene: the same warrior rides one black horse away from camera along an old path into soft morning mist; his dark blue-bronze armor and muted red sash are visible. Far in the background the same woman in red remains beneath willow branches. One anatomically plausible horse with four legs, two human figures total, restrained dawn light and emotional distance."
+    },
+    {
+      "file": "snow-hairpin-v001.png",
+      "references": ["farewell-v001.png", "characters-v001.png"],
+      "scene": "Scene: a brief imagined winter future. The same warrior gently places a small simple hairpin in the same woman's dark updo as a few snowflakes drift outside a quiet pavilion. Her deep-red robe and his dark blue clothing reference their familiar designs. Both faces are warm and restrained, with believable hands, no other people, a quiet dreamlike image rather than festive fantasy."
+    },
+    {
+      "file": "ribbon-river-v001.png",
+      "references": ["river-v001.png", "farewell-v001.png"],
+      "scene": "Scene: the quiet riverbank after a parting, using the first image as the environmental reference. A narrow crimson ribbon is caught gently on one slender willow branch in the foreground; the empty path, river, mist and distant mountains recede behind it in blue twilight. No people, no tragic violence, spare poignant composition suggesting an unresolved farewell."
+    },
+    {
+      "file": "spring-conversation-v001.png",
+      "references": ["farewell-v001.png", "characters-v001.png"],
+      "scene": "Scene: the early-spring creek memory, a medium two-shot of the same woman in a simple blue-green robe looking up inquisitively at the same warrior. He pauses beside her with a quiet, slightly averted gaze, listening rather than speaking. A single black horse stands partly visible behind them, willow leaves and clear water around them. Preserve their recognizable faces and carefully rendered hands; exactly two humans."
+    },
+    {
+      "file": "warrior-tear-v001.png",
+      "references": ["farewell-v001.png", "characters-v001.png"],
+      "scene": "Scene: a restrained close-up of the same warrior in his dark blue-bronze armor turning his face away from camera toward the shadowed river, so the woman off-screen cannot see his emotion. A single subtle glint of moisture near one eye is barely visible in profile; expression dignified rather than melodramatic. Moonlight and a little warm lantern light on his familiar tied hair and face, no other people."
+    },
+    {
+      "file": "battle-dawn-v001.png",
+      "references": ["river-v001.png", "farewell-v001.png"],
+      "scene": "Scene: a symbolic distant view of a final military campaign at dawn: the same warrior is a small silhouette on one black horse on a hill, with a few subdued red banners far behind and misty mountains beyond. Vast quiet sky and river valley, wind implied by flags, a solemn epic scale without visible fighting, injury, fire, gore or extra foreground figures. The horse anatomy is coherent."
+    }
+  ]
+}

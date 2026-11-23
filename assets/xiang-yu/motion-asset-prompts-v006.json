@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "date": "2026-11-08",
+  "userDecision": "采用当前修正披风并用于 MV（推荐）",
+  "stages": [
+    {
+      "version": 1,
+      "created": "2026-11-08",
+      "userFeedback": "遮住风雨的人物结构，头部有丢失，需要优化",
+      "name": "rain-shelter-reframed-v003.png",
+      "reviewStatus": "chosen_as_direction_before_canopy_correction",
+      "generator": "built-in imagegen",
+      "transparent_background": false,
+      "inputs": [
+        {
+          "path": "assets/xiang-yu/rain-cloak-detail-v003.png",
+          "role": "exact problematic shot to replace",
+          "sha256": "d10afdb9207f1948fb685a2f959a3681e90f68512534a43dbd549a324f2e9eac",
+          "dimensions": [
+            1672,
+            941
+          ]
+        },
+        {
+          "path": "assets/xiang-yu/rain-shelter-v001.png",
+          "role": "supporting identity, costume and rain-shelter scene reference",
+          "sha256": "7de47585836bc911c44fa0ef6a4df1757b117f8421fde56942f96e68a3ab56a8",
+          "dimensions": [
+            1672,
+            941
+          ]
+        },
+        {
+          "path": ".local/xiang-yu/shelter-v006-candidates/rain-shelter-reframed-v002.png",
+          "role": "supporting candidate reference",
+          "sha256": "28cabeb728fbbe1c13652720b6980498e0e8dc2eba2528d3da9e0b6bc1cf58b4",
+          "dimensions": [
+            1672,
+            941
+          ]
+        }
+      ],
+      "prompt": "Use case: identity-preserve and illustration-story. Image 1 is the exact problematic close-detail scene to replace, Image 2 is the supporting reference for the same characters, armor, cloak, rainy camp and lighting; Image 3 is a previous candidate showing their identities. Create ONE distinct medium-close camera angle of this same moment, not a copy of Images 2 or 3: view them from a slightly lower three-quarter angle on Yu Ji's side. Xiang Yu stands behind and to her left, protectively holding a dark navy cloak as a canopy above both of them; Yu Ji is in the right foreground, gently looking up toward him, with a restrained emotional expression. Clearly show both complete heads, hair buns, necks and shoulders with comfortable space at the top of the 16:9 frame; their faces are unobscured by the cloak. His single raised armored arm visibly belongs to him, emerges naturally from his shoulder and bends outward to a hand gripping the cloak above and beyond her, with the arm behind her, not attached to her. His other hand can be outside the frame. Yu Ji gently gathers a fold of the cloak near her chest with one naturally connected hand. Make the protective silhouette and physical contact coherent: two people only, no hidden head, no extra arms or fingers, no floating or merged hands. Preserve the recognizable warrior's blue-bronze ornamented armor, tied black hair and red ribbon, Yu Ji's dark hair with small gold-and-pink ornaments and dark burgundy embroidered robe, subdued rainy night campsite and warm amber lantern light against cool blue, as in the references. Detailed but clean 16-bit pixel art, sharp facial structure and deliberate pixel clusters, coherent raindrops on exposed cloak; do not add isolated glitter-like flecks, blur or plastic smoothing. Reserve the lower fifth dark and uncluttered for lyric subtitles. One full image, no words, logos, panels, extra people or cinematic text.",
+      "output": {
+        "path": "assets/xiang-yu/rain-shelter-reference-v006.png",
+        "sha256": "1feb9413d730601e0fa85e319ea8600e0c179eda2560824db04a5c583d618a25",
+        "dimensions": [
+          1672,
+          941
+        ]
+      },
+      "visualReview": "Both heads, hair buns, shoulders and raised hand are within frame; hair bun is close to the top edge and the raised upper arm is partially occluded behind Yu Ji. Her upward glance offers a distinct pose. No image is approved or integrated into final video.",
+      "userDecision": "采用 B：抬眸相望（推荐）"
+    },
+    {
+      "version": 1,
+      "created": "2026-11-08",
+      "userFeedback": "但是这里没有遮住头顶部分，需要遮挡范围往前一点",
+      "name": "rain-shelter-reframed-v004.png",
+      "reviewStatus": "approved_by_user",
+      "generator": "built-in imagegen",
+      "transparent_background": false,
+      "inputs": [
+        {
+          "path": "assets/xiang-yu/rain-shelter-reference-v006.png",
+          "role": "user-selected B candidate, exact edit target for canopy correction",
+          "sha256": "1feb9413d730601e0fa85e319ea8600e0c179eda2560824db04a5c583d618a25",
+          "dimensions": [
+            1672,
+            941
+          ]
+        }
+      ],
+      "prompt": "Use case: precise-object-edit, identity-preserve and physically coherent scene correction. Image 1 is the EXACT edit target: keep the same two people, same close-up camera, faces, expressions, eye contact, hairstyles, red hair ribbon, burgundy robe, blue-and-bronze armor, lantern, rainy night setting, palette and crisp 16-bit pixel-art. Correct the single physical defect in the shelter: the cloak currently hangs BEHIND the heads, leaving their tops exposed. Reshape and extend the SAME dark navy cloak forward toward the camera so that it forms a real horizontal tent-like canopy OVER the woman's entire head and forehead, and ideally reaches over the warrior's head as well. The NEAR front edge of the fabric must pass visibly above and in front of their hair, not behind their heads; show a readable dark underside over their heads, with open space underneath so BOTH faces and hair remain fully visible and the two people can still look into each other's eyes. The edge should project far enough forward that vertically falling rain strikes the outside top of the cloth and runs off its outer edge, while the woman's hair and face underneath are in a dry sheltered pocket: no rain streaks or splashes passing through the canopy onto her head. Reframe slightly wider or higher if necessary to provide space above both full hair buns, but do not crop any head, eyes, or the hand holding the cloak. The warrior's one naturally connected armored arm reaches up to grip a plausible corner of the leading canopy edge; the arm comes from his shoulder, with no extra arms, hands or fingers. Yu Ji's existing hand gently holds the cloak near her chest. Keep two people exactly, coherent perspective and fabric continuity between shoulder, canopy and hand. Preserve purposeful droplets on the exposed cloth, soft amber light and selected detailed pixel-art clusters; avoid bright pinprick noise, melted anatomy, blur, text or extra people. The lower fifth stays dark for lyrics. One full 16:9 image.",
+      "output": {
+        "path": "assets/xiang-yu/rain-shelter-canopy-v006.png",
+        "sha256": "e6a697c5b8a37e73ec8a64da9a6a682c533c46aac15b67cc0a41f74cbd855593",
+        "dimensions": [
+          1672,
+          941
+        ]
+      },
+      "visualReview": "The front rim of the cloak now runs above the two heads and a dark underside reads as cover; the man's upper hair is partly occluded by the fabric. Faces and eye contact remain visible. Review-only weather masking is separately tested so added rain does not cross the sheltered faces.",
+      "note": "The user selected B as direction but requested further canopy correction; this new image requires its own explicit approval before replacing the final MV.",
+      "userDecision": "采用当前修正披风并用于 MV（推荐）",
+      "approvedProjectAsset": "assets/xiang-yu/rain-shelter-canopy-v006.png"
+    }
+  ],
+  "weatherMask": {
+    "path": "assets/xiang-yu/shelter-rain-mask-v006.svg",
+    "sha256": "f21e9d197d36d5a52db51aa74c257115ad1201380c1b4c573ad1114b54ba7721",
+    "role": "Review-approved geometric mask limits procedural rain outside the shelter for the shelter-two shot only."
+  },
+  "note": "The v003 direction and the final v004 canopy correction are retained as separate original AI outputs; earlier rejected candidates remain under .local."
+}

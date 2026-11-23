@@ -1,0 +1,625 @@
+{
+  "version": 1,
+  "project": "xiang-yu",
+  "phase": "quality-v004-candidates",
+  "generatedOn": "2026-11-08",
+  "status": "image_selection_reviewed",
+  "scope": "14 new targeted edits, one alternate edit of the same source, and one new action keyframe. Two previously approved samples are recorded separately.",
+  "notes": [
+    "The user retained the two previously approved samples, the original files where there was no apparent improvement, and approved the new camp bow keyframe.",
+    "The 14 new cleanup candidates and the additional tear alternate are retained as unselected alternatives.",
+    "Selections are not yet integrated into the MV; no Volcengine video job has been submitted as part of this image review.",
+    "Additional original images need review in their proposed roles as image-to-video starting frames before submission."
+  ],
+  "records": [
+    {
+      "id": "concern",
+      "kind": "targeted-edit",
+      "reviewStatus": "not_selected",
+      "recommendation": "keep_original",
+      "tool": "built-in image_gen.imagegen",
+      "inputs": [
+        {
+          "repoPath": "assets/xiang-yu/concern-v001.png",
+          "sha256": "6426fa8c1730e9eb5ba6660db628a8ec0187eac469561e6d222dabadad1adfd1",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "role": "exact edit target"
+        }
+      ],
+      "output": {
+        "repoPath": "assets/xiang-yu/quality-v004-candidates/concern-v001-qc-v004.png",
+        "sha256": "d15432fd1315fb896e5de5847d71257199b617a0c2ad1fb7d5d7cf62b6bd562f",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "originalToolOutputSha256": "d15432fd1315fb896e5de5847d71257199b617a0c2ad1fb7d5d7cf62b6bd562f"
+      },
+      "reviewDate": "2026-11-08",
+      "reviewFeedback": "可以，没明显改善的就保留原图，之前选的 A、B 保持不变。营帐低头首帧也可以",
+      "argumentsNormalizedForRepository": {
+        "referenced_image_paths": [
+          "assets/xiang-yu/concern-v001.png"
+        ],
+        "prompt": "Use case: identity-preserve. Image 1 is the exact existing 16:9 pixel-art MV frame and the edit target. Correct distracting isolated dark or bright speckles and incoherent small noise on the specified exposed skin, while preserving meaningful skin shading and the crisp, deliberate 16-bit pixel clusters. Treat this as a careful local quality correction, not a new interpretation or a beauty makeover. Keep the exact people, face shapes, expressions, gaze, hairstyle, costumes, hand poses, object contacts, layout, lighting, palette, scenery and original overall composition. Preserve all intentional gold armor highlights, embroidered details, eye catchlights, rain, snow and water reflections when present. Never blur the whole image or create smooth plastic faces, sharpening halos, extra people or fingers, new props, letters or watermark. Keep the original 16:9 framing and visual identity.\n\nTargeted details for this exact frame: Clean small distracting skin speckles on the warrior's face and neck and on the woman's face and hands. Preserve their concerned expressions, both hands and the clearly visible scratch on his shoulder armor; the scratch is intentional.",
+        "transparent_background": false
+      }
+    },
+    {
+      "id": "hair_binding",
+      "kind": "targeted-edit",
+      "reviewStatus": "not_selected",
+      "recommendation": "keep_original",
+      "tool": "built-in image_gen.imagegen",
+      "inputs": [
+        {
+          "repoPath": "assets/xiang-yu/hair-binding-v001.png",
+          "sha256": "48a34b7d2c93c29c2d10525851896a82fcdac6a9141dd9ec93c76a02400495a2",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "role": "exact edit target"
+        }
+      ],
+      "output": {
+        "repoPath": "assets/xiang-yu/quality-v004-candidates/hair-binding-v001-qc-v004.png",
+        "sha256": "db7c6264fdeff902d4c72f813c43c36810db9c171eb893a4dee56c9ef87497bc",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "originalToolOutputSha256": "db7c6264fdeff902d4c72f813c43c36810db9c171eb893a4dee56c9ef87497bc"
+      },
+      "reviewDate": "2026-11-08",
+      "reviewFeedback": "可以，没明显改善的就保留原图，之前选的 A、B 保持不变。营帐低头首帧也可以",
+      "argumentsNormalizedForRepository": {
+        "referenced_image_paths": [
+          "assets/xiang-yu/hair-binding-v001.png"
+        ],
+        "prompt": "Use case: identity-preserve. Image 1 is the exact existing 16:9 pixel-art MV frame and the edit target. Correct distracting isolated dark or bright speckles and incoherent small noise on the specified exposed skin, while preserving meaningful skin shading and the crisp, deliberate 16-bit pixel clusters. Treat this as a careful local quality correction, not a new interpretation or a beauty makeover. Keep the exact people, face shapes, expressions, gaze, hairstyle, costumes, hand poses, object contacts, layout, lighting, palette, scenery and original overall composition. Preserve all intentional gold armor highlights, embroidered details, eye catchlights, rain, snow and water reflections when present. Never blur the whole image or create smooth plastic faces, sharpening halos, extra people or fingers, new props, letters or watermark. Keep the original 16:9 framing and visual identity.\n\nTargeted details for this exact frame: Clean small distracting speckles on the warrior's face and on the woman's face and hands. Preserve her two hands tying the existing red ribbon around his hair and keep the knot, gaze, seated pose and all fingers.",
+        "transparent_background": false
+      }
+    },
+    {
+      "id": "mending",
+      "kind": "targeted-edit",
+      "reviewStatus": "not_selected",
+      "recommendation": "keep_original",
+      "tool": "built-in image_gen.imagegen",
+      "inputs": [
+        {
+          "repoPath": "assets/xiang-yu/mending-v001.png",
+          "sha256": "d3c7fa8bec66918a939437a720b5b55f75916fdd8d61ade16cdfc4b810b2dd6c",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "role": "exact edit target"
+        }
+      ],
+      "output": {
+        "repoPath": "assets/xiang-yu/quality-v004-candidates/mending-v001-qc-v004.png",
+        "sha256": "455b840114fc8bbc61f3498c72bb4dd854b1ffaa4370f580087c2c28fc10e71c",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "originalToolOutputSha256": "455b840114fc8bbc61f3498c72bb4dd854b1ffaa4370f580087c2c28fc10e71c"
+      },
+      "reviewDate": "2026-11-08",
+      "reviewFeedback": "可以，没明显改善的就保留原图，之前选的 A、B 保持不变。营帐低头首帧也可以",
+      "argumentsNormalizedForRepository": {
+        "referenced_image_paths": [
+          "assets/xiang-yu/mending-v001.png"
+        ],
+        "prompt": "Use case: identity-preserve. Image 1 is the exact existing 16:9 pixel-art MV frame and the edit target. Correct distracting isolated dark or bright speckles and incoherent small noise on the specified exposed skin, while preserving meaningful skin shading and the crisp, deliberate 16-bit pixel clusters. Treat this as a careful local quality correction, not a new interpretation or a beauty makeover. Keep the exact people, face shapes, expressions, gaze, hairstyle, costumes, hand poses, object contacts, layout, lighting, palette, scenery and original overall composition. Preserve all intentional gold armor highlights, embroidered details, eye catchlights, rain, snow and water reflections when present. Never blur the whole image or create smooth plastic faces, sharpening halos, extra people or fingers, new props, letters or watermark. Keep the original 16:9 framing and visual identity.\n\nTargeted details for this exact frame: Clean distracting pinpoints only on the two visible faces and exposed hands. Preserve the woman's needle, thread and exact contact with the dark cloth, and the seated warrior's two hands and spear.",
+        "transparent_background": false
+      }
+    },
+    {
+      "id": "rain_shelter",
+      "kind": "targeted-edit",
+      "reviewStatus": "not_selected",
+      "recommendation": "keep_original",
+      "tool": "built-in image_gen.imagegen",
+      "inputs": [
+        {
+          "repoPath": "assets/xiang-yu/rain-shelter-v001.png",
+          "sha256": "7de47585836bc911c44fa0ef6a4df1757b117f8421fde56942f96e68a3ab56a8",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "role": "exact edit target"
+        }
+      ],
+      "output": {
+        "repoPath": "assets/xiang-yu/quality-v004-candidates/rain-shelter-v001-qc-v004.png",
+        "sha256": "fcb30ee01cd3996b636b009f324cd9137910f1ab6c1e250421493dc0e36d3823",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "originalToolOutputSha256": "fcb30ee01cd3996b636b009f324cd9137910f1ab6c1e250421493dc0e36d3823"
+      },
+      "reviewDate": "2026-11-08",
+      "reviewFeedback": "可以，没明显改善的就保留原图，之前选的 A、B 保持不变。营帐低头首帧也可以",
+      "argumentsNormalizedForRepository": {
+        "referenced_image_paths": [
+          "assets/xiang-yu/rain-shelter-v001.png"
+        ],
+        "prompt": "Use case: identity-preserve. Image 1 is the exact existing 16:9 pixel-art MV frame and the edit target. Correct distracting isolated dark or bright speckles and incoherent small noise on the specified exposed skin, while preserving meaningful skin shading and the crisp, deliberate 16-bit pixel clusters. Treat this as a careful local quality correction, not a new interpretation or a beauty makeover. Keep the exact people, face shapes, expressions, gaze, hairstyle, costumes, hand poses, object contacts, layout, lighting, palette, scenery and original overall composition. Preserve all intentional gold armor highlights, embroidered details, eye catchlights, rain, snow and water reflections when present. Never blur the whole image or create smooth plastic faces, sharpening halos, extra people or fingers, new props, letters or watermark. Keep the original 16:9 framing and visual identity.\n\nTargeted details for this exact frame: Clean small unwanted skin speckles on the two faces and exposed hands. Their solemn expressions and the hands holding the cloak must remain. Preserve all rain streaks, raindrops on fabric, wet glints and water reflections because they are intentional.",
+        "transparent_background": false
+      }
+    },
+    {
+      "id": "snow_hairpin",
+      "kind": "targeted-edit",
+      "reviewStatus": "not_selected",
+      "recommendation": "keep_original",
+      "tool": "built-in image_gen.imagegen",
+      "inputs": [
+        {
+          "repoPath": "assets/xiang-yu/snow-hairpin-v001.png",
+          "sha256": "d7c43180685b6233db1a49d2887b7caeaa3bf7028aa74bd0209106b68d7ec111",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "role": "exact edit target"
+        }
+      ],
+      "output": {
+        "repoPath": "assets/xiang-yu/quality-v004-candidates/snow-hairpin-v001-qc-v004.png",
+        "sha256": "248ef505650f116d8c918b58d667b4dcbcf9f2138f166135237fe154cfe6c9f8",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "originalToolOutputSha256": "248ef505650f116d8c918b58d667b4dcbcf9f2138f166135237fe154cfe6c9f8"
+      },
+      "reviewDate": "2026-11-08",
+      "reviewFeedback": "可以，没明显改善的就保留原图，之前选的 A、B 保持不变。营帐低头首帧也可以",
+      "argumentsNormalizedForRepository": {
+        "referenced_image_paths": [
+          "assets/xiang-yu/snow-hairpin-v001.png"
+        ],
+        "prompt": "Use case: identity-preserve. Image 1 is the exact existing 16:9 pixel-art MV frame and the edit target. Correct distracting isolated dark or bright speckles and incoherent small noise on the specified exposed skin, while preserving meaningful skin shading and the crisp, deliberate 16-bit pixel clusters. Treat this as a careful local quality correction, not a new interpretation or a beauty makeover. Keep the exact people, face shapes, expressions, gaze, hairstyle, costumes, hand poses, object contacts, layout, lighting, palette, scenery and original overall composition. Preserve all intentional gold armor highlights, embroidered details, eye catchlights, rain, snow and water reflections when present. Never blur the whole image or create smooth plastic faces, sharpening halos, extra people or fingers, new props, letters or watermark. Keep the original 16:9 framing and visual identity.\n\nTargeted details for this exact frame: Clean distracting speckles on the two faces and the visible hands. Preserve the golden hairpin's position and contact with her hair, their poses and all falling snow and snow highlights.",
+        "transparent_background": false
+      }
+    },
+    {
+      "id": "spring_conversation",
+      "kind": "targeted-edit",
+      "reviewStatus": "not_selected",
+      "recommendation": "keep_original",
+      "tool": "built-in image_gen.imagegen",
+      "inputs": [
+        {
+          "repoPath": "assets/xiang-yu/spring-conversation-v001.png",
+          "sha256": "7c8f2f47e353650a997857d80f9cadf6fd9893ab2122750fecfa0ad65c71caf8",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "role": "exact edit target"
+        }
+      ],
+      "output": {
+        "repoPath": "assets/xiang-yu/quality-v004-candidates/spring-conversation-v001-qc-v004.png",
+        "sha256": "45ff2bd06286f6a66247b4cf654d6886d7f6643fcbcf0a4d88b613616edd6bf7",
+        "dimensions": [
+          1671,
+          941
+        ],
+        "originalToolOutputSha256": "45ff2bd06286f6a66247b4cf654d6886d7f6643fcbcf0a4d88b613616edd6bf7"
+      },
+      "reviewDate": "2026-11-08",
+      "reviewFeedback": "可以，没明显改善的就保留原图，之前选的 A、B 保持不变。营帐低头首帧也可以",
+      "argumentsNormalizedForRepository": {
+        "referenced_image_paths": [
+          "assets/xiang-yu/spring-conversation-v001.png"
+        ],
+        "prompt": "Use case: identity-preserve. Image 1 is the exact existing 16:9 pixel-art MV frame and the edit target. Correct distracting isolated dark or bright speckles and incoherent small noise on the specified exposed skin, while preserving meaningful skin shading and the crisp, deliberate 16-bit pixel clusters. Treat this as a careful local quality correction, not a new interpretation or a beauty makeover. Keep the exact people, face shapes, expressions, gaze, hairstyle, costumes, hand poses, object contacts, layout, lighting, palette, scenery and original overall composition. Preserve all intentional gold armor highlights, embroidered details, eye catchlights, rain, snow and water reflections when present. Never blur the whole image or create smooth plastic faces, sharpening halos, extra people or fingers, new props, letters or watermark. Keep the original 16:9 framing and visual identity.\n\nTargeted details for this exact frame: Clean small unwanted speckles on both characters' faces and exposed hands. Preserve their exact expressions, woman's chin-on-hand pose, the horse, bright stream reflections, blossoms and willow foliage.",
+        "transparent_background": false
+      }
+    },
+    {
+      "id": "spring_mud",
+      "kind": "targeted-edit",
+      "reviewStatus": "not_selected",
+      "recommendation": "keep_original",
+      "tool": "built-in image_gen.imagegen",
+      "inputs": [
+        {
+          "repoPath": "assets/xiang-yu/spring-mud-v001.png",
+          "sha256": "db6c15126da9fa5fe72b4af54165d7a31568a6bfa8faeaa617f07bb970886aaf",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "role": "exact edit target"
+        }
+      ],
+      "output": {
+        "repoPath": "assets/xiang-yu/quality-v004-candidates/spring-mud-v001-qc-v004.png",
+        "sha256": "079e798a4dd27ee88b9432521dc214fe8fbc9f3600e7947c4b5f447f8986838c",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "originalToolOutputSha256": "079e798a4dd27ee88b9432521dc214fe8fbc9f3600e7947c4b5f447f8986838c"
+      },
+      "reviewDate": "2026-11-08",
+      "reviewFeedback": "可以，没明显改善的就保留原图，之前选的 A、B 保持不变。营帐低头首帧也可以",
+      "argumentsNormalizedForRepository": {
+        "referenced_image_paths": [
+          "assets/xiang-yu/spring-mud-v001.png"
+        ],
+        "prompt": "Use case: identity-preserve. Image 1 is the exact existing 16:9 pixel-art MV frame and the edit target. Correct distracting isolated dark or bright speckles and incoherent small noise on the specified exposed skin, while preserving meaningful skin shading and the crisp, deliberate 16-bit pixel clusters. Treat this as a careful local quality correction, not a new interpretation or a beauty makeover. Keep the exact people, face shapes, expressions, gaze, hairstyle, costumes, hand poses, object contacts, layout, lighting, palette, scenery and original overall composition. Preserve all intentional gold armor highlights, embroidered details, eye catchlights, rain, snow and water reflections when present. Never blur the whole image or create smooth plastic faces, sharpening halos, extra people or fingers, new props, letters or watermark. Keep the original 16:9 framing and visual identity.\n\nTargeted details for this exact frame: Clean distracting speckles on the warrior's face and the two characters' exposed hands; preserve the woman's face as-is. Preserve the exact action: the warrior carefully wipes her finger with the existing small cloth, without changing any hand or finger contact. Keep the sparkling stream and flowers.",
+        "transparent_background": false
+      }
+    },
+    {
+      "id": "willow",
+      "kind": "targeted-edit",
+      "reviewStatus": "not_selected",
+      "recommendation": "keep_original",
+      "tool": "built-in image_gen.imagegen",
+      "inputs": [
+        {
+          "repoPath": "assets/xiang-yu/willow-v001.png",
+          "sha256": "c655b24e305f225929cf72e9ffb472f1b2d0f7a98f97276766f80a61369db09d",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "role": "exact edit target"
+        }
+      ],
+      "output": {
+        "repoPath": "assets/xiang-yu/quality-v004-candidates/willow-v001-qc-v004.png",
+        "sha256": "1bb6cce903700c048f9f156565e99528f6f7c47037d0164f5b9d64204da46e86",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "originalToolOutputSha256": "1bb6cce903700c048f9f156565e99528f6f7c47037d0164f5b9d64204da46e86"
+      },
+      "reviewDate": "2026-11-08",
+      "reviewFeedback": "可以，没明显改善的就保留原图，之前选的 A、B 保持不变。营帐低头首帧也可以",
+      "argumentsNormalizedForRepository": {
+        "referenced_image_paths": [
+          "assets/xiang-yu/willow-v001.png"
+        ],
+        "prompt": "Use case: identity-preserve. Image 1 is the exact existing 16:9 pixel-art MV frame and the edit target. Correct distracting isolated dark or bright speckles and incoherent small noise on the specified exposed skin, while preserving meaningful skin shading and the crisp, deliberate 16-bit pixel clusters. Treat this as a careful local quality correction, not a new interpretation or a beauty makeover. Keep the exact people, face shapes, expressions, gaze, hairstyle, costumes, hand poses, object contacts, layout, lighting, palette, scenery and original overall composition. Preserve all intentional gold armor highlights, embroidered details, eye catchlights, rain, snow and water reflections when present. Never blur the whole image or create smooth plastic faces, sharpening halos, extra people or fingers, new props, letters or watermark. Keep the original 16:9 framing and visual identity.\n\nTargeted details for this exact frame: Clean small distracting speckles on the warrior's cheek and the woman's face and exposed hands. Preserve the same willow sprig, both hands placing it into the same armor fastener, and the tender expressions.",
+        "transparent_background": false
+      }
+    },
+    {
+      "id": "warrior_tear",
+      "kind": "targeted-edit",
+      "reviewStatus": "not_selected",
+      "recommendation": "keep_original",
+      "tool": "built-in image_gen.imagegen",
+      "inputs": [
+        {
+          "repoPath": "assets/xiang-yu/warrior-tear-v001.png",
+          "sha256": "653889aea138cf188583709c7cf322f471762f58c8791ea8f4606de25aa6725a",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "role": "exact edit target"
+        }
+      ],
+      "output": {
+        "repoPath": "assets/xiang-yu/quality-v004-candidates/warrior-tear-v001-qc-v004.png",
+        "sha256": "b20e8fa79bd1ee79c36af11a6211d8e941212428e19ef3089dd830be329364aa",
+        "dimensions": [
+          1671,
+          941
+        ],
+        "originalToolOutputSha256": "b20e8fa79bd1ee79c36af11a6211d8e941212428e19ef3089dd830be329364aa"
+      },
+      "reviewDate": "2026-11-08",
+      "reviewFeedback": "可以，没明显改善的就保留原图，之前选的 A、B 保持不变。营帐低头首帧也可以",
+      "argumentsNormalizedForRepository": {
+        "referenced_image_paths": [
+          "assets/xiang-yu/warrior-tear-v001.png"
+        ],
+        "prompt": "Use case: identity-preserve. Image 1 is the exact existing 16:9 pixel-art MV frame and the edit target. Correct distracting isolated dark or bright speckles and incoherent small noise on the specified exposed skin, while preserving meaningful skin shading and the crisp, deliberate 16-bit pixel clusters. Treat this as a careful local quality correction, not a new interpretation or a beauty makeover. Keep the exact people, face shapes, expressions, gaze, hairstyle, costumes, hand poses, object contacts, layout, lighting, palette, scenery and original overall composition. Preserve all intentional gold armor highlights, embroidered details, eye catchlights, rain, snow and water reflections when present. Never blur the whole image or create smooth plastic faces, sharpening halos, extra people or fingers, new props, letters or watermark. Keep the original 16:9 framing and visual identity.\n\nTargeted details for this exact frame: Use a LIGHT touch, close to the approved subtle warrior sample: reduce only a few distracting pinpricks on the visible cheek and neck while preserving natural rugged skin, expression, eye, and identity. The small tear or moist eye highlight is intentional and must remain.",
+        "transparent_background": false
+      }
+    },
+    {
+      "id": "yuji_close",
+      "kind": "targeted-edit",
+      "reviewStatus": "not_selected",
+      "recommendation": "keep_original",
+      "tool": "built-in image_gen.imagegen",
+      "inputs": [
+        {
+          "repoPath": "assets/xiang-yu/yuji-close-v002.png",
+          "sha256": "9b46ae9f0dab8e6781211f7b0498fcd780011a30127e6cd20cd47abfacc47d64",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "role": "exact edit target"
+        }
+      ],
+      "output": {
+        "repoPath": "assets/xiang-yu/quality-v004-candidates/yuji-close-v002-qc-v004.png",
+        "sha256": "ef9c8e3c88d6eca2d177ce82765234a3f5387c67fec4ca2c8f1ce2ae8e19926f",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "originalToolOutputSha256": "ef9c8e3c88d6eca2d177ce82765234a3f5387c67fec4ca2c8f1ce2ae8e19926f"
+      },
+      "reviewDate": "2026-11-08",
+      "reviewFeedback": "可以，没明显改善的就保留原图，之前选的 A、B 保持不变。营帐低头首帧也可以",
+      "argumentsNormalizedForRepository": {
+        "referenced_image_paths": [
+          "assets/xiang-yu/yuji-close-v002.png"
+        ],
+        "prompt": "Use case: identity-preserve. Image 1 is the exact existing 16:9 pixel-art MV frame and the edit target. Correct distracting isolated dark or bright speckles and incoherent small noise on the specified exposed skin, while preserving meaningful skin shading and the crisp, deliberate 16-bit pixel clusters. Treat this as a careful local quality correction, not a new interpretation or a beauty makeover. Keep the exact people, face shapes, expressions, gaze, hairstyle, costumes, hand poses, object contacts, layout, lighting, palette, scenery and original overall composition. Preserve all intentional gold armor highlights, embroidered details, eye catchlights, rain, snow and water reflections when present. Never blur the whole image or create smooth plastic faces, sharpening halos, extra people or fingers, new props, letters or watermark. Keep the original 16:9 framing and visual identity.\n\nTargeted details for this exact frame: Use a LIGHT touch: reduce only distracting isolated dots in the woman's cheek and neck, leaving the original facial texture and solemn expression. Her tear-like eye highlights are intentional: preserve them, both hands and the ribbon.",
+        "transparent_background": false
+      }
+    },
+    {
+      "id": "armor_detail",
+      "kind": "targeted-edit",
+      "reviewStatus": "not_selected",
+      "recommendation": "keep_original",
+      "tool": "built-in image_gen.imagegen",
+      "inputs": [
+        {
+          "repoPath": "assets/xiang-yu/armor-detail-v003.png",
+          "sha256": "ab781bf8a1b0fb00a79b2963d455b9d1671e8fac19150bd90522409a063ad04e",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "role": "exact edit target"
+        }
+      ],
+      "output": {
+        "repoPath": "assets/xiang-yu/quality-v004-candidates/armor-detail-v003-qc-v004.png",
+        "sha256": "c9a9d95448cb9aeafbaaeb92943aa711e863d1ce01a1d97a5e9c424df549e567",
+        "dimensions": [
+          1671,
+          941
+        ],
+        "originalToolOutputSha256": "c9a9d95448cb9aeafbaaeb92943aa711e863d1ce01a1d97a5e9c424df549e567"
+      },
+      "reviewDate": "2026-11-08",
+      "reviewFeedback": "可以，没明显改善的就保留原图，之前选的 A、B 保持不变。营帐低头首帧也可以",
+      "argumentsNormalizedForRepository": {
+        "referenced_image_paths": [
+          "assets/xiang-yu/armor-detail-v003.png"
+        ],
+        "prompt": "Use case: identity-preserve. Image 1 is the exact existing 16:9 pixel-art MV frame and the edit target. Correct distracting isolated dark or bright speckles and incoherent small noise on the specified exposed skin, while preserving meaningful skin shading and the crisp, deliberate 16-bit pixel clusters. Treat this as a careful local quality correction, not a new interpretation or a beauty makeover. Keep the exact people, face shapes, expressions, gaze, hairstyle, costumes, hand poses, object contacts, layout, lighting, palette, scenery and original overall composition. Preserve all intentional gold armor highlights, embroidered details, eye catchlights, rain, snow and water reflections when present. Never blur the whole image or create smooth plastic faces, sharpening halos, extra people or fingers, new props, letters or watermark. Keep the original 16:9 framing and visual identity.\n\nTargeted details for this exact frame: Clean only distracting isolated pinpoints on the visible hand. Keep its fingers and natural skin shading; do not change its grip on the green willow sprig. The prominent scratches and ornate gold glints on the dark armor are intentional and must stay.",
+        "transparent_background": false
+      }
+    },
+    {
+      "id": "ribbon_hands",
+      "kind": "targeted-edit",
+      "reviewStatus": "not_selected",
+      "recommendation": "keep_original",
+      "tool": "built-in image_gen.imagegen",
+      "inputs": [
+        {
+          "repoPath": "assets/xiang-yu/ribbon-hands-v003.png",
+          "sha256": "96eac863cba5abc0141b667360680d3f6c7033ec50f1f6ed31a344780a7217c9",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "role": "exact edit target"
+        }
+      ],
+      "output": {
+        "repoPath": "assets/xiang-yu/quality-v004-candidates/ribbon-hands-v003-qc-v004.png",
+        "sha256": "5beefa374ef05fb487ddbe6ca53c851d48e5f43efcd0fa5f31fbf3d1c266f51f",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "originalToolOutputSha256": "5beefa374ef05fb487ddbe6ca53c851d48e5f43efcd0fa5f31fbf3d1c266f51f"
+      },
+      "reviewDate": "2026-11-08",
+      "reviewFeedback": "可以，没明显改善的就保留原图，之前选的 A、B 保持不变。营帐低头首帧也可以",
+      "argumentsNormalizedForRepository": {
+        "referenced_image_paths": [
+          "assets/xiang-yu/ribbon-hands-v003.png"
+        ],
+        "prompt": "Use case: identity-preserve. Image 1 is the exact existing 16:9 pixel-art MV frame and the edit target. Correct distracting isolated dark or bright speckles and incoherent small noise on the specified exposed skin, while preserving meaningful skin shading and the crisp, deliberate 16-bit pixel clusters. Treat this as a careful local quality correction, not a new interpretation or a beauty makeover. Keep the exact people, face shapes, expressions, gaze, hairstyle, costumes, hand poses, object contacts, layout, lighting, palette, scenery and original overall composition. Preserve all intentional gold armor highlights, embroidered details, eye catchlights, rain, snow and water reflections when present. Never blur the whole image or create smooth plastic faces, sharpening halos, extra people or fingers, new props, letters or watermark. Keep the original 16:9 framing and visual identity.\n\nTargeted details for this exact frame: Clean distracting isolated pinpoints on the exposed hands while retaining natural creases and highlights. Preserve the exact hand anatomy, both grips and the single folded red ribbon's shape and material; do not alter their contact or the armor and embroidered sleeve.",
+        "transparent_background": false
+      }
+    },
+    {
+      "id": "ribbon",
+      "kind": "targeted-edit",
+      "reviewStatus": "not_selected",
+      "recommendation": "keep_original",
+      "tool": "built-in image_gen.imagegen",
+      "inputs": [
+        {
+          "repoPath": "assets/xiang-yu/ribbon-v002.png",
+          "sha256": "b1c07789597c116459cc553e06589ec993021650ab861055e14ae1bb35021567",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "role": "exact edit target"
+        }
+      ],
+      "output": {
+        "repoPath": "assets/xiang-yu/quality-v004-candidates/ribbon-v002-qc-v004.png",
+        "sha256": "34850211bd2643ef3570dcb2de0dc098303a1732c481ec84cea0f3ec052cc57c",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "originalToolOutputSha256": "34850211bd2643ef3570dcb2de0dc098303a1732c481ec84cea0f3ec052cc57c"
+      },
+      "reviewDate": "2026-11-08",
+      "reviewFeedback": "可以，没明显改善的就保留原图，之前选的 A、B 保持不变。营帐低头首帧也可以",
+      "argumentsNormalizedForRepository": {
+        "referenced_image_paths": [
+          "assets/xiang-yu/ribbon-v002.png"
+        ],
+        "prompt": "Use case: identity-preserve. Image 1 is the exact existing 16:9 pixel-art MV frame and the edit target. Correct distracting isolated dark or bright speckles and incoherent small noise on the specified exposed skin, while preserving meaningful skin shading and the crisp, deliberate 16-bit pixel clusters. Treat this as a careful local quality correction, not a new interpretation or a beauty makeover. Keep the exact people, face shapes, expressions, gaze, hairstyle, costumes, hand poses, object contacts, layout, lighting, palette, scenery and original overall composition. Preserve all intentional gold armor highlights, embroidered details, eye catchlights, rain, snow and water reflections when present. Never blur the whole image or create smooth plastic faces, sharpening halos, extra people or fingers, new props, letters or watermark. Keep the original 16:9 framing and visual identity.\n\nTargeted details for this exact frame: Clean distracting isolated pinpoints on both hands while retaining natural creases and highlights. Preserve the exact hand shapes, fingers, initial letting-go gesture and the single draped red ribbon's shape and contact.",
+        "transparent_background": false
+      }
+    },
+    {
+      "id": "hairpin_close",
+      "kind": "targeted-edit",
+      "reviewStatus": "not_selected",
+      "recommendation": "keep_original",
+      "tool": "built-in image_gen.imagegen",
+      "inputs": [
+        {
+          "repoPath": "assets/xiang-yu/hairpin-close-v003.png",
+          "sha256": "16c266b3a674107f5a99731e9960e4d5d2343fd757cb9da6fc92bf9b93883945",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "role": "exact edit target"
+        }
+      ],
+      "output": {
+        "repoPath": "assets/xiang-yu/quality-v004-candidates/hairpin-close-v003-qc-v004.png",
+        "sha256": "1c0cad38b8463919294c78ec75712359e38b0eccddcf887b2b8dd4867563f1b1",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "originalToolOutputSha256": "1c0cad38b8463919294c78ec75712359e38b0eccddcf887b2b8dd4867563f1b1"
+      },
+      "userFeedback": "原图反而亮点噪点更少",
+      "reviewNotes": "The candidate provides no clear improvement in the reviewed highlights; retain the original as the proposed choice. The candidate is preserved for comparison.",
+      "reviewDate": "2026-11-08",
+      "reviewFeedback": "可以，没明显改善的就保留原图，之前选的 A、B 保持不变。营帐低头首帧也可以",
+      "argumentsNormalizedForRepository": {
+        "referenced_image_paths": [
+          "assets/xiang-yu/hairpin-close-v003.png"
+        ],
+        "prompt": "Use case: identity-preserve. Image 1 is the exact existing 16:9 pixel-art MV frame and the edit target. Correct distracting isolated dark or bright speckles and incoherent small noise on the specified exposed skin, while preserving meaningful skin shading and the crisp, deliberate 16-bit pixel clusters. Treat this as a careful local quality correction, not a new interpretation or a beauty makeover. Keep the exact people, face shapes, expressions, gaze, hairstyle, costumes, hand poses, object contacts, layout, lighting, palette, scenery and original overall composition. Preserve all intentional gold armor highlights, embroidered details, eye catchlights, rain, snow and water reflections when present. Never blur the whole image or create smooth plastic faces, sharpening halos, extra people or fingers, new props, letters or watermark. Keep the original 16:9 framing and visual identity.\n\nTargeted details for this exact frame: Use a LIGHT touch on distracting skin pinpoints on the visible hand and woman's cheek only. Preserve the exact hand pose, gold hairpin and contact, hair strands, jewelry, face profile, snow and fine pixel-art texture.",
+        "transparent_background": false
+      }
+    },
+    {
+      "id": "camp_bow_keyframe",
+      "kind": "new-action-keyframe",
+      "reviewStatus": "approved",
+      "recommendation": "user_approved_keyframe",
+      "tool": "built-in image_gen.imagegen",
+      "inputs": [
+        {
+          "repoPath": "assets/xiang-yu/camp-v001.png",
+          "sha256": "5a9f344b69c2234a59356aca608d78341ee44160c796cec3dac0163523912032",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "role": "scene and style reference"
+        },
+        {
+          "repoPath": "assets/xiang-yu/quality-v004-samples/farewell-candidate-v004.png",
+          "sha256": "9042c109267c08d0eaa5e805d516487599a273de8ad12a02a06eda3fe601db26",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "role": "user-approved character reference"
+        },
+        {
+          "repoPath": "assets/xiang-yu/characters-v001.png",
+          "sha256": "e2322bd350e4abd3af128ad7664646c0a8251f4c34ff12a232446cd3087f999f",
+          "dimensions": [
+            1536,
+            1024
+          ],
+          "role": "full-body costume reference"
+        }
+      ],
+      "output": {
+        "repoPath": "assets/xiang-yu/quality-v004-candidates/camp-bow-keyframe-v004.png",
+        "sha256": "5655d90edfeaec6857dbbc79bdb6ad7137a2f1b64285de4f46f8fcbe5bfe2bf1",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "originalToolOutputSha256": "5655d90edfeaec6857dbbc79bdb6ad7137a2f1b64285de4f46f8fcbe5bfe2bf1"
+      },
+      "reviewDate": "2026-11-08",
+      "reviewFeedback": "可以，没明显改善的就保留原图，之前选的 A、B 保持不变。营帐低头首帧也可以",
+      "argumentsNormalizedForRepository": {
+        "referenced_image_paths": [
+          "assets/xiang-yu/camp-v001.png",
+          "assets/xiang-yu/quality-v004-samples/farewell-candidate-v004.png",
+          "assets/xiang-yu/characters-v001.png"
+        ],
+        "prompt": "Use case: illustration-story. Create a new 16:9 cinematic first frame for the SAME historical Chinese pixel-art MV. Image 1 is the exact riverside tent, colors and lighting reference. Image 2 is the user-approved facial identity, hair, costume, armor and 16-bit pixel-art style reference for Xiang Yu and Yu Ji. Image 3 is a supporting full-body costume and silhouette reference, not a sprite-sheet layout. \nShow exactly the same two adult characters standing face-to-face inside that moonlit tent. Use a clear medium-long, eye-level view (roughly thigh-up), with Xiang Yu on the left in navy-bronze armor and Yu Ji on the right in her deep-red robe. Keep enough space between them to read a future slow simultaneous lowering of their heads. At this initial moment their heads are upright, eyes softly meeting, hands resting naturally by their sides; their solemn expressions convey quiet farewell. Do not add extra people, hands, weapons in use, text or watermark. Keep the lamp, tent drapes, distant river and mountains, gold/crimson/navy palette, and a dark quiet lower area for later subtitles. Use coherent crisp 16-bit pixel clusters, clear natural hands, calm skin without random speckle, no plastic smoothing and no motion blur. This is a single clean full-frame still, not a sequence or contact sheet.",
+        "transparent_background": false
+      }
+    },
+    {
+      "id": "warrior_tear_gentle",
+      "kind": "targeted-edit",
+      "reviewStatus": "not_selected",
+      "recommendation": "keep_original",
+      "tool": "built-in image_gen.imagegen",
+      "inputs": [
+        {
+          "repoPath": "assets/xiang-yu/warrior-tear-v001.png",
+          "sha256": "653889aea138cf188583709c7cf322f471762f58c8791ea8f4606de25aa6725a",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "role": "exact edit target"
+        },
+        {
+          "repoPath": "assets/xiang-yu/quality-v004-samples/warrior-gentle-candidate-v004.png",
+          "sha256": "86c3a941f4be08de79c57975e58cab1ecaddf63f4ccf033880bd1b0c0269550b",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "role": "user-approved light cleanup style reference"
+        }
+      ],
+      "output": {
+        "repoPath": "assets/xiang-yu/quality-v004-candidates/warrior-tear-v001-qc-v004-gentle.png",
+        "sha256": "896c450cc9155c6d475396c28cade161fe443d916c470e4b03b0c85bfdbc32a5",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "originalToolOutputSha256": "896c450cc9155c6d475396c28cade161fe443d916c470e4b03b0c85bfdbc32a5"
+      },
+      "reviewDate": "2026-11-08",
+      "reviewFeedback": "可以，没明显改善的就保留原图，之前选的 A、B 保持不变。营帐低头首帧也可以",
+      "argumentsNormalizedForRepository": {
+        "referenced_image_paths": [
+          "assets/xiang-yu/warrior-tear-v001.png",
+          "assets/xiang-yu/quality-v004-samples/warrior-gentle-candidate-v004.png"
+        ],
+        "prompt": "Use case: identity-preserve. Image 1 is the EXACT edit target. Image 2 is a user-approved reference for the LIGHT level of facial cleanup and the same character's rugged pixel-art skin texture; it is not a composition reference.\nEdit image 1 conservatively: reduce only isolated, distracting pinprick speckles on the warrior's cheek and neck, while retaining most of the original irregular dither, light-and-shadow clusters, and rugged skin character. The cleanup must be visually subtle and should NOT erase all stubble or flatten the cheek. Do not redraw or beautify the face. Preserve the exact face geometry, eyebrow angle, downward gaze, nose and neutral mouth from image 1, including the small wet tear highlight at the eye; preserve hair and red ties, armor, lamp, tent, moonlit river and the framing. Retain pixel art's deliberately stepped clusters. No global smoothing, plastic skin, blur, sharpening halos, new people, props, text or watermark. Keep the same 16:9 framing and comparable image dimensions.",
+        "transparent_background": false
+      }
+    }
+  ],
+  "repositoryPrivacyNote": "Input paths are repository-relative and private original output paths are omitted; original call records are retained locally. Prompts, non-path arguments, and recorded checksums remain unchanged."
+}

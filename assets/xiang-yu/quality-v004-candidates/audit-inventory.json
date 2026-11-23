@@ -1,0 +1,1096 @@
+{
+  "version": 1,
+  "shotCount": 57,
+  "items": [
+    {
+      "index": 1,
+      "name": "armor-detail-v003.png",
+      "roles": [
+        "timeline_asset"
+      ],
+      "shots": [
+        "remembered-promise"
+      ],
+      "sha256": "ab781bf8a1b0fb00a79b2963d455b9d1671e8fac19150bd90522409a063ad04e",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "colorType": 2,
+      "disposition": "user_selected_original",
+      "candidateForComparison": "assets/xiang-yu/quality-v004-candidates/armor-detail-v003-qc-v004.png",
+      "selectedRepoPath": "assets/xiang-yu/armor-detail-v003.png",
+      "selection": "original",
+      "reviewRecommendation": "keep_original_when_no_clear_improvement"
+    },
+    {
+      "index": 2,
+      "name": "battle-banner-v003.png",
+      "roles": [
+        "timeline_asset"
+      ],
+      "shots": [
+        "battle-two"
+      ],
+      "sha256": "c2528ea49557d93bd98b6841874048461e0755772ac272d3254411e993df13c0",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "colorType": 2,
+      "disposition": "user_selected_original",
+      "selectedRepoPath": "assets/xiang-yu/battle-banner-v003.png",
+      "selection": "original",
+      "reviewRecommendation": "keep_original_when_no_clear_improvement"
+    },
+    {
+      "index": 3,
+      "name": "battle-dawn-v001.png",
+      "roles": [
+        "timeline_asset"
+      ],
+      "shots": [
+        "battle-one"
+      ],
+      "sha256": "7bfdf596438758a59717b1eabc3c9832eba32eb0928b26e5e8c4e664116d388d",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "colorType": 2,
+      "disposition": "user_selected_original",
+      "selectedRepoPath": "assets/xiang-yu/battle-dawn-v001.png",
+      "selection": "original",
+      "reviewRecommendation": "keep_original_when_no_clear_improvement"
+    },
+    {
+      "index": 4,
+      "name": "bow-couple-cycle-v003.png",
+      "roles": [
+        "video_anchor_atlas"
+      ],
+      "shots": [
+        "refrain-two-camp"
+      ],
+      "sha256": "0e0987488fd7802aff7198f6a8cdfda398ef75ff0704b67f9e5840de58acb7a5",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "colorType": 6,
+      "disposition": "user_selected_original",
+      "selectedRepoPath": "assets/xiang-yu/bow-couple-cycle-v003.png",
+      "selection": "original",
+      "reviewRecommendation": "keep_original_when_no_clear_improvement"
+    },
+    {
+      "index": 5,
+      "name": "camp-arrival-v003.png",
+      "roles": [
+        "timeline_asset"
+      ],
+      "shots": [
+        "camp-shelter"
+      ],
+      "sha256": "f63ca00f3fbd1e990f4d4de5ffbfcd5f4aaca38848f630791eaa30289bbe459d",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "colorType": 2,
+      "disposition": "user_selected_original",
+      "selectedRepoPath": "assets/xiang-yu/camp-arrival-v003.png",
+      "selection": "original",
+      "reviewRecommendation": "keep_original_when_no_clear_improvement"
+    },
+    {
+      "index": 6,
+      "name": "camp-v001.png",
+      "roles": [
+        "timeline_asset",
+        "video_anchor_plate"
+      ],
+      "shots": [
+        "before-parting",
+        "interlude-camp",
+        "intro-camp",
+        "refrain-one-camp",
+        "refrain-two-camp"
+      ],
+      "sha256": "5a9f344b69c2234a59356aca608d78341ee44160c796cec3dac0163523912032",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "colorType": 2,
+      "disposition": "user_selected_original",
+      "selectedRepoPath": "assets/xiang-yu/camp-v001.png",
+      "selection": "original",
+      "reviewRecommendation": "keep_original_when_no_clear_improvement"
+    },
+    {
+      "index": 7,
+      "name": "characters-v001.png",
+      "roles": [
+        "camp_stage"
+      ],
+      "shots": [
+        "before-parting",
+        "intro-camp",
+        "refrain-one-camp"
+      ],
+      "sha256": "e2322bd350e4abd3af128ad7664646c0a8251f4c34ff12a232446cd3087f999f",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "colorType": 6,
+      "disposition": "user_selected_original",
+      "selectedRepoPath": "assets/xiang-yu/characters-v001.png",
+      "selection": "original",
+      "reviewRecommendation": "keep_original_when_no_clear_improvement"
+    },
+    {
+      "index": 8,
+      "name": "concern-v001.png",
+      "roles": [
+        "timeline_asset",
+        "video_source"
+      ],
+      "shots": [
+        "concern"
+      ],
+      "sha256": "6426fa8c1730e9eb5ba6660db628a8ec0187eac469561e6d222dabadad1adfd1",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "colorType": 2,
+      "disposition": "user_selected_original",
+      "candidateForComparison": "assets/xiang-yu/quality-v004-candidates/concern-v001-qc-v004.png",
+      "selectedRepoPath": "assets/xiang-yu/concern-v001.png",
+      "selection": "original",
+      "reviewRecommendation": "keep_original_when_no_clear_improvement"
+    },
+    {
+      "index": 9,
+      "name": "departure-v002.png",
+      "roles": [
+        "timeline_asset"
+      ],
+      "shots": [
+        "refrain-one-distance",
+        "refrain-two-distance"
+      ],
+      "sha256": "675a000e78de44f9a2fd91949b0e534fba75b19f5cb46a0af6dd3b69ece16427",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "colorType": 2,
+      "disposition": "user_selected_original",
+      "selectedRepoPath": "assets/xiang-yu/departure-v002.png",
+      "selection": "original",
+      "reviewRecommendation": "keep_original_when_no_clear_improvement"
+    },
+    {
+      "index": 10,
+      "name": "farewell-v001.png",
+      "roles": [
+        "timeline_asset",
+        "video_source"
+      ],
+      "shots": [
+        "refrain-one-farewell"
+      ],
+      "sha256": "029997d79890fe65ebc915632891bfdebc381573e3236623350d851fc3cd522a",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "colorType": 2,
+      "disposition": "user_approved_sample",
+      "recommendedCandidate": "assets/xiang-yu/quality-v004-samples/farewell-candidate-v004.png",
+      "selectedRepoPath": "assets/xiang-yu/quality-v004-samples/farewell-candidate-v004.png",
+      "selection": "approved_sample"
+    },
+    {
+      "index": 11,
+      "name": "hair-binding-v001.png",
+      "roles": [
+        "timeline_asset",
+        "video_source"
+      ],
+      "shots": [
+        "bind-hair"
+      ],
+      "sha256": "48a34b7d2c93c29c2d10525851896a82fcdac6a9141dd9ec93c76a02400495a2",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "colorType": 2,
+      "disposition": "user_selected_original",
+      "candidateForComparison": "assets/xiang-yu/quality-v004-candidates/hair-binding-v001-qc-v004.png",
+      "selectedRepoPath": "assets/xiang-yu/hair-binding-v001.png",
+      "selection": "original",
+      "reviewRecommendation": "keep_original_when_no_clear_improvement"
+    },
+    {
+      "index": 12,
+      "name": "hair-cycle-v002.png",
+      "roles": [
+        "video_anchor_atlas"
+      ],
+      "shots": [
+        "bind-hair"
+      ],
+      "sha256": "e57e2ad233a6d0df2207d57ad449dd40486b00549f182b0ceb5431dd6802fd42",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "colorType": 6,
+      "disposition": "user_selected_original",
+      "selectedRepoPath": "assets/xiang-yu/hair-cycle-v002.png",
+      "selection": "original",
+      "reviewRecommendation": "keep_original_when_no_clear_improvement"
+    },
+    {
+      "index": 13,
+      "name": "hair-plate-v002.png",
+      "roles": [
+        "video_anchor_plate"
+      ],
+      "shots": [
+        "bind-hair"
+      ],
+      "sha256": "b9e11a00079e8494ceeff5ca09163749934d84c69c800b40eec7a837f08580e6",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "colorType": 2,
+      "disposition": "user_selected_original",
+      "selectedRepoPath": "assets/xiang-yu/hair-plate-v002.png",
+      "selection": "original",
+      "reviewRecommendation": "keep_original_when_no_clear_improvement"
+    },
+    {
+      "index": 14,
+      "name": "hairpin-close-v003.png",
+      "roles": [
+        "timeline_asset"
+      ],
+      "shots": [
+        "winter-two"
+      ],
+      "sha256": "16c266b3a674107f5a99731e9960e4d5d2343fd757cb9da6fc92bf9b93883945",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "colorType": 2,
+      "disposition": "user_selected_original",
+      "reviewRecommendation": "keep_original_when_no_clear_improvement",
+      "userFeedback": "原图反而亮点噪点更少",
+      "candidateForComparison": "assets/xiang-yu/quality-v004-candidates/hairpin-close-v003-qc-v004.png",
+      "selectedRepoPath": "assets/xiang-yu/hairpin-close-v003.png",
+      "selection": "original"
+    },
+    {
+      "index": 15,
+      "name": "horse-cycle-alpha-v002.png",
+      "roles": [
+        "video_anchor_atlas"
+      ],
+      "shots": [
+        "morning-ride"
+      ],
+      "sha256": "f7c0105bded525aa37705db9b84274f8e1117d8270bd09c7c2d31b030e603d89",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "colorType": 6,
+      "disposition": "user_selected_original",
+      "selectedRepoPath": "assets/xiang-yu/horse-cycle-alpha-v002.png",
+      "selection": "original",
+      "reviewRecommendation": "keep_original_when_no_clear_improvement"
+    },
+    {
+      "index": 16,
+      "name": "horse-ruins-v001.png",
+      "roles": [
+        "timeline_asset"
+      ],
+      "shots": [
+        "interlude-wall",
+        "lead-horse"
+      ],
+      "sha256": "07d2908446808f89133e5041be5f444847853881db8a3d5f842b2e8b62ff72c3",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "colorType": 2,
+      "disposition": "user_selected_original",
+      "selectedRepoPath": "assets/xiang-yu/horse-ruins-v001.png",
+      "selection": "original",
+      "reviewRecommendation": "keep_original_when_no_clear_improvement"
+    },
+    {
+      "index": 17,
+      "name": "jiangnan-dream-v001.png",
+      "roles": [
+        "timeline_asset",
+        "video_source"
+      ],
+      "shots": [
+        "jiangnan-one",
+        "jiangnan-rain-one",
+        "jiangnan-two",
+        "outro-dream"
+      ],
+      "sha256": "432e7ec0ef59293fe9228989751d8fcf34fe8d47dddb62ca4b0a048c73a4504d",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "colorType": 2,
+      "disposition": "user_selected_original",
+      "selectedRepoPath": "assets/xiang-yu/jiangnan-dream-v001.png",
+      "selection": "original",
+      "reviewRecommendation": "keep_original_when_no_clear_improvement"
+    },
+    {
+      "index": 18,
+      "name": "jiangnan-eaves-v003.png",
+      "roles": [
+        "timeline_asset",
+        "video_source"
+      ],
+      "shots": [
+        "jiangnan-rain-two"
+      ],
+      "sha256": "bdee09962ff119e582410aa9e0e6d9e6fd74577ed3acf7620da76b44bed90dfa",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "colorType": 2,
+      "disposition": "user_selected_original",
+      "selectedRepoPath": "assets/xiang-yu/jiangnan-eaves-v003.png",
+      "selection": "original",
+      "reviewRecommendation": "keep_original_when_no_clear_improvement"
+    },
+    {
+      "index": 19,
+      "name": "march-v001.png",
+      "roles": [
+        "timeline_asset"
+      ],
+      "shots": [
+        "journey"
+      ],
+      "sha256": "913da985b84e5c625e94558791ef7b6414977a15a1a0aa1e775bccfbf71dcb67",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "colorType": 2,
+      "disposition": "user_selected_original",
+      "selectedRepoPath": "assets/xiang-yu/march-v001.png",
+      "selection": "original",
+      "reviewRecommendation": "keep_original_when_no_clear_improvement"
+    },
+    {
+      "index": 20,
+      "name": "mending-v001.png",
+      "roles": [
+        "timeline_asset",
+        "video_source"
+      ],
+      "shots": [
+        "mending"
+      ],
+      "sha256": "d3c7fa8bec66918a939437a720b5b55f75916fdd8d61ade16cdfc4b810b2dd6c",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "colorType": 2,
+      "disposition": "user_selected_original",
+      "candidateForComparison": "assets/xiang-yu/quality-v004-candidates/mending-v001-qc-v004.png",
+      "selectedRepoPath": "assets/xiang-yu/mending-v001.png",
+      "selection": "original",
+      "reviewRecommendation": "keep_original_when_no_clear_improvement"
+    },
+    {
+      "index": 21,
+      "name": "rain-armor-v001.png",
+      "roles": [
+        "timeline_asset"
+      ],
+      "shots": [
+        "armor-rain-one",
+        "armor-rain-two"
+      ],
+      "sha256": "312f77db68ef16ca4c23e28714da8d49a292234331d50d0fca21bdbe79c1ec15",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "colorType": 2,
+      "disposition": "user_selected_original",
+      "selectedRepoPath": "assets/xiang-yu/rain-armor-v001.png",
+      "selection": "original",
+      "reviewRecommendation": "keep_original_when_no_clear_improvement"
+    },
+    {
+      "index": 22,
+      "name": "rain-cloak-detail-v003.png",
+      "roles": [
+        "timeline_asset",
+        "video_source"
+      ],
+      "shots": [
+        "shelter-two"
+      ],
+      "sha256": "d10afdb9207f1948fb685a2f959a3681e90f68512534a43dbd549a324f2e9eac",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "colorType": 2,
+      "disposition": "user_selected_original",
+      "selectedRepoPath": "assets/xiang-yu/rain-cloak-detail-v003.png",
+      "selection": "original",
+      "reviewRecommendation": "keep_original_when_no_clear_improvement"
+    },
+    {
+      "index": 23,
+      "name": "rain-shelter-v001.png",
+      "roles": [
+        "timeline_asset",
+        "video_source"
+      ],
+      "shots": [
+        "shelter-one"
+      ],
+      "sha256": "7de47585836bc911c44fa0ef6a4df1757b117f8421fde56942f96e68a3ab56a8",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "colorType": 2,
+      "disposition": "user_selected_original",
+      "candidateForComparison": "assets/xiang-yu/quality-v004-candidates/rain-shelter-v001-qc-v004.png",
+      "selectedRepoPath": "assets/xiang-yu/rain-shelter-v001.png",
+      "selection": "original",
+      "reviewRecommendation": "keep_original_when_no_clear_improvement"
+    },
+    {
+      "index": 24,
+      "name": "reverse-parting-v003.png",
+      "roles": [
+        "timeline_asset"
+      ],
+      "shots": [
+        "refrain-two-farewell"
+      ],
+      "sha256": "c13d458652d1bfaf1f1efba3c94b005f71860f8cdc7253279c3c253a683ec830",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "colorType": 2,
+      "disposition": "user_selected_original",
+      "selectedRepoPath": "assets/xiang-yu/reverse-parting-v003.png",
+      "selection": "original",
+      "reviewRecommendation": "keep_original_when_no_clear_improvement"
+    },
+    {
+      "index": 25,
+      "name": "ribbon-cycle-v002.png",
+      "roles": [
+        "visible_atlas"
+      ],
+      "shots": [
+        "interlude-ribbon",
+        "outro-last",
+        "outro-ribbon"
+      ],
+      "sha256": "b5e9e3955201f70018b394c26420f71983a1db0d5c41018abdc3c24ad15f17dc",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "colorType": 6,
+      "disposition": "user_selected_original",
+      "selectedRepoPath": "assets/xiang-yu/ribbon-cycle-v002.png",
+      "selection": "original",
+      "reviewRecommendation": "keep_original_when_no_clear_improvement"
+    },
+    {
+      "index": 26,
+      "name": "ribbon-hands-cycle-v003.png",
+      "roles": [
+        "video_anchor_atlas"
+      ],
+      "shots": [
+        "refrain-two-ribbon"
+      ],
+      "sha256": "276cec2ea0491a65b5fc79b035982053d6c0a2777eb6ac39a5c79bd6aa68720a",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "colorType": 6,
+      "disposition": "user_selected_original",
+      "selectedRepoPath": "assets/xiang-yu/ribbon-hands-cycle-v003.png",
+      "selection": "original",
+      "reviewRecommendation": "keep_original_when_no_clear_improvement"
+    },
+    {
+      "index": 27,
+      "name": "ribbon-hands-plate-v003.png",
+      "roles": [
+        "video_anchor_plate"
+      ],
+      "shots": [
+        "refrain-two-ribbon"
+      ],
+      "sha256": "75ab7d4c37884173e4c96d40320919e9159bd086f6b0447cf9e0af824f811d19",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "colorType": 2,
+      "disposition": "user_selected_original",
+      "selectedRepoPath": "assets/xiang-yu/ribbon-hands-plate-v003.png",
+      "selection": "original",
+      "reviewRecommendation": "keep_original_when_no_clear_improvement"
+    },
+    {
+      "index": 28,
+      "name": "ribbon-hands-v003.png",
+      "roles": [
+        "rife_source"
+      ],
+      "shots": [
+        "refrain-two-ribbon"
+      ],
+      "sha256": "96eac863cba5abc0141b667360680d3f6c7033ec50f1f6ed31a344780a7217c9",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "colorType": 2,
+      "disposition": "user_selected_original",
+      "candidateForComparison": "assets/xiang-yu/quality-v004-candidates/ribbon-hands-v003-qc-v004.png",
+      "selectedRepoPath": "assets/xiang-yu/ribbon-hands-v003.png",
+      "selection": "original",
+      "reviewRecommendation": "keep_original_when_no_clear_improvement"
+    },
+    {
+      "index": 29,
+      "name": "ribbon-plate-v002.png",
+      "roles": [
+        "visible_plate"
+      ],
+      "shots": [
+        "interlude-ribbon",
+        "outro-last",
+        "outro-ribbon"
+      ],
+      "sha256": "0f747cda627a5006d097ec98eeba2fb84b4fabde8f43bda4b4afb7d2ce512d42",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "colorType": 2,
+      "disposition": "user_selected_original",
+      "selectedRepoPath": "assets/xiang-yu/ribbon-plate-v002.png",
+      "selection": "original",
+      "reviewRecommendation": "keep_original_when_no_clear_improvement"
+    },
+    {
+      "index": 30,
+      "name": "ribbon-river-v001.png",
+      "roles": [
+        "timeline_asset"
+      ],
+      "shots": [
+        "interlude-ribbon",
+        "outro-last",
+        "outro-ribbon"
+      ],
+      "sha256": "e85114328e42c9bb16641642d7041702a9a8105694d7a3534d48f295fb21fcf9",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "colorType": 2,
+      "disposition": "user_selected_original",
+      "selectedRepoPath": "assets/xiang-yu/ribbon-river-v001.png",
+      "selection": "original",
+      "reviewRecommendation": "keep_original_when_no_clear_improvement"
+    },
+    {
+      "index": 31,
+      "name": "ribbon-v002.png",
+      "roles": [
+        "timeline_asset"
+      ],
+      "shots": [
+        "refrain-one-ribbon",
+        "refrain-two-ribbon"
+      ],
+      "sha256": "b1c07789597c116459cc553e06589ec993021650ab861055e14ae1bb35021567",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "colorType": 2,
+      "disposition": "user_selected_original",
+      "candidateForComparison": "assets/xiang-yu/quality-v004-candidates/ribbon-v002-qc-v004.png",
+      "selectedRepoPath": "assets/xiang-yu/ribbon-v002.png",
+      "selection": "original",
+      "reviewRecommendation": "keep_original_when_no_clear_improvement"
+    },
+    {
+      "index": 32,
+      "name": "riding-mist-v001.png",
+      "roles": [
+        "timeline_asset",
+        "video_source"
+      ],
+      "shots": [
+        "morning-ride"
+      ],
+      "sha256": "f24d5ed09aa33cde62e59a8b6c0cd65067adeb304544f75d99ecb6d19cd64d84",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "colorType": 2,
+      "disposition": "user_selected_original",
+      "selectedRepoPath": "assets/xiang-yu/riding-mist-v001.png",
+      "selection": "original",
+      "reviewRecommendation": "keep_original_when_no_clear_improvement"
+    },
+    {
+      "index": 33,
+      "name": "riding-plate-v002.png",
+      "roles": [
+        "video_anchor_plate"
+      ],
+      "shots": [
+        "morning-ride"
+      ],
+      "sha256": "eb992ced80f32bed9a2140b93b68192537ac1350d827e77fc84e9a7237011375",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "colorType": 2,
+      "disposition": "user_selected_original",
+      "selectedRepoPath": "assets/xiang-yu/riding-plate-v002.png",
+      "selection": "original",
+      "reviewRecommendation": "keep_original_when_no_clear_improvement"
+    },
+    {
+      "index": 34,
+      "name": "river-reflection-v003.png",
+      "roles": [
+        "timeline_asset"
+      ],
+      "shots": [
+        "refrain-two-river"
+      ],
+      "sha256": "d646699f5642a3f10d0dfa5f761bfba7338d5ee6410a4ef5437f491732f9f070",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "colorType": 2,
+      "disposition": "user_selected_original",
+      "selectedRepoPath": "assets/xiang-yu/river-reflection-v003.png",
+      "selection": "original",
+      "reviewRecommendation": "keep_original_when_no_clear_improvement"
+    },
+    {
+      "index": 35,
+      "name": "river-v001.png",
+      "roles": [
+        "timeline_asset"
+      ],
+      "shots": [
+        "interlude-river",
+        "intro-river",
+        "outro-river",
+        "refrain-one-river"
+      ],
+      "sha256": "04520f959d349759068216da076995dd4339c8fb8b96126261c0ce02ab9a5c07",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "colorType": 2,
+      "disposition": "user_selected_original",
+      "selectedRepoPath": "assets/xiang-yu/river-v001.png",
+      "selection": "original",
+      "reviewRecommendation": "keep_original_when_no_clear_improvement"
+    },
+    {
+      "index": 36,
+      "name": "sea-dream-v001.png",
+      "roles": [
+        "timeline_asset"
+      ],
+      "shots": [
+        "interlude-sea",
+        "tide-promise"
+      ],
+      "sha256": "060b470f82a4ccace42b1dba569c7a1dc60c76edd107e549b020538eae1bb78a",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "colorType": 2,
+      "disposition": "user_selected_original",
+      "selectedRepoPath": "assets/xiang-yu/sea-dream-v001.png",
+      "selection": "original",
+      "reviewRecommendation": "keep_original_when_no_clear_improvement"
+    },
+    {
+      "index": 37,
+      "name": "snow-hairpin-v001.png",
+      "roles": [
+        "timeline_asset",
+        "video_source"
+      ],
+      "shots": [
+        "snow-hairpin"
+      ],
+      "sha256": "d7c43180685b6233db1a49d2887b7caeaa3bf7028aa74bd0209106b68d7ec111",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "colorType": 2,
+      "disposition": "user_selected_original",
+      "candidateForComparison": "assets/xiang-yu/quality-v004-candidates/snow-hairpin-v001-qc-v004.png",
+      "selectedRepoPath": "assets/xiang-yu/snow-hairpin-v001.png",
+      "selection": "original",
+      "reviewRecommendation": "keep_original_when_no_clear_improvement"
+    },
+    {
+      "index": 38,
+      "name": "spring-conversation-v001.png",
+      "roles": [
+        "timeline_asset"
+      ],
+      "shots": [
+        "spring-question"
+      ],
+      "sha256": "7c8f2f47e353650a997857d80f9cadf6fd9893ab2122750fecfa0ad65c71caf8",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "colorType": 2,
+      "disposition": "user_selected_original",
+      "candidateForComparison": "assets/xiang-yu/quality-v004-candidates/spring-conversation-v001-qc-v004.png",
+      "selectedRepoPath": "assets/xiang-yu/spring-conversation-v001.png",
+      "selection": "original",
+      "reviewRecommendation": "keep_original_when_no_clear_improvement"
+    },
+    {
+      "index": 39,
+      "name": "spring-horse-v001.png",
+      "roles": [
+        "timeline_asset"
+      ],
+      "shots": [
+        "spring-horse"
+      ],
+      "sha256": "e9097616b6fcf4e0a212ba7e4871b34579cdc1a58cea9917bcdfe83956009ea0",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "colorType": 2,
+      "disposition": "user_selected_original",
+      "selectedRepoPath": "assets/xiang-yu/spring-horse-v001.png",
+      "selection": "original",
+      "reviewRecommendation": "keep_original_when_no_clear_improvement"
+    },
+    {
+      "index": 40,
+      "name": "spring-meeting-v003.png",
+      "roles": [
+        "timeline_asset"
+      ],
+      "shots": [
+        "intro-memory"
+      ],
+      "sha256": "71f05495f23e46f5be03daaac1b456aca4e31b9f8c8bb0b5733d273a763ad6ae",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "colorType": 2,
+      "disposition": "user_selected_original",
+      "selectedRepoPath": "assets/xiang-yu/spring-meeting-v003.png",
+      "selection": "original",
+      "reviewRecommendation": "keep_original_when_no_clear_improvement"
+    },
+    {
+      "index": 41,
+      "name": "spring-mud-v001.png",
+      "roles": [
+        "timeline_asset",
+        "video_source"
+      ],
+      "shots": [
+        "spring-hands"
+      ],
+      "sha256": "db6c15126da9fa5fe72b4af54165d7a31568a6bfa8faeaa617f07bb970886aaf",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "colorType": 2,
+      "disposition": "user_selected_original",
+      "candidateForComparison": "assets/xiang-yu/quality-v004-candidates/spring-mud-v001-qc-v004.png",
+      "selectedRepoPath": "assets/xiang-yu/spring-mud-v001.png",
+      "selection": "original",
+      "reviewRecommendation": "keep_original_when_no_clear_improvement"
+    },
+    {
+      "index": 42,
+      "name": "spring-plate-v002.png",
+      "roles": [
+        "video_anchor_plate"
+      ],
+      "shots": [
+        "spring-creek",
+        "spring-pause"
+      ],
+      "sha256": "6561eaf17141410ec8706740808dc0a017b505587533dc3e8f9dff5fef2ba132",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "colorType": 2,
+      "disposition": "user_selected_original",
+      "selectedRepoPath": "assets/xiang-yu/spring-plate-v002.png",
+      "selection": "original",
+      "reviewRecommendation": "keep_original_when_no_clear_improvement"
+    },
+    {
+      "index": 43,
+      "name": "spring-washing-v001.png",
+      "roles": [
+        "timeline_asset",
+        "video_source"
+      ],
+      "shots": [
+        "spring-creek",
+        "spring-pause"
+      ],
+      "sha256": "7aff38c6888d9e6ab1c545bbf884a40cd67790bdea92beceea603cd953a4a2a4",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "colorType": 2,
+      "disposition": "user_selected_original",
+      "selectedRepoPath": "assets/xiang-yu/spring-washing-v001.png",
+      "selection": "original",
+      "reviewRecommendation": "keep_original_when_no_clear_improvement"
+    },
+    {
+      "index": 44,
+      "name": "warrior-close-v002.png",
+      "roles": [
+        "timeline_asset"
+      ],
+      "shots": [
+        "refrain-one-warrior",
+        "refrain-two-warrior"
+      ],
+      "sha256": "36a48bebf35d7c0168e64f0108509cb989da258ab99ae3167916d94181b2dc36",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "colorType": 2,
+      "disposition": "user_approved_sample",
+      "recommendedCandidate": "assets/xiang-yu/quality-v004-samples/warrior-gentle-candidate-v004.png",
+      "selectedRepoPath": "assets/xiang-yu/quality-v004-samples/warrior-gentle-candidate-v004.png",
+      "selection": "approved_sample"
+    },
+    {
+      "index": 45,
+      "name": "warrior-tear-v001.png",
+      "roles": [
+        "timeline_asset",
+        "video_source"
+      ],
+      "shots": [
+        "refrain-two-turn",
+        "turn-away"
+      ],
+      "sha256": "653889aea138cf188583709c7cf322f471762f58c8791ea8f4606de25aa6725a",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "colorType": 2,
+      "disposition": "user_selected_original",
+      "candidateForComparison": "assets/xiang-yu/quality-v004-candidates/warrior-tear-v001-qc-v004-gentle.png",
+      "selectedRepoPath": "assets/xiang-yu/warrior-tear-v001.png",
+      "selection": "original",
+      "reviewRecommendation": "keep_original_when_no_clear_improvement"
+    },
+    {
+      "index": 46,
+      "name": "washing-cycle-v002.png",
+      "roles": [
+        "video_anchor_atlas"
+      ],
+      "shots": [
+        "spring-creek",
+        "spring-pause"
+      ],
+      "sha256": "51ed35b33beb4028fd1518ad22559a2892ac82c6ab5e5b1ec7343e187333b40e",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "colorType": 6,
+      "disposition": "user_selected_original",
+      "selectedRepoPath": "assets/xiang-yu/washing-cycle-v002.png",
+      "selection": "original",
+      "reviewRecommendation": "keep_original_when_no_clear_improvement"
+    },
+    {
+      "index": 47,
+      "name": "willow-cycle-alpha-v002.png",
+      "roles": [
+        "video_anchor_atlas"
+      ],
+      "shots": [
+        "willow-farewell"
+      ],
+      "sha256": "5c79bc3f0aacc7fe2f7bc003c1a422621c58362258ee1605e04a76a33bfebe54",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "colorType": 6,
+      "disposition": "user_selected_original",
+      "selectedRepoPath": "assets/xiang-yu/willow-cycle-alpha-v002.png",
+      "selection": "original",
+      "reviewRecommendation": "keep_original_when_no_clear_improvement"
+    },
+    {
+      "index": 48,
+      "name": "willow-plate-v002.png",
+      "roles": [
+        "video_anchor_plate"
+      ],
+      "shots": [
+        "willow-farewell"
+      ],
+      "sha256": "1a0e9605f1e8a55d5ac5555dd26577c0ca85729c4188bf87c0effe6997795a23",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "colorType": 2,
+      "disposition": "user_selected_original",
+      "selectedRepoPath": "assets/xiang-yu/willow-plate-v002.png",
+      "selection": "original",
+      "reviewRecommendation": "keep_original_when_no_clear_improvement"
+    },
+    {
+      "index": 49,
+      "name": "willow-v001.png",
+      "roles": [
+        "timeline_asset",
+        "video_source"
+      ],
+      "shots": [
+        "willow-farewell"
+      ],
+      "sha256": "c655b24e305f225929cf72e9ffb472f1b2d0f7a98f97276766f80a61369db09d",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "colorType": 2,
+      "disposition": "user_selected_original",
+      "candidateForComparison": "assets/xiang-yu/quality-v004-candidates/willow-v001-qc-v004.png",
+      "selectedRepoPath": "assets/xiang-yu/willow-v001.png",
+      "selection": "original",
+      "reviewRecommendation": "keep_original_when_no_clear_improvement"
+    },
+    {
+      "index": 50,
+      "name": "yuji-close-v002.png",
+      "roles": [
+        "timeline_asset"
+      ],
+      "shots": [
+        "intro-wait",
+        "refrain-one-yuji"
+      ],
+      "sha256": "9b46ae9f0dab8e6781211f7b0498fcd780011a30127e6cd20cd47abfacc47d64",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "colorType": 2,
+      "disposition": "user_selected_original",
+      "candidateForComparison": "assets/xiang-yu/quality-v004-candidates/yuji-close-v002-qc-v004.png",
+      "selectedRepoPath": "assets/xiang-yu/yuji-close-v002.png",
+      "selection": "original",
+      "reviewRecommendation": "keep_original_when_no_clear_improvement"
+    },
+    {
+      "index": 51,
+      "name": "yuji-profile-v003.png",
+      "roles": [
+        "timeline_asset"
+      ],
+      "shots": [
+        "refrain-two-yuji"
+      ],
+      "sha256": "914bbf1ee01d85ca8f310e1d5fd36aa5fd61b2ff0d77aee898351b332d18832e",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "colorType": 2,
+      "disposition": "user_selected_original",
+      "selectedRepoPath": "assets/xiang-yu/yuji-profile-v003.png",
+      "selection": "original",
+      "reviewRecommendation": "keep_original_when_no_clear_improvement"
+    }
+  ],
+  "auditDate": "2026-11-08",
+  "notes": [
+    "An item may be an image, plate, or animation atlas. Original files are not overwritten.",
+    "The new bow keyframe is an additional candidate and is not counted among the 51 existing source files."
+  ],
+  "selectionReview": {
+    "date": "2026-11-08",
+    "verbatim": "可以，没明显改善的就保留原图，之前选的 A、B 保持不变。营帐低头首帧也可以",
+    "status": "reviewed",
+    "basis": "The user said differences were not apparent and chose originals when there is no clear improvement; the two prior selected samples remain selected."
+  }
+}
