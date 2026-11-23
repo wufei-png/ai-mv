@@ -12,6 +12,12 @@ media checks are not a substitute for listening and artistic review. Record
 render options and hardware alongside any timing result; one run is not a
 benchmark.
 
+For the next editing pass, Remotion is the primary engine: the typed component
+and per-shot configuration fit this project's planned code-assisted iteration.
+HyperFrames and the matched comparison are retained as a baseline. This is a
+workflow decision for this project, not a claim that one engine renders better
+or faster in general.
+
 The existing `music-video-toolkit` can decode audio and import LRC files. Its
 comparison command requires its own preview-manifest contracts. This repository
 does not claim that arbitrary Remotion or HyperFrames output can be fed directly
