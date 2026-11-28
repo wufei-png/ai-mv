@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "status": "pass",
+  "deliverable_ready": true,
+  "artifact_scope": "package_source",
+  "policy_overrides": [],
+  "artifact_fingerprint": "1824bc3a2f764658f021584ba465b4d62680e1d8a026dbab66d0e51f4b6b0cbd",
+  "technical_validation": {
+    "status": "pass",
+    "checks": {
+      "frame_count_in_default_range": true,
+      "source_frames_are_rgba": true,
+      "all_frames_match_expected_size": true,
+      "all_borders_transparent": true,
+      "all_frames_have_visible_pixels": true,
+      "all_frames_are_unique": true,
+      "duration_in_default_range": true,
+      "sticker_is_webp": true,
+      "sticker_matches_expected_size": true,
+      "sticker_frame_count_matches_source": true,
+      "sticker_loop_matches_motion": true,
+      "sticker_transparency_preserved": true,
+      "sticker_durations_match_source": true
+    }
+  },
+  "visual_validation": {
+    "status": "pass",
+    "required": [
+      "identity",
+      "meaning",
+      "loop",
+      "alpha",
+      "small_size"
+    ],
+    "notes": {
+      "identity": "Decoded frames preserve the single warm translucent wisp and fixed cup-facing base.",
+      "meaning": "Four frames show a gentle change in the steam curl.",
+      "loop": "The final and first anchors retain the same base and the same light wisp.",
+      "alpha": "Inspected decoded WebP on checker, light and dark; soft transparent edges without opaque matte.",
+      "small_size": "At 50px the broad wisp is visible. Film placement will be checked in the encoded sample."
+    }
+  },
+  "canvas": [
+    1024,
+    1024
+  ],
+  "frame_count": 4,
+  "total_duration_ms": 1500,
+  "resampling": "lanczos",
+  "webp_encoding": {
+    "lossless": false,
+    "alpha_guard_applied": false
+  },
+  "reference": {
+    "filename": "reference.png",
+    "sha256": "3bf5e634268dac40184e09fcbb0a64a46cbb5bd50572b063a1d38d42d98f5b3e",
+    "bytes": 169696,
+    "format": "PNG",
+    "mode": "RGBA",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "included_path": null
+  },
+  "render_track": null,
+  "frames": [
+    {
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        367,
+        316,
+        653,
+        877
+      ],
+      "transparent_pixels": 975944,
+      "partial_alpha_pixels": 72632,
+      "border_is_transparent": true,
+      "pixel_sha256": "b1ae8866534569b7d0b341c9e25808afe094032a9757a9f3a8b5ee5289150f31"
+    },
+    {
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        383,
+        227,
+        637,
+        877
+      ],
+      "transparent_pixels": 979680,
+      "partial_alpha_pixels": 68896,
+      "border_is_transparent": true,
+      "pixel_sha256": "3d38cdad9bfc40731f08d4e116765219eb7878c370809eb3242b0a69adca50be"
+    },
+    {
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        339,
+        186,
+        670,
+        878
+      ],
+      "transparent_pixels": 962829,
+      "partial_alpha_pixels": 85747,
+      "border_is_transparent": true,
+      "pixel_sha256": "eb89c99122d0cb37dd5570c1c185605a8a0af3d7254a64320d322943f84bca82"
+    },
+    {
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        408,
+        194,
+        607,
+        878
+      ],
+      "transparent_pixels": 971664,
+      "partial_alpha_pixels": 76912,
+      "border_is_transparent": true,
+      "pixel_sha256": "dc1f7ae61eb63e694a5542abb37376f1dd27e89a62b0cb6dad6d4ff988c7f2ee"
+    }
+  ]
+}

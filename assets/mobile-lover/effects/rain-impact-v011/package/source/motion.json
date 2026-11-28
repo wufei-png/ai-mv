@@ -1,0 +1,73 @@
+{
+  "schema_version": 2,
+  "id": "rain-impact-v011",
+  "prompt": "A single cool clear raindrop falls and briefly opens a small realistic crown and ripple on wet pavement, then fades. An unobtrusive environmental accent; no character motion.",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "resampling": "lanczos",
+  "loop": true,
+  "identity_lock": {
+    "subject": "one cool transparent water droplet",
+    "fixed": [
+      "subdued cool silver-blue transparent water",
+      "single coherent water subject",
+      "natural soft edges"
+    ],
+    "flexible": [
+      "droplet fall",
+      "temporary small impact crown",
+      "rippling away"
+    ],
+    "forbidden": [
+      "opaque background",
+      "sparkle noise",
+      "large decorative circles",
+      "human motion"
+    ]
+  },
+  "generation_plan": {
+    "anchors": [
+      "existing transparent reference droplet",
+      "one reference-conditioned isolated impact crown on alpha"
+    ],
+    "deterministic": [
+      "compose and position droplet and impact on shared canvas",
+      "fade and time the four semantic states",
+      "preserve alpha and avoid any painting over characters"
+    ]
+  },
+  "transparency": {
+    "strategy": "existing-alpha",
+    "work_color": null
+  },
+  "frames": [
+    {
+      "file": "frames/000.png",
+      "duration_ms": 220,
+      "description": "a faint falling droplet approaches"
+    },
+    {
+      "file": "frames/001.png",
+      "duration_ms": 240,
+      "description": "droplet reaches the wet surface"
+    },
+    {
+      "file": "frames/002.png",
+      "duration_ms": 520,
+      "description": "a small natural impact splash and ripples"
+    },
+    {
+      "file": "frames/003.png",
+      "duration_ms": 420,
+      "description": "the last ripple fades toward a clean loop"
+    }
+  ],
+  "semantic_hold_frame": "frames/002.png",
+  "reference": {
+    "filename": "reference.png",
+    "sha256": "332116e99631019b15472198ebff2c08cadd3d624f8565442ad0571eb9db0f00",
+    "included_path": null
+  }
+}

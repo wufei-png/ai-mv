@@ -1,0 +1,279 @@
+{
+  "version": "v020",
+  "imageCount": 47,
+  "imageBytes": 64315171,
+  "selectedImages": [
+    {
+      "file": "airport-arrival.png",
+      "sizeBytes": 566019,
+      "sha256": "6ffe45634bb02a880165f49506c54e82fd2144c0011d1b9a4d35a4c16cef4aa6"
+    },
+    {
+      "file": "airport-dawn.png",
+      "sizeBytes": 505942,
+      "sha256": "fcdf9cabe7a2dfed24a1d87fcbc8294dbbece2353dbf5020c734e38d28bcd100"
+    },
+    {
+      "file": "airport-look.png",
+      "sizeBytes": 576158,
+      "sha256": "578aaf94fa7dffa3ebd16c3e94d6bfe1f0fea124cd0b9cbf0b4f58a5eb9aa1c9"
+    },
+    {
+      "file": "anniversary-shoulder-clean.png",
+      "sizeBytes": 2052197,
+      "sha256": "f9fa9927fb81dd7ae5956a5db109e083c90711fdab9bf2a1751d5c17ca0ec769"
+    },
+    {
+      "file": "bridge-reverse.png",
+      "sizeBytes": 575862,
+      "sha256": "12e6321eed809ee320071eaf86de8b412aef258cad83da97482fa34c16bcd8e0"
+    },
+    {
+      "file": "cafe-cups.png",
+      "sizeBytes": 528191,
+      "sha256": "cd3a9c3435b5c36f008accc4de2ac2bbe874287f71f0275abde0c33f595e8cd7"
+    },
+    {
+      "file": "calendar-album.png",
+      "sizeBytes": 2421808,
+      "sha256": "28c0449d12befc72d10d9e62925f317d172be819b4188bb3e44fe88eb0127a54"
+    },
+    {
+      "file": "call-view-window-clean-v008.png",
+      "sizeBytes": 1929462,
+      "sha256": "f10318294df6993b44c46e119020ca9ba1a2e2aead476c6c311ecbff9c8e5e8d"
+    },
+    {
+      "file": "call-wide-tears-v013.png",
+      "sizeBytes": 1992368,
+      "sha256": "ac2a81000be319dac0de8c6ad593a0e6310247453283c6b339d53196dc6b0f0c"
+    },
+    {
+      "file": "calling-phone.png",
+      "sizeBytes": 441241,
+      "sha256": "05d2aacfffc459f597c02757d61627dc2731c0ffa9f6b202d7fa30adaab4e01f"
+    },
+    {
+      "file": "closing-portrait.png",
+      "sizeBytes": 496651,
+      "sha256": "0f9821bfc2564d8e5059a6a47d4081a61740683142acb2bfccbacc75c5b94d0e"
+    },
+    {
+      "file": "commuter-wide-v010.png",
+      "sizeBytes": 2335870,
+      "sha256": "4fcaf1a89366fede30f260c0b9aa4bc8fe98cc5a0a6cc827020cdc90414da6a8"
+    },
+    {
+      "file": "couple-hair-v010-final.png",
+      "sizeBytes": 2306654,
+      "sha256": "e0b7667706f89fbf74aac30a24ad37a0c31952eaa62b09566efcdd4d3f12a00b"
+    },
+    {
+      "file": "decision-window-clean-v008.png",
+      "sizeBytes": 1969379,
+      "sha256": "862dc751500d5fcf91cae9ace9703a9a0b4abae8fdbccc708b2dc6e750a765c7"
+    },
+    {
+      "file": "doorway-call.png",
+      "sizeBytes": 459631,
+      "sha256": "81defe8c846067a4a28a59e91efe561b05596797b64647fc595fe12f616cc87b"
+    },
+    {
+      "file": "draft-hand.png",
+      "sizeBytes": 2230704,
+      "sha256": "60a9bc3fc1e4c26f50e8465cd872bec816e29a5e955ce80b0943c7086c5cf7d0"
+    },
+    {
+      "file": "drawer.png",
+      "sizeBytes": 556176,
+      "sha256": "149403232155f5a4172b6fb86b3d045d98b97815f5aa4f76b0a504d6a537d099"
+    },
+    {
+      "file": "drying-ticket-clean-v008.png",
+      "sizeBytes": 2076329,
+      "sha256": "edd9b5899c519c44fc05bcf84d0c230b060dacd0629f4ae7b61e712bfc1dd5c3"
+    },
+    {
+      "file": "empty-home.png",
+      "sizeBytes": 488657,
+      "sha256": "ab7a1c2cff7d70764fe737e25462c942f58729caba74eb2d72e7bafc9fd1ade4"
+    },
+    {
+      "file": "ended-phone.png",
+      "sizeBytes": 460540,
+      "sha256": "2ac488596e84b4da86d245e5a90971f1a01367f0a5c83dd24b3864e83c4b4940"
+    },
+    {
+      "file": "flight-seat.png",
+      "sizeBytes": 547664,
+      "sha256": "738bdb6e6a93bcc7cdcb5bfe2d2c52f3ea40d7f450333e36e89ab90a738b5151"
+    },
+    {
+      "file": "gate-goodbye.png",
+      "sizeBytes": 530882,
+      "sha256": "7770df49c3925999dcdbb6a2b45be15abfc9bc92b6ce576ce625acba6bb0b7ab"
+    },
+    {
+      "file": "her-bag.png",
+      "sizeBytes": 567317,
+      "sha256": "222882cac3ce569ab4b2e121a5fee67ae133a7ba23115fe44a7a55e3fbcd5a9b"
+    },
+    {
+      "file": "her-exterior.png",
+      "sizeBytes": 533912,
+      "sha256": "ca34b498bca117421b9e600483855222479af993a4ba684453bf8618dd594c19"
+    },
+    {
+      "file": "her-return.png",
+      "sizeBytes": 487029,
+      "sha256": "6ac2fc7fd6232c341d5c0865863ee307fa856a4aa632e6e146233f8fdc828df6"
+    },
+    {
+      "file": "late-hair-v010.png",
+      "sizeBytes": 2007074,
+      "sha256": "7aa3e5ed00702b419bd036139a05b6210b77c1ecac5f152fa51aa36e334ec0f8"
+    },
+    {
+      "file": "missed-phone.png",
+      "sizeBytes": 2120996,
+      "sha256": "4e592e0bcfe71e78470e71d4db488eab72fe8360c2195b1acdc77ea75e5032f6"
+    },
+    {
+      "file": "night-return.png",
+      "sizeBytes": 491020,
+      "sha256": "fb6da30e4b8fa9a60e2f3c1b5585aaf367b36e6154f913a00dbda5bf95d60767"
+    },
+    {
+      "file": "office-off-v010.png",
+      "sizeBytes": 2060572,
+      "sha256": "15059ed42267731668a7d70598b64e89ba188b0879342e50395400b352163d53"
+    },
+    {
+      "file": "office-wide-v010.png",
+      "sizeBytes": 2537845,
+      "sha256": "11d3d28eb4057b778f0f6356979063fcf6986d5c9ef5206e683277e3f27a6a09"
+    },
+    {
+      "file": "old-tickets.png",
+      "sizeBytes": 577424,
+      "sha256": "48c2ee76df6012101446da982ad529fddce0e6e5bc5fa1dd5c1155df5e0bebee"
+    },
+    {
+      "file": "opening-together.png",
+      "sizeBytes": 2652207,
+      "sha256": "363b211568df7279ca5f3a9592292c00eebfe4dc26038316a952234c77ef1056"
+    },
+    {
+      "file": "rain-walk-clean-v008.png",
+      "sizeBytes": 2290021,
+      "sha256": "2df78309edd70987b8a381a59bfe2f8e9c453f4ea1c12817f7e3552031b9614a"
+    },
+    {
+      "file": "reflection-office.png",
+      "sizeBytes": 509200,
+      "sha256": "b85f16dc120c73f91060d5c135ba1f1a593046d838ea5f70a909a322b4df50fb"
+    },
+    {
+      "file": "ring-hand-left.png",
+      "sizeBytes": 2466740,
+      "sha256": "fd74e4c16fac3b5516b44f9711496bf23788b12db0a196870743b43dc5029740"
+    },
+    {
+      "file": "shelter-head-down-v019.png",
+      "sizeBytes": 2204443,
+      "sha256": "eab63f3f7268d9aeab29b85d6fba239c5cbaca874bf985038519cec719faf3dd"
+    },
+    {
+      "file": "street-window-clean-v008.png",
+      "sizeBytes": 1871987,
+      "sha256": "0532849c8ab136ba7efcfddd612b56ebc9503ba1e20066572d616af33b0c87ba"
+    },
+    {
+      "file": "threshold-her.png",
+      "sizeBytes": 532351,
+      "sha256": "042abe1e6531a094e93bf4f840759b4845c7c529deaf6f635f33f2075555bcd3"
+    },
+    {
+      "file": "train-her.png",
+      "sizeBytes": 548817,
+      "sha256": "387180b360f5a781f3aa182acbc93e2f58726ac48b593d7d7151f47da6229661"
+    },
+    {
+      "file": "video-conflict-a.png",
+      "sizeBytes": 526445,
+      "sha256": "ab235b8d2d1eaa0f4e08c043b78c340973a424de0b22ede81eb1bf95eff0abf1"
+    },
+    {
+      "file": "video-conflict-tears-v013.png",
+      "sizeBytes": 1993303,
+      "sha256": "fb659b110a06debf5199cae95c726575f8df611970500b3d3ae011468bf8a046"
+    },
+    {
+      "file": "waiting-down-window-clean-v008.png",
+      "sizeBytes": 2229194,
+      "sha256": "3e2a70551ee52cb38a8e5549f9bd619b6261745b070d17041f69165f069e3665"
+    },
+    {
+      "file": "waiting-glow-window-clean-v008.png",
+      "sizeBytes": 1936671,
+      "sha256": "487f76cba16050ff8e7e3278e748ef48bfeca3facf5240217c110d7df1eeb983"
+    },
+    {
+      "file": "warm-night-clean-v008.png",
+      "sizeBytes": 2288345,
+      "sha256": "ab885fe64eb9b9f6b0af50012a0fdfd9a0985d0e8f4fbf40770c0bede68e4a2f"
+    },
+    {
+      "file": "warm-table.png",
+      "sizeBytes": 539649,
+      "sha256": "95876b5dca939c520de5c4afbb8a4a070c5a52cb58c5ca2a2b8f2a9c7a2fd967"
+    },
+    {
+      "file": "withdrawn-window-clean-v008.png",
+      "sizeBytes": 2172199,
+      "sha256": "0d7f97b5ba58f93730ca633a35f7b8081b5f1d114fecb528d03c9391df4f0e19"
+    },
+    {
+      "file": "workroom-hair-v010.png",
+      "sizeBytes": 2122025,
+      "sha256": "47b4ecac7ed5a2af9e55c1b1ad94e93c6239cf3e48657380615a5e496155e50e"
+    }
+  ],
+  "externalClipsAndLayers": [
+    {
+      "file": "branch-station-first-v014.mp4",
+      "sizeBytes": 449489,
+      "sha256": "c6a78804396282d84aa99d0386b306d8d5e3eecd97fe4612a6813115901558a5"
+    },
+    {
+      "file": "branch-station-second-v014.mp4",
+      "sizeBytes": 390429,
+      "sha256": "5aaa1ecf87c8839769ef8a7c4542b12459975674ed01d9afff7213710da34012"
+    },
+    {
+      "file": "hands-pexels-4435253-night-v016.mp4",
+      "sizeBytes": 2280128,
+      "sha256": "4b4f1c955ac347212020af3bebc21eec0e52187a94629fc936171e3efd07412e"
+    },
+    {
+      "file": "mini-interlude-traffic-v014.mp4",
+      "sizeBytes": 1025272,
+      "sha256": "ecc527806c204161ca55d95b20be88eef6130c0a1315ce5d8560e58c14813464"
+    },
+    {
+      "file": "stock-splash-1751.mp4",
+      "sizeBytes": 21781506,
+      "sha256": "1a436564e0b4b50e2e189b2acf08571e243429800002600b42bf44728fd93d04"
+    },
+    {
+      "file": "train-background-v009.mp4",
+      "sizeBytes": 329531,
+      "sha256": "23f6adb3a59de72ab87796b9c5383398e0ebcce7d7034d33bf3d929a3a216603"
+    }
+  ],
+  "effects": [
+    "steam",
+    "rain-impact-v011"
+  ],
+  "note": "Audio, complete lyrics, third-party video and renders remain external. Clip hashes identify required local inputs; they do not grant redistribution rights."
+}
