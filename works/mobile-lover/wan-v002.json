@@ -1,0 +1,168 @@
+{
+  "version": 2,
+  "model": "Wan2.2-TI2V-5B-Turbo-Q4_K_S",
+  "width": 640,
+  "height": 352,
+  "fps": 24,
+  "frames": 97,
+  "steps": 4,
+  "cfgScale": 1,
+  "flowShift": 3,
+  "negativePrompt": "smeared eyes, warped identity, duplicating fingers, changing prop geometry, flicker, morphing, text, watermark, fast camera, hard cut",
+  "clips": [
+    {
+      "shotId": "rain-video",
+      "source": "rain-video.png",
+      "file": "rain-video-wan-a.mp4",
+      "settings": {
+        "width": 736,
+        "height": 416
+      },
+      "seed": 275101,
+      "prompt": "A locked off painted cinematic shot. The SAME young adult woman with mustard cotton jacket in the reference stays under the awning. Her phone is already secure in her right hand. She slowly lifts it just a little, raising her eyes toward it with a tiny clean smile, then settles. The clear oval face, eyes, hairstyle, intact grip, slim rigid slate phone, walls and warm shop window stay naturally consistent as she moves. Rain falls in the uncovered street only. One easy continuous physical action, nose and both eyes always distinct. Natural real time, no fast movements, speaking or camera movement."
+    },
+    {
+      "shotId": "office-reaction",
+      "source": "office-reaction.png",
+      "file": "office-reaction-wan-a.mp4",
+      "settings": {
+        "width": 736,
+        "height": 416
+      },
+      "seed": 275107,
+      "prompt": "Quiet continuous cinematic character acting in a locked camera, painted illustration. The same 23-year-old worker with soft oval face, dark tousled fringe and light cinnamon knit. His eyes lift from down and to his right; over two seconds he raises his chin slightly and leans quietly into the chair, gaze coming to rest toward the night office window, a small tired exhale at the end. Keep mouth closed, the same eyes, youthful head shape and natural hair. Arms remain below the crop throughout. Fixed window, lamp and frame; no props enter the scene, no rapid motion."
+    },
+    {
+      "shotId": "airport-meeting",
+      "source": "opening-together.png",
+      "file": "airport-meeting-wan-a.mp4",
+      "settings": {
+        "width": 736,
+        "height": 416
+      },
+      "seed": 275131,
+      "prompt": "Locked camera, two familiar 22–24-year-old lovers in a hand-painted airport scene. The SAME two stable youthful faces in the reference, same bone structures, eyes, hair and posture. They keep their natural smiles, breathe and share one gently changing gaze as the woman leans very slightly forward, then the man gives a tiny soft nod. Their shapes remain separated, hands stay low and outside the frame. One natural restrained continuous performance about the moment they recognize each other. Both faces always clearly readable, no talking, no body interpenetration, no cuts, no camera swing."
+    },
+    {
+      "shotId": "airport-arrival",
+      "source": "airport-arrival.png",
+      "file": "airport-arrival-wan-a.mp4",
+      "seed": 275151,
+      "prompt": "The young man in slate-blue and cinnamon rolls the same small dark suitcase forwards through the sunrise terminal. Fixed medium wide rear camera. Over the clip he takes three ordinary continuous steps away, normal balance and articulate legs with natural foot planting, one hand still grips a rigid suitcase handle, case wheels roll. The glass and floor stay steady. Exactly the same proportions and clothing, a calm arrival, no cut.",
+      "settings": {}
+    },
+    {
+      "shotId": "airport-look",
+      "source": "airport-look.png",
+      "file": "airport-look-wan-a.mp4",
+      "seed": 275152,
+      "prompt": "A locked daylight three-quarter view of the exact young woman, yellow cotton jacket and short dark bob. Before she steps forward, her eyes turn slightly left to recognize the person coming, chin follows by a few degrees, and her naturally small smile grows just a little. Low calm movement, both eyes sharply readable and identity unchanged. Background and camera still, arms below frame, no talking or big head turns.",
+      "settings": {}
+    },
+    {
+      "shotId": "day-bridge",
+      "source": "day-bridge.png",
+      "file": "day-bridge-wan-a.mp4",
+      "seed": 275153,
+      "prompt": "Cinematic paint rendered as real continuous action, locked wide camera. The two young adults continue walking away together down the bridge with three relaxed small natural steps. Their two pairs of legs articulate and each foot plants in turn. Fabric and bags swing a little based on their walking, colors and shapes stay fixed, they remain side by side and anatomically separate. Background stable, no change in camera or seasons.",
+      "settings": {
+        "width": 576,
+        "height": 320
+      }
+    },
+    {
+      "shotId": "gate-goodbye",
+      "source": "gate-goodbye.png",
+      "file": "gate-goodbye-wan-a.mp4",
+      "seed": 275154,
+      "prompt": "Long shot from behind the young woman, locked camera at dusk. The man who is already further away begins to draw his dark case another two natural steps away toward the gate, leaving a little more distance. She slightly raises her chin and shoulders as she watches, with the rest of her stance steady. Film takes place in real time. Rigidity of rail, window, case and both body outlines is preserved, no camera movement.",
+      "settings": {
+        "width": 576,
+        "height": 320
+      }
+    },
+    {
+      "shotId": "flight-seat",
+      "source": "flight-seat.png",
+      "file": "flight-seat-wan-a.mp4",
+      "seed": 275155,
+      "prompt": "Cinematic illustration, natural continuous young male performance. Fixed close profile at a night flight window. He slowly raises his eyes from the low glass to the faraway city lights and exhales very softly, head slightly easing back into the fabric seat, still same fresh boyish features and tousled hair. His hands stay entirely outside frame. Reflections drift very gently on the window; crisp face, no cuts, minimal head turn.",
+      "settings": {}
+    },
+    {
+      "shotId": "video-conflict-a",
+      "source": "video-conflict-a.png",
+      "file": "video-conflict-a-wan-a.mp4",
+      "seed": 275156,
+      "prompt": "One restrained fixed-camera close view, exact 23-year-old young man with soft oval jaw and cinnamon knit. During a difficult private conversation he notices what the other person is saying, holds his mouth closed, then lets his eyes lower and inclines his head a small amount. The face remains well defined with the same eyes, fringed hair and proportions. Shoulders move very subtly with breath, no exaggerated crying, nothing enters frame, no camera motion.",
+      "settings": {}
+    },
+    {
+      "shotId": "train-her",
+      "source": "train-her.png",
+      "file": "train-her-wan-a.mp4",
+      "seed": 275157,
+      "prompt": "Single fixed, medium close view on a train. The young woman in mustard jacket breathes naturally and slowly turns her eyes from the low window edge to a passing warm reflection, then quiet small closed-mouth smile. Head moves only ten degrees, keeping her young clear face, mouth shape and soft bob. Through the window distant lights drift laterally. Arms below frame, stable chair and pane, no fast movement.",
+      "settings": {}
+    },
+    {
+      "shotId": "rain-walk",
+      "source": "rain-walk.png",
+      "file": "rain-walk-wan-a.mp4",
+      "seed": 275161,
+      "prompt": "A fixed medium wide view of the same young woman walking alone in the rain at night. She takes three natural steps along the wet sidewalk beneath the open navy umbrella already securely held, with a clear weight shift and grounded feet. The existing umbrella keeps a stable geometry, coat and tote sway a little. Keep her recognizable figure and yellow jacket, paper colors, real rain and reflections. No camera motion, no hard cut.",
+      "settings": {}
+    },
+    {
+      "shotId": "waiting-her",
+      "source": "waiting-her.png",
+      "file": "waiting-her-wan-a.mp4",
+      "seed": 275162,
+      "prompt": "Locked quiet cinematic illustration. The exact young adult woman sits by the teal apartment window, phone held low and securely in a fixed grip. She waits one breath, then her wrist lowers the still rigid phone by a few centimeters and her head inclines slightly with a softly disappointed face. Arms and shoulders move naturally. The entire face stays clean and readable, closed lips, eyes down slightly, natural fingers. No other object changes.",
+      "settings": {}
+    },
+    {
+      "shotId": "final-call-her",
+      "source": "final-call-her.png",
+      "file": "final-call-her-wan-a.mp4",
+      "seed": 275163,
+      "prompt": "One fixed cinematic close shot of the same woman and same fresh oval face, no device blocking her. She holds a difficult gaze toward the side of the camera, slowly blinks, then lets her shoulders sink a little while her eyes lower with resolve. Mouth closed. Same bangs and natural proportions, no tears or gesture exaggerated, hands below crop, wall and framing still, no cut.",
+      "settings": {}
+    },
+    {
+      "shotId": "decision-her",
+      "source": "decision-her.png",
+      "file": "decision-her-wan-a.mp4",
+      "seed": 275164,
+      "prompt": "A stable wide-medium painted view. The same young adult woman stands at her teal window, pensive, slowly straightens from the sill and then steps a short distance back, letting her gaze fall. Shoulders and upper body move gently and recognizably. Her youthful face stays clear, mouth closed, hands are low, natural arm proportions. No objects are picked up. Hold all background shapes and lighting steady.",
+      "settings": {}
+    },
+    {
+      "shotId": "threshold-her",
+      "source": "threshold-her.png",
+      "file": "threshold-her-wan-a.mp4",
+      "seed": 275165,
+      "prompt": "A locked wide painted apartment shot. From a behind at a slight angle, the same young woman in her mustard jacket takes a couple of measured steps toward the slightly open door, pauses before going through, then transfers her weight onto the leading foot. Her hair and bag sway a little in a natural way and maintain their shape. Her feet and single clear body outline stay readable. No camera motion or cuts, door frame remains stable.",
+      "settings": {
+        "width": 576,
+        "height": 320
+      }
+    },
+    {
+      "shotId": "commuter",
+      "source": "commuter.png",
+      "file": "commuter-wan-a.mp4",
+      "seed": 275166,
+      "prompt": "Fixed cinematic profile. The same young adult man in his slate jacket is still at a rainy evening station window. He notices something offscreen, raises eyes, turns his head only a few degrees toward the source and holds, with a soft involuntary breath. Exact young face, intact eyes and hair, no exaggerated sad expression and no mouth motion. Atmospheric window lights shift only outside, stable cam.",
+      "settings": {}
+    },
+    {
+      "shotId": "closing-portrait",
+      "source": "closing-portrait.png",
+      "file": "closing-portrait-wan-a.mp4",
+      "seed": 275167,
+      "prompt": "Locked medium-close cinematic painting. The exact young adult man with a soft oval jaw, messy dark fringe, cinnamon sweater. He looks down quietly at the companion just outside the bottom of frame, hesitates and takes one slow visible breath. His eyelids and chin lower very slightly, then a clear sustained pause. Natural soft emotion, face stable and readable, no speaking, arms stay below frame, dim room and window unmoving.",
+      "settings": {}
+    }
+  ]
+}

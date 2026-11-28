@@ -1,0 +1,11 @@
+{
+  "method": "NetEase LRC onsets retained after local Whisper small-q5_1 and audio signal comparisons; interval and tail release estimated from isolated windows",
+  "adjustments": {
+    "123.03": {
+      "end": 128.35
+    },
+    "267.18": {
+      "end": 272.65
+    }
+  }
+}

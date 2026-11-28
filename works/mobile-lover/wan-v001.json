@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "model": "Wan2.2-TI2V-5B-Turbo-Q4_K_S",
+  "width": 736,
+  "height": 416,
+  "fps": 24,
+  "frames": 97,
+  "steps": 4,
+  "cfgScale": 1,
+  "flowShift": 3,
+  "negativePrompt": "blurry faces, smeared eyes, warped identity, duplicated hands, broken fingers, phone changing shape, twitching, flashing, camera wobble, animated captions, logos, watermark, hard cut",
+  "clips": [
+    {
+      "shotId": "rain-video",
+      "source": "rain-video.png",
+      "file": "rain-video-wan-a.mp4",
+      "seed": 275101,
+      "prompt": "Cinematic semi-realistic painted illustration brought subtly to life. Stable locked camera, one continuous action. The same woman in amber trench and dark bob gently raises her black phone a little in her right hand, makes eye contact into the phone, and takes a slow breath. Her softly rounded face stays readable, crisp and the same identity, eyes and mouth move only very subtly. The phone remains a rigid rectangular object with a fixed grip. Left hand keeps hold of the same still closed umbrella. Rain falls in the uncovered street on the left. The warm light and fixed wall stay stable. Quiet and deliberate real-time movement, no cut, no writing."
+    },
+    {
+      "shotId": "office-pickup",
+      "source": "office-pickup.png",
+      "file": "office-pickup-wan-a.mp4",
+      "seed": 275102,
+      "prompt": "A locked-off, semi-realistic hand-painted cinematic shot with one restrained continuous physical action. The same young man with a rust knit and short parted dark hair turns his gaze down toward the black phone on the desk. His resting hand reaches off the notebook, picks up the same rigid slim phone and angles it slightly toward himself at desk level, then he pauses with his eyes on it. His three-quarter face remains crisp, still readable and recognizably the same throughout. Keep exact paper-grain setting, warm anglepoise lamp, windows and desk. Normal hand anatomy and a clear grip, still body and stable background. No visible writing, no camera motion, no hard cut."
+    },
+    {
+      "shotId": "office-reaction",
+      "source": "office-pickup.png",
+      "file": "office-reaction-wan-b.mp4",
+      "seed": 275127,
+      "prompt": "Natural restrained character acting in a locked-off semi-realistic cinematic illustrated shot. Precisely the same man in rust knit, same sharply readable three-quarter face, windows and warm lamp. He sees the phone that remains stationary on the desk, takes a breath and slowly raises his head and gaze toward the blue night window on his right. His shoulders ease backwards into the chair and then he holds the new pose, expression quiet and tired. He never picks up, touches or looks through the phone. Resting hand lies in place on the notebook, unchanged. Keep normal anatomy, exact painted material, no sudden changes, no camera movement or edits."
+    }
+  ]
+}

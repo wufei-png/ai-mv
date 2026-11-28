@@ -34,6 +34,7 @@ def encode(source, target, frames=None, video_filter=None):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--spec', type=Path, default=DEFAULT_SPEC, help='Generation manifest JSON.')
+    parser.add_argument('--asset-dir', type=Path, default=ROOT / 'assets/xiang-yu', help='Directory containing source artwork.')
     parser.add_argument('--output-dir', type=Path, default=OUTPUT, help='Directory for generated clips.')
     parser.add_argument('shot_id', help='Shot id from the selected manifest.')
     args = parser.parse_args()
@@ -41,6 +42,7 @@ def main():
     clip = next((item for item in spec['clips'] if item['shotId'] == args.shot_id), None)
     if clip is None:
         parser.error('Unknown shot id for the selected manifest.')
+    settings = {**spec, **clip.get('settings', {})}
     args.output_dir.mkdir(parents=True, exist_ok=True)
     mp4 = args.output_dir / filename(clip['file'])
     avi = args.output_dir / (mp4.stem + '.avi')
@@ -55,15 +57,15 @@ def main():
     transformer = TOOL / 'models/turbo/Wan2_2-TI2V-5B-Turbo-Q4_K_S.gguf'
     encoder = MODELS / 'umt5-xxl-encoder-Q4_K_M.gguf'
     decoder = TOOL / 'models/taew2_2.safetensors'
-    image = ROOT / 'assets/xiang-yu' / filename(clip['source'])
+    image = args.asset_dir / filename(clip['source'])
     if not all(path.is_file() for path in (cli, transformer, encoder, decoder, image)):
         raise SystemExit('Local runtime, model weights or source artwork are missing.')
     command = [str(cli), '-M', 'vid_gen', '--diffusion-model', str(transformer),
                '--t5xxl', str(encoder), '--taesd', str(decoder), '-i', str(image),
-               '-p', clip['prompt'], '-n', spec['negativePrompt'], '-W', str(spec['width']),
-               '-H', str(spec['height']), '--video-frames', str(spec['frames']), '--fps', str(spec['fps']),
-               '--steps', str(spec['steps']), '--cfg-scale', str(spec['cfgScale']), '--sampling-method', 'euler',
-               '--flow-shift', str(spec['flowShift']), '--seed', str(clip['seed']), '--offload-to-cpu',
+               '-p', clip['prompt'], '-n', spec['negativePrompt'], '-W', str(settings['width']),
+               '-H', str(settings['height']), '--video-frames', str(settings['frames']), '--fps', str(settings['fps']),
+               '--steps', str(settings['steps']), '--cfg-scale', str(settings['cfgScale']), '--sampling-method', 'euler',
+               '--flow-shift', str(settings['flowShift']), '--seed', str(clip['seed']), '--offload-to-cpu',
                '--mmap', '--backend', 'diffusion=metal,vae=metal,te=cpu', '--flash-attn', 'on', '-o', str(avi)]
     with log_path.open('x') as log:
         result = subprocess.run(command, stdout=log, stderr=subprocess.STDOUT)
@@ -72,8 +74,8 @@ def main():
     encode(avi, mp4)
     probe = json.loads(subprocess.check_output(['ffprobe', '-v', 'error', '-select_streams', 'v:0',
                        '-show_entries', 'stream=width,height,nb_frames,r_frame_rate', '-of', 'json', str(mp4)]))['streams'][0]
-    if (int(probe['nb_frames']) != spec['frames'] or probe['width'] != spec['width'] or
-            probe['height'] != spec['height'] or probe['r_frame_rate'] != f"{spec['fps']}/1"):
+    if (int(probe['nb_frames']) != settings['frames'] or probe['width'] != settings['width'] or
+            probe['height'] != settings['height'] or probe['r_frame_rate'] != f"{settings['fps']}/1"):
         raise SystemExit('Generated video profile does not match the request.')
     if trim:
         encode(mp4, trimmed, trim['frames'])

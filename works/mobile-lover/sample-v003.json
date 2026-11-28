@@ -1,0 +1,52 @@
+{
+  "from": 57.51,
+  "to": 82.77,
+  "shots": [
+    {
+      "id": "rain-video",
+      "at": 57.51,
+      "image": "rain-video.png"
+    },
+    {
+      "id": "rain-contact-detail",
+      "at": 59.64,
+      "image": "rain-contact-detail.png"
+    },
+    {
+      "id": "call-view",
+      "at": 61.5,
+      "image": "call-view.png"
+    },
+    {
+      "id": "missed-call",
+      "at": 66.42,
+      "image": "missed-phone.png",
+      "screen": {
+        "type": "missed",
+        "box": [
+          0.512,
+          0.063,
+          0.184,
+          0.699
+        ]
+      }
+    },
+    {
+      "id": "office-reaction",
+      "at": 68.68,
+      "image": "office-reaction.png"
+    },
+    {
+      "id": "distance",
+      "at": 72.68,
+      "clip": "mini-distance.mp4",
+      "clipRole": "environment"
+    },
+    {
+      "id": "withdrawn-window",
+      "at": 76.68,
+      "image": "withdrawn-window-b.png"
+    }
+  ],
+  "motionPolicy": "environment-only"
+}

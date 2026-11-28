@@ -1,0 +1,355 @@
+{
+  "from": 0,
+  "to": 277.947,
+  "shots": [
+    {
+      "id": "airport-dawn",
+      "at": 0,
+      "image": "airport-dawn.png"
+    },
+    {
+      "id": "airport-arrival",
+      "at": 7.5,
+      "image": "airport-arrival.png",
+      "clip": "airport-arrival.mp4"
+    },
+    {
+      "id": "airport-look",
+      "at": 11.5,
+      "image": "airport-look.png",
+      "clip": "airport-look.mp4"
+    },
+    {
+      "id": "opening-together",
+      "at": 15.5,
+      "image": "opening-together.png",
+      "clip": "airport-meeting.mp4"
+    },
+    {
+      "id": "cafe-pair",
+      "at": 18.75,
+      "image": "cafe-pair.png"
+    },
+    {
+      "id": "cafe-cups",
+      "at": 24,
+      "image": "cafe-cups.png"
+    },
+    {
+      "id": "day-bridge",
+      "at": 28.7,
+      "image": "day-bridge.png",
+      "clip": "day-bridge.mp4"
+    },
+    {
+      "id": "gate-goodbye",
+      "at": 32.7,
+      "image": "gate-goodbye.png",
+      "clip": "gate-goodbye.mp4"
+    },
+    {
+      "id": "night-return",
+      "at": 36.7,
+      "image": "night-return.png"
+    },
+    {
+      "id": "flight-seat",
+      "at": 43.65,
+      "image": "flight-seat.png"
+    },
+    {
+      "id": "ticket-table",
+      "at": 47.65,
+      "image": "ticket-table.png"
+    },
+    {
+      "id": "doorway-call",
+      "at": 52.8,
+      "image": "doorway-call.png"
+    },
+    {
+      "id": "rain-video",
+      "at": 57.51,
+      "image": "rain-video.png",
+      "clip": "rain-video.mp4"
+    },
+    {
+      "id": "call-view",
+      "at": 61.5,
+      "image": "call-view.png"
+    },
+    {
+      "id": "missed-phone",
+      "at": 66.42,
+      "image": "missed-phone.png",
+      "screen": {
+        "type": "missed",
+        "box": [
+          0.512,
+          0.063,
+          0.184,
+          0.699
+        ]
+      }
+    },
+    {
+      "id": "office-reaction",
+      "at": 68.68,
+      "image": "office-reaction.png",
+      "clip": "office-reaction.mp4"
+    },
+    {
+      "id": "mini-distance",
+      "at": 72.68,
+      "clip": "mini-distance.mp4"
+    },
+    {
+      "id": "withdrawn-window-b",
+      "at": 76.68,
+      "image": "withdrawn-window-b.png"
+    },
+    {
+      "id": "video-conflict-a",
+      "at": 82.77,
+      "image": "video-conflict-a.png",
+      "clip": "video-conflict-a.mp4"
+    },
+    {
+      "id": "video-conflict-b",
+      "at": 86.77,
+      "image": "video-conflict-b.png"
+    },
+    {
+      "id": "acceptance-man",
+      "at": 91.14,
+      "image": "acceptance-man.png"
+    },
+    {
+      "id": "night-gate",
+      "at": 96.65,
+      "image": "night-gate.png"
+    },
+    {
+      "id": "warm-table",
+      "at": 102,
+      "image": "warm-table.png"
+    },
+    {
+      "id": "empty-home",
+      "at": 108.66,
+      "image": "empty-home.png"
+    },
+    {
+      "id": "ended-phone",
+      "at": 113.1,
+      "image": "ended-phone.png",
+      "screen": {
+        "type": "ended",
+        "box": [
+          0.399,
+          0.044,
+          0.232,
+          0.866
+        ]
+      }
+    },
+    {
+      "id": "withdrawn-window",
+      "at": 117.78,
+      "image": "withdrawn-window.png"
+    },
+    {
+      "id": "warm-night",
+      "at": 123.03,
+      "image": "warm-night.png"
+    },
+    {
+      "id": "mini-interlude",
+      "at": 128.35,
+      "clip": "mini-interlude.mp4"
+    },
+    {
+      "id": "her-exterior",
+      "at": 132.35,
+      "image": "her-exterior.png"
+    },
+    {
+      "id": "her-bag",
+      "at": 138.3,
+      "image": "her-bag.png"
+    },
+    {
+      "id": "train-her",
+      "at": 145.83,
+      "image": "train-her.png",
+      "clip": "train-her.mp4"
+    },
+    {
+      "id": "her-return",
+      "at": 149.83,
+      "image": "her-return.png"
+    },
+    {
+      "id": "anniversary-phone",
+      "at": 154.77,
+      "image": "anniversary-phone.png",
+      "screen": {
+        "type": "anniversary",
+        "box": [
+          0.548,
+          0.107,
+          0.188,
+          0.742
+        ]
+      }
+    },
+    {
+      "id": "workroom-her",
+      "at": 159.48,
+      "image": "workroom-her.png"
+    },
+    {
+      "id": "rain-walk",
+      "at": 164.19,
+      "image": "rain-walk.png",
+      "clip": "rain-walk.mp4"
+    },
+    {
+      "id": "umbrella-detail",
+      "at": 168.19,
+      "image": "umbrella-detail.png"
+    },
+    {
+      "id": "calling-phone",
+      "at": 172.32,
+      "image": "calling-phone.png",
+      "screen": {
+        "type": "calling",
+        "box": [
+          0.386,
+          0.047,
+          0.24,
+          0.876
+        ]
+      }
+    },
+    {
+      "id": "waiting-her",
+      "at": 175.54,
+      "image": "waiting-her.png",
+      "clip": "waiting-her.mp4"
+    },
+    {
+      "id": "late-bed",
+      "at": 179.54,
+      "image": "late-bed.png"
+    },
+    {
+      "id": "future-room",
+      "at": 184.17,
+      "image": "future-room.png"
+    },
+    {
+      "id": "final-call-her",
+      "at": 189.45,
+      "image": "final-call-her.png"
+    },
+    {
+      "id": "away-map",
+      "at": 193.45,
+      "image": "away-map.png"
+    },
+    {
+      "id": "decision-her",
+      "at": 197.58,
+      "image": "decision-her.png",
+      "clip": "decision-her.mp4"
+    },
+    {
+      "id": "closed-door",
+      "at": 200.5,
+      "image": "closed-door.png"
+    },
+    {
+      "id": "drying-ticket",
+      "at": 206.76,
+      "image": "drying-ticket.png"
+    },
+    {
+      "id": "couple-memory",
+      "at": 211.26,
+      "image": "couple-memory.png"
+    },
+    {
+      "id": "threshold-her",
+      "at": 215.78,
+      "image": "threshold-her.png"
+    },
+    {
+      "id": "mini-farewell",
+      "at": 219.78,
+      "clip": "mini-farewell.mp4"
+    },
+    {
+      "id": "reflection-office",
+      "at": 223.78,
+      "image": "reflection-office.png"
+    },
+    {
+      "id": "window-her-late",
+      "at": 229.44,
+      "image": "window-her-late.png"
+    },
+    {
+      "id": "drawer",
+      "at": 235.86,
+      "image": "drawer.png"
+    },
+    {
+      "id": "old-tickets",
+      "at": 240.45,
+      "image": "old-tickets.png"
+    },
+    {
+      "id": "ring-hand",
+      "at": 245.04,
+      "image": "ring-hand-left.png"
+    },
+    {
+      "id": "street-window",
+      "at": 249.45,
+      "image": "street-window.png"
+    },
+    {
+      "id": "commuter",
+      "at": 253.62,
+      "image": "commuter.png",
+      "clip": "commuter.mp4"
+    },
+    {
+      "id": "night-quiet",
+      "at": 257.62,
+      "image": "night-quiet.png"
+    },
+    {
+      "id": "closing-portrait",
+      "at": 262.8,
+      "image": "closing-portrait.png",
+      "clip": "closing-portrait.mp4"
+    },
+    {
+      "id": "draft-hand",
+      "at": 266.8,
+      "image": "draft-hand.png",
+      "screen": {
+        "type": "draft",
+        "box": [
+          0.548,
+          0.056,
+          0.202,
+          0.737
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,727 @@
+{
+  "from": 0,
+  "to": 277.947,
+  "motionPolicy": "environment-only",
+  "transitionPolicy": "per-cut",
+  "shots": [
+    {
+      "id": "airport-dawn",
+      "at": 0,
+      "image": "airport-dawn.png"
+    },
+    {
+      "id": "airport-arrival",
+      "at": 7.5,
+      "image": "airport-arrival.png",
+      "transition": {
+        "type": "reveal",
+        "frames": 14,
+        "angle": 89,
+        "feather": 17,
+        "note": "沿候机厅的玻璃立柱揭入拖行李的背影。"
+      }
+    },
+    {
+      "id": "airport-look",
+      "at": 12.4,
+      "image": "airport-look.png",
+      "transition": {
+        "type": "warm",
+        "frames": 11,
+        "note": "玻璃反射的晨光渐落到女方的眼神。"
+      }
+    },
+    {
+      "id": "opening-together",
+      "at": 16.8,
+      "image": "opening-together.png",
+      "transition": {
+        "type": "match",
+        "frames": 12,
+        "focus": [
+          0.75,
+          0.33
+        ],
+        "feather": 18,
+        "note": "从视线所向的候机厅亮处揭开两人同框。"
+      }
+    },
+    {
+      "id": "cafe-cups",
+      "at": 22.5,
+      "image": "cafe-cups.png",
+      "transition": {
+        "type": "reveal",
+        "frames": 13,
+        "angle": 255,
+        "feather": 12,
+        "note": "先从右侧见到暖色杯沿与纸角，再揭出咖啡桌上的手和戒指。"
+      }
+    },
+    {
+      "id": "bridge-reverse",
+      "at": 28.8,
+      "image": "bridge-reverse.png",
+      "transition": {
+        "type": "warm",
+        "frames": 15,
+        "note": "咖啡杯的暖色延续到桥边落日。"
+      }
+    },
+    {
+      "id": "gate-goodbye",
+      "at": 34.65,
+      "image": "gate-goodbye.png",
+      "transition": {
+        "type": "shade",
+        "frames": 14,
+        "note": "落日暖色沉下去，候机窗天色转凉。"
+      }
+    },
+    {
+      "id": "night-return",
+      "at": 39.18,
+      "image": "night-return.png",
+      "transition": {
+        "type": "reveal",
+        "frames": 12,
+        "angle": 91,
+        "feather": 15,
+        "note": "沿登机口窗框交接，把人留在远景和停机坪。"
+      }
+    },
+    {
+      "id": "flight-seat",
+      "at": 43.65,
+      "image": "flight-seat.png",
+      "transition": {
+        "type": "match",
+        "frames": 12,
+        "focus": [
+          0.77,
+          0.45
+        ],
+        "feather": 18,
+        "note": "从停机坪亮处转入舷窗边的旅客。"
+      }
+    },
+    {
+      "id": "calendar-album",
+      "at": 47.65,
+      "image": "calendar-album.png",
+      "calendar": {
+        "plane": [
+          [
+            0.476,
+            0.157
+          ],
+          [
+            0.852,
+            0.144
+          ],
+          [
+            0.869,
+            0.751
+          ],
+          [
+            0.466,
+            0.751
+          ]
+        ],
+        "year": 2025,
+        "month": 9,
+        "day": 19,
+        "draw": [
+          1.1,
+          2.72
+        ]
+      },
+      "transition": {
+        "type": "page",
+        "frames": 17,
+        "angle": 125,
+        "feather": 9,
+        "note": "以一条很薄的纸边揭出展开的纪念册。"
+      }
+    },
+    {
+      "id": "doorway-call",
+      "at": 54.0,
+      "image": "doorway-call.png",
+      "transition": {
+        "type": "wind",
+        "frames": 32,
+        "angle": 57,
+        "note": "纪念册和桌面沿不规则边缘依次剥离，纸片被风带向右上，露出男方家中的暖灯。"
+      }
+    },
+    {
+      "id": "rain-video",
+      "at": 58.0,
+      "image": "rain-video.png",
+      "transition": {
+        "type": "dissolve",
+        "frames": 12,
+        "note": "门内暖灯与屋檐下的玻璃倒影有同一层暖色。"
+      }
+    },
+    {
+      "id": "call-view-phone-back",
+      "at": 62.2,
+      "image": "call-view-phone-back-v005.png",
+      "phoneLight": {
+        "center": [
+          0.473,
+          0.476
+        ],
+        "radii": [
+          0.05,
+          0.09
+        ],
+        "rise": [
+          0.62,
+          1.52
+        ]
+      },
+      "transition": {
+        "type": "reveal",
+        "frames": 12,
+        "angle": 84,
+        "feather": 14,
+        "note": "沿雨窗的暗线从女方揭到男方，视线各有停留。"
+      }
+    },
+    {
+      "id": "missed-phone",
+      "at": 66.48,
+      "image": "missed-phone.png",
+      "screen": {
+        "type": "missed",
+        "box": [
+          0.512,
+          0.063,
+          0.184,
+          0.699
+        ],
+        "contact": "林晚"
+      },
+      "transition": {
+        "type": "shade",
+        "frames": 11,
+        "note": "画面稍暗，暖色通话记忆落成冷屏上的未接。"
+      }
+    },
+    {
+      "id": "office-reaction",
+      "at": 71.42,
+      "image": "office-reaction.png",
+      "transition": {
+        "type": "match",
+        "frames": 11,
+        "focus": [
+          0.78,
+          0.47
+        ],
+        "feather": 18,
+        "note": "借桌灯在相近位置的光斑衔接未接提醒和男方反应。"
+      }
+    },
+    {
+      "id": "withdrawn-window-b",
+      "at": 76.68,
+      "image": "withdrawn-window-b.png",
+      "transition": {
+        "type": "reveal",
+        "frames": 16,
+        "angle": 266,
+        "feather": 15,
+        "note": "沿女方身边的雨窗向内揭，给私下失落留停顿。"
+      }
+    },
+    {
+      "id": "video-conflict-a",
+      "at": 82.77,
+      "image": "video-conflict-a.png",
+      "transition": {
+        "type": "shade",
+        "frames": 10,
+        "note": "收掉环境光，带入男方低头的反应。"
+      }
+    },
+    {
+      "id": "video-conflict-b",
+      "at": 87.77,
+      "image": "video-conflict-b-v005.png",
+      "transition": {
+        "type": "dip",
+        "frames": 17,
+        "note": "沿同一冷色沉入暗部，再从女方近景恢复亮度，两张靠近的脸各自完整。"
+      }
+    },
+    {
+      "id": "acceptance-man",
+      "at": 93.55,
+      "image": "acceptance-man.png",
+      "transition": {
+        "type": "match",
+        "frames": 14,
+        "focus": [
+          0.77,
+          0.49
+        ],
+        "feather": 18,
+        "note": "从台灯所在的侧边渐见男方安静下来。"
+      }
+    },
+    {
+      "id": "warm-table",
+      "at": 101.95,
+      "image": "warm-table.png",
+      "transition": {
+        "type": "warm",
+        "frames": 16,
+        "note": "茶桌的暖光把眼下的告别带入一段记忆。"
+      }
+    },
+    {
+      "id": "empty-home",
+      "at": 108.66,
+      "image": "empty-home.png",
+      "transition": {
+        "type": "dissolve",
+        "frames": 17,
+        "note": "让空椅和两只杯子的亮面短暂相接。"
+      }
+    },
+    {
+      "id": "ended-phone",
+      "at": 114.8,
+      "image": "ended-phone.png",
+      "screen": {
+        "type": "ended",
+        "box": [
+          0.399,
+          0.044,
+          0.232,
+          0.866
+        ],
+        "contact": "林晚"
+      },
+      "transition": {
+        "type": "shade",
+        "frames": 14,
+        "note": "从亮窗退到已经结束的通话。"
+      }
+    },
+    {
+      "id": "warm-night",
+      "at": 120.4,
+      "image": "warm-night.png",
+      "transition": {
+        "type": "match",
+        "frames": 15,
+        "focus": [
+          0.48,
+          0.58
+        ],
+        "feather": 18,
+        "note": "让熄掉的屏幕位置与窗前仍温热的杯子交接。"
+      }
+    },
+    {
+      "id": "mini-interlude",
+      "at": 128.35,
+      "clip": "mini-interlude.mp4",
+      "clipRole": "environment",
+      "transition": {
+        "type": "page",
+        "frames": 17,
+        "angle": 251,
+        "feather": 9,
+        "note": "纸面边缘带入两座纸质城市，作为双视角的分界。"
+      }
+    },
+    {
+      "id": "her-exterior",
+      "at": 132.35,
+      "image": "her-exterior.png",
+      "transition": {
+        "type": "reveal",
+        "frames": 16,
+        "angle": 98,
+        "feather": 22,
+        "note": "沿微缩楼窗的亮边揭入女方真实窗景。"
+      }
+    },
+    {
+      "id": "her-bag",
+      "at": 138.3,
+      "image": "her-bag.png",
+      "transition": {
+        "type": "warm",
+        "frames": 13,
+        "note": "窗外橘灯过渡到她收拾外套的室内光。"
+      }
+    },
+    {
+      "id": "train-her",
+      "at": 145.83,
+      "image": "train-her.png",
+      "transition": {
+        "type": "match",
+        "frames": 13,
+        "focus": [
+          0.78,
+          0.37
+        ],
+        "feather": 18,
+        "note": "从取景右上角的窗光转入火车车窗。"
+      }
+    },
+    {
+      "id": "her-return",
+      "at": 150.22,
+      "image": "her-return.png",
+      "transition": {
+        "type": "reveal",
+        "frames": 12,
+        "angle": 266,
+        "feather": 16,
+        "note": "沿门框进入她回到公寓的背影。"
+      }
+    },
+    {
+      "id": "anniversary-shoulder",
+      "at": 154.77,
+      "image": "anniversary-shoulder-clean.png",
+      "screen": {
+        "type": "anniversary",
+        "plane": [
+          [
+            0.659,
+            0.218
+          ],
+          [
+            0.794,
+            0.221
+          ],
+          [
+            0.754,
+            0.811
+          ],
+          [
+            0.621,
+            0.791
+          ]
+        ],
+        "rise": [
+          0.78,
+          1.55
+        ]
+      },
+      "transition": {
+        "type": "match",
+        "frames": 15,
+        "focus": [
+          0.7,
+          0.46
+        ],
+        "feather": 18,
+        "note": "从门边环境揭到视野里的手机位置，给亮屏留等待。"
+      }
+    },
+    {
+      "id": "workroom-her",
+      "at": 161.15,
+      "image": "workroom-her.png",
+      "transition": {
+        "type": "warm",
+        "frames": 13,
+        "note": "把早晨手机旁的光线延到书桌上。"
+      }
+    },
+    {
+      "id": "rain-walk",
+      "at": 165.1,
+      "image": "rain-walk.png",
+      "transition": {
+        "type": "reveal",
+        "frames": 13,
+        "angle": 165,
+        "feather": 20,
+        "note": "雨街顺伞缘斜向进入，衔接两种天气。"
+      }
+    },
+    {
+      "id": "calling-phone",
+      "at": 171.75,
+      "image": "calling-phone.png",
+      "screen": {
+        "type": "calling",
+        "box": [
+          0.386,
+          0.047,
+          0.24,
+          0.876
+        ],
+        "contact": "许舟"
+      },
+      "transition": {
+        "type": "glass",
+        "frames": 19,
+        "angle": 104,
+        "note": "沿雨中橱窗的光带擦过，接入呼叫中的手机玻璃。"
+      }
+    },
+    {
+      "id": "waiting-phone-glow",
+      "at": 176.46,
+      "image": "waiting-phone-glow.png",
+      "phoneLight": {
+        "center": [
+          0.563,
+          0.576
+        ],
+        "radii": [
+          0.043,
+          0.082
+        ],
+        "rise": [
+          0.68,
+          1.62
+        ]
+      },
+      "transition": {
+        "type": "match",
+        "frames": 12,
+        "focus": [
+          0.4,
+          0.55
+        ],
+        "feather": 18,
+        "note": "以相同高度的手机位置承接发起呼叫与等待。"
+      }
+    },
+    {
+      "id": "waiting-phone-down",
+      "at": 182.36,
+      "image": "waiting-phone-down-refined.png",
+      "transition": {
+        "type": "reveal",
+        "frames": 15,
+        "angle": 89,
+        "feather": 14,
+        "note": "从窗边横向揭开她放下手机后的构图。"
+      }
+    },
+    {
+      "id": "final-call-her",
+      "at": 189.45,
+      "image": "final-call-her.png",
+      "transition": {
+        "type": "match",
+        "frames": 14,
+        "focus": [
+          0.83,
+          0.44
+        ],
+        "feather": 18,
+        "note": "用灯所在的侧边进入最后一次通话后的表情。"
+      }
+    },
+    {
+      "id": "decision-her",
+      "at": 196.9,
+      "image": "decision-her-v005-clean.png",
+      "transition": {
+        "type": "reveal",
+        "frames": 12,
+        "angle": 252,
+        "feather": 13,
+        "note": "顺侧身的视线由窗边展开她作决定的空间。"
+      }
+    },
+    {
+      "id": "closed-door",
+      "at": 202.2,
+      "image": "closed-door.png",
+      "transition": {
+        "type": "shade",
+        "frames": 15,
+        "note": "室内光淡下，引出关上的门。"
+      }
+    },
+    {
+      "id": "drying-ticket",
+      "at": 208.26,
+      "image": "drying-ticket.png",
+      "transition": {
+        "type": "page",
+        "frames": 14,
+        "angle": 117,
+        "feather": 9,
+        "note": "沿票根的斜边揭出下一张画面。"
+      }
+    },
+    {
+      "id": "couple-memory",
+      "at": 213.32,
+      "image": "couple-memory.png",
+      "transition": {
+        "type": "warm",
+        "frames": 17,
+        "note": "借晒票根的日光叠入咖啡馆的回忆。"
+      }
+    },
+    {
+      "id": "threshold-her",
+      "at": 219.58,
+      "image": "threshold-her.png",
+      "transition": {
+        "type": "reveal",
+        "frames": 14,
+        "angle": 274,
+        "feather": 14,
+        "note": "沿门边把暖色回忆推到她将离开的背影。"
+      }
+    },
+    {
+      "id": "reflection-office",
+      "at": 224.88,
+      "image": "reflection-office.png",
+      "windowDim": {
+        "polygon": [
+          [
+            0.37,
+            0.315
+          ],
+          [
+            0.56,
+            0.336
+          ],
+          [
+            0.558,
+            0.806
+          ],
+          [
+            0.369,
+            0.802
+          ]
+        ],
+        "from": 1.5,
+        "to": 3.2
+      },
+      "transition": {
+        "type": "dissolve",
+        "frames": 17,
+        "note": "让门洞与办公室方形窗格轻叠，空间无人后窗灯再暗。"
+      }
+    },
+    {
+      "id": "window-her-late",
+      "at": 230.34,
+      "image": "window-her-late.png",
+      "transition": {
+        "type": "match",
+        "frames": 14,
+        "focus": [
+          0.91,
+          0.55
+        ],
+        "feather": 18,
+        "note": "从室内残留的暖光过渡到台灯旁的侧脸。"
+      }
+    },
+    {
+      "id": "drawer",
+      "at": 235.86,
+      "image": "drawer.png",
+      "transition": {
+        "type": "shade",
+        "frames": 16,
+        "note": "从人物侧脸的暖色退到暗部木抽屉。"
+      }
+    },
+    {
+      "id": "old-tickets",
+      "at": 240.9,
+      "image": "old-tickets.png",
+      "transition": {
+        "type": "page",
+        "frames": 13,
+        "angle": 106,
+        "feather": 9,
+        "note": "用不同方向的纸边揭出抽屉里保存的票根。"
+      }
+    },
+    {
+      "id": "ring-hand",
+      "at": 245.8,
+      "image": "ring-hand-left.png",
+      "transition": {
+        "type": "wind",
+        "frames": 30,
+        "angle": 315,
+        "note": "旧票根画面被掀成片状往左上带走，最后见到还戴着的戒指。"
+      }
+    },
+    {
+      "id": "street-window",
+      "at": 250.45,
+      "image": "street-window.png",
+      "transition": {
+        "type": "dissolve",
+        "frames": 15,
+        "note": "让银环反光散到湿玻璃上现存的远灯。"
+      }
+    },
+    {
+      "id": "commuter",
+      "at": 255.15,
+      "image": "commuter.png",
+      "transition": {
+        "type": "reveal",
+        "frames": 12,
+        "angle": 96,
+        "feather": 16,
+        "note": "沿车站玻璃竖框揭入通勤者的近景。"
+      }
+    },
+    {
+      "id": "closing-portrait",
+      "at": 260.74,
+      "image": "closing-portrait.png",
+      "transition": {
+        "type": "glass",
+        "frames": 21,
+        "angle": 89,
+        "note": "让一条冷色窗框反光掠过，转到男方桌边的近景。"
+      }
+    },
+    {
+      "id": "draft-hand",
+      "at": 266.8,
+      "image": "draft-hand.png",
+      "screen": {
+        "type": "draft",
+        "box": [
+          0.548,
+          0.056,
+          0.202,
+          0.737
+        ],
+        "contact": "林晚"
+      },
+      "transition": {
+        "type": "match",
+        "frames": 16,
+        "focus": [
+          0.64,
+          0.43
+        ],
+        "feather": 18,
+        "note": "从桌面手机所在的位置揭出终场空白输入框。"
+      }
+    }
+  ]
+}

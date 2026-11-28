@@ -1,10 +1,15 @@
-export function clipLrc(content, {startSeconds, endSeconds, fps, durationFrames}) {
+export function parseLrcEntries(content) {
   const entries = [];
   for (const line of content.split(/\r?\n/)) {
     const match = line.match(/^\[(\d+):(\d+(?:\.\d+)?)\](.*)$/);
     if (match) entries.push({time: Number(match[1]) * 60 + Number(match[2]), text: match[3].trim()});
   }
   entries.sort((a, b) => a.time - b.time);
+  return entries;
+}
+
+export function clipLrc(content, {startSeconds, endSeconds, fps, durationFrames}) {
+  const entries = parseLrcEntries(content);
   const cues = entries.flatMap((entry, index) => {
     const end = entries[index + 1]?.time ?? endSeconds;
     if (!entry.text || end <= startSeconds || entry.time >= endSeconds) return [];
