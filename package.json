@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "check": "tsc --noEmit && node --test tests/*.test.mjs && node --check engines/hyperframes/scene.js",
+    "check:ci": "tsc --noEmit && node scripts/check-syntax.mjs && node scripts/ci-tests.mjs",
     "prepare:xiang-yu": "node scripts/prepare-xiang-yu.mjs",
     "prepare:xiang-yu-full": "node scripts/prepare-full.mjs",
     "prepare:xiang-yu-motion": "node scripts/prepare-motion.mjs",

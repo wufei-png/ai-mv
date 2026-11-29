@@ -36,6 +36,13 @@ npm ci
 npm run check
 ```
 
+`npm run check:ci` runs TypeScript, Node syntax, tracked synthetic tests, and
+tests using repository fixtures. It does not depend on private or untracked
+media. Name CI tests `*.synthetic.test.mjs` or `*.repo.test.mjs`, and tests that
+require local-only inputs `*.local.test.mjs`. An unclassified tracked test fails
+the gate instead of being omitted silently. `npm run check` also picks up any
+local test files under `tests/`, regardless of that classification.
+
 Provide your own recording and timed LRC file. The preparation step writes
 only ignored local media and runtime copies, records the source hashes locally,
 and refuses to replace a different existing study:
