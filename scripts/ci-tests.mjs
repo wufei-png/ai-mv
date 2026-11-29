@@ -4,6 +4,7 @@ import {resolve} from 'node:path';
 const root = resolve(process.cwd());
 const TEST_PATTERN = /\.test\.(?:mjs|js|cjs)$/;
 const SYNTHETIC_PATTERN = /\.synthetic\.test\.(?:mjs|js|cjs)$/;
+const REPOSITORY_PATTERN = /\.repo\.test\.(?:mjs|js|cjs)$/;
 const LOCAL_PATTERN = /\.local\.test\.(?:mjs|js|cjs)$/;
 
 let tracked;
@@ -21,10 +22,12 @@ try {
 }
 
 const synthetic = [];
+const repository = [];
 const localOnly = [];
 const unclassified = [];
 for (const file of tracked) {
   if (SYNTHETIC_PATTERN.test(file)) synthetic.push(file);
+  else if (REPOSITORY_PATTERN.test(file)) repository.push(file);
   else if (LOCAL_PATTERN.test(file)) localOnly.push(file);
   else unclassified.push(file);
 }
@@ -32,9 +35,9 @@ for (const file of tracked) {
 if (unclassified.length > 0) {
   console.error('Unclassified tracked test files:');
   for (const file of unclassified) console.error(`  ${file}`);
-  console.error('Rename CI-safe tests to "*.synthetic.test.mjs" and tests that need');
-  console.error('work assets or private inputs to "*.local.test.mjs". CI fails closed');
-  console.error('so a newly tracked test cannot be skipped silently.');
+  console.error('Classify CI-safe tests as "*.synthetic.test.mjs" or "*.repo.test.mjs",');
+  console.error('and tests that need private or untracked inputs as "*.local.test.mjs".');
+  console.error('CI fails closed so a newly tracked test cannot be skipped silently.');
   process.exit(1);
 }
 if (synthetic.length === 0) {
@@ -43,12 +46,13 @@ if (synthetic.length === 0) {
 }
 
 console.log(`Tracked synthetic tests: ${synthetic.length}`);
+console.log(`Tracked repository-fixture tests: ${repository.length}`);
 console.log(`Tracked local-only tests skipped: ${localOnly.length}`);
 if (localOnly.length > 0) {
   for (const file of localOnly) console.log(`  skipped ${file}`);
 }
 
-const result = spawnSync(process.execPath, ['--test', ...synthetic], {
+const result = spawnSync(process.execPath, ['--test', ...synthetic, ...repository], {
   cwd: root,
   stdio: 'inherit',
 });

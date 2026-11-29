@@ -26,21 +26,33 @@ test('fails closed on newly tracked tests and never runs untracked tests', () =>
     mkdirSync(join(repo, 'tests'), {recursive: true});
     writeFileSync(join(repo, 'tests/safe.synthetic.test.mjs'),
       "import {test} from 'node:test';\ntest('tracked safe test runs', () => {});\n");
+    const repositoryTest = join(repo, 'tests/work.repo.test.mjs');
+    const repositorySource = "import {test} from 'node:test';\ntest('tracked repository test runs', () => {});\n";
+    writeFileSync(repositoryTest, repositorySource);
     writeFileSync(join(repo, 'tests/work.local.test.mjs'),
       "import {test} from 'node:test';\ntest('local-only failing test must not run', () => { throw new Error('local-only ran'); });\n");
     writeFileSync(join(repo, 'tests/untracked.test.mjs'),
       "import {test} from 'node:test';\ntest('untracked failing test must not run', () => { throw new Error('untracked ran'); });\n");
-    execFileSync('git', ['add', 'tests/safe.synthetic.test.mjs', 'tests/work.local.test.mjs'], {cwd: repo});
+    execFileSync('git', ['add', 'tests/safe.synthetic.test.mjs', 'tests/work.repo.test.mjs', 'tests/work.local.test.mjs'], {cwd: repo});
 
     const untracked = runGate(repo);
     assert.equal(untracked.status, 0, untracked.stderr);
     const untrackedOutput = `${untracked.stdout}${untracked.stderr}`;
     assert.match(untrackedOutput, /tracked safe test runs/);
+    assert.match(untrackedOutput, /tracked repository test runs/);
     assert.match(untrackedOutput, /Tracked synthetic tests: 1/);
+    assert.match(untrackedOutput, /Tracked repository-fixture tests: 1/);
     assert.match(untrackedOutput, /Tracked local-only tests skipped: 1/);
     assert.match(untrackedOutput, /skipped tests\/work\.local\.test\.mjs/);
     assert.doesNotMatch(untrackedOutput, /local-only failing test must not run/);
     assert.doesNotMatch(untrackedOutput, /untracked failing test must not run/);
+
+    writeFileSync(repositoryTest,
+      "import {test} from 'node:test';\ntest('tracked repository test fails', () => { throw new Error('repo failure'); });\n");
+    const failedRepository = runGate(repo);
+    assert.notEqual(failedRepository.status, 0);
+    assert.match(`${failedRepository.stdout}${failedRepository.stderr}`, /tracked repository test fails/);
+    writeFileSync(repositoryTest, repositorySource);
 
     execFileSync('git', ['add', 'tests/untracked.test.mjs'], {cwd: repo});
     const blocked = runGate(repo);
