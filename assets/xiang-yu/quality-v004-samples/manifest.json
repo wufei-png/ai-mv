@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "project": "xiang-yu",
+  "phase": "quality-v004-samples",
+  "generatedOn": "2026-11-07",
+  "notes": "Samples only; original assets and video compositions are not replaced. Compare at matching positions and review before further edits.",
+  "records": [
+    {
+      "id": "warrior",
+      "file": "warrior-candidate-v004.png",
+      "sourceSha": "36a48bebf35d7c0168e64f0108509cb989da258ab99ae3167916d94181b2dc36",
+      "outputSha": "1bcd79b0e67d38036ff36d06e6bfaf2a81b1febbd4edc4749a2eeca716d96a7d",
+      "assessment": "Pronounced cleanup; face and hand are smoother and facial details have shifted.",
+      "tool": "built-in image_gen.imagegen",
+      "inputRole": "exact edit target",
+      "inputRepoPath": "assets/xiang-yu/warrior-close-v002.png",
+      "outputDimensions": [
+        1672,
+        941
+      ],
+      "userReview": "not_selected",
+      "userFeedback": "项羽近景选择 A 轻度，未选择此明显版",
+      "argumentsNormalizedForRepository": {
+        "referenced_image_paths": [
+          "assets/xiang-yu/warrior-close-v002.png"
+        ],
+        "prompt": "Use case: identity-preserve.\nImage 1 is the exact edit target: one existing 16:9 Chinese historical pixel-art MV frame. Make a restrained image-quality correction, not a new interpretation. In the warrior's face, ear and exposed hand, selectively remove distracting isolated dark or bright pinprick speckles and incoherent mottling; form skin with connected deliberate pixel-color clusters. Keep the eyes, brows, nose, mouth, facial structure, expression, hairstyle, posture and hand exactly recognizable and aligned to the original. Preserve the existing clean 16-bit pixel-art look and crisply stepped edges. In broad, quiet fabric or shadow areas, calm only random isolated specks if visibly distracting; retain intentional dither and material texture. Preserve the armor's designed ornamental highlights, embroidery and gold accents, and the lamp glow, river reflections, moon, color palette, lighting, negative space, visual density, framing and composition. Do not globally blur, denoise into plastic skin, sharpen into halos, add or remove objects, add people, text, or watermarks. Keep the original 16:9 framing and produce a crisp image suitable for a 1080p MV.",
+        "transparent_background": false
+      }
+    },
+    {
+      "id": "farewell",
+      "file": "farewell-candidate-v004.png",
+      "sourceSha": "029997d79890fe65ebc915632891bfdebc381573e3236623350d851fc3cd522a",
+      "outputSha": "9042c109267c08d0eaa5e805d516487599a273de8ad12a02a06eda3fe601db26",
+      "assessment": "Skin is cleaner and smoother; check subtle facial and hand detail changes.",
+      "tool": "built-in image_gen.imagegen",
+      "inputRole": "exact edit target",
+      "inputRepoPath": "assets/xiang-yu/farewell-v001.png",
+      "outputDimensions": [
+        1672,
+        941
+      ],
+      "userReview": "approved",
+      "userFeedback": "双人画面选择 B（去噪较明显的样图）",
+      "argumentsNormalizedForRepository": {
+        "referenced_image_paths": [
+          "assets/xiang-yu/farewell-v001.png"
+        ],
+        "prompt": "Use case: identity-preserve.\nImage 1 is the exact edit target: the same 16:9 Chinese historical pixel-art MV frame of two people holding one crimson ribbon. Make a restrained quality correction to this very image, not a new scene. In both characters' faces, exposed necks and hands, selectively clean distracting isolated salt-and-pepper pinpoints and incoherent speckles, organizing skin into clear connected pixel-color clusters while keeping subtle useful shading and eye highlights. Keep their identities, faces, lowered gazes, expressions, clothing, head ornaments, body positions, believable hands, grip, and the single red ribbon's exact shape and contact unchanged as closely as the medium allows. Retain crisp intentional 16-bit pixel clusters, stepped outlines, hair strands, gold armor ornament, embroidery, warm lamp reflections, moonlit river, palette, framing and dark lower area. Calm only genuinely distracting random specks in broad quiet fabric regions; retain meaningful texture. No global smoothing, blur, plastic appearance, outlines with sharpening halos, extra fingers or people, new objects, text, or watermark. Preserve the original 16:9 framing for a 1080p MV.",
+        "transparent_background": false
+      }
+    },
+    {
+      "id": "river",
+      "file": "river-candidate-v004.png",
+      "sourceSha": "e85114328e42c9bb16641642d7041702a9a8105694d7a3534d48f295fb21fcf9",
+      "outputSha": "c18c97304699dfc79f44aca0778cb46ecd4b20d3113b0d3626cf6c2195c41b40",
+      "assessment": "Only a small visible change; ripple and branch details vary, and sprite compatibility has not been tested.",
+      "tool": "built-in image_gen.imagegen",
+      "inputRole": "exact edit target",
+      "inputRepoPath": "assets/xiang-yu/ribbon-river-v001.png",
+      "outputDimensions": [
+        1672,
+        941
+      ],
+      "userReview": "not_selected",
+      "userFeedback": "江边画面变化很小，依建议保留原图与红绸动效",
+      "argumentsNormalizedForRepository": {
+        "referenced_image_paths": [
+          "assets/xiang-yu/ribbon-river-v001.png"
+        ],
+        "prompt": "Use case: precise-object-edit.\nImage 1 is the exact edit target: the existing 16:9 pixel-art river scene from a Chinese historical MV. Perform a minimal, conservative quality cleanup of distracting isolated random specks only where they interrupt broad dark shadow areas in the distant mountain, sky or riverbank. Preserve deliberate 16-bit pixel clusters, crisp stepped edges, connected shapes, delicate water reflections, clouds, stars if present, reeds, trees, objects and all meaningful texture. The red ribbon tied to the willow is an already-approved motif: retain its exact knot, contour, color, length, position and relationship to its branch as closely as possible. Do not change the river, moon position, composition, lighting, palette, or the quiet dark lower area, and do not invent any new people, objects, text or watermark. If a region is already clear, leave it alone. No overall smoothing, no blur, no plastic or photographic rendering, no artificial sharpening halos. Retain the original crisp 16:9 pixel-art appearance for a 1080p MV.",
+        "transparent_background": false
+      }
+    },
+    {
+      "id": "warrior_gentle",
+      "file": "warrior-gentle-candidate-v004.png",
+      "sourceSha": "36a48bebf35d7c0168e64f0108509cb989da258ab99ae3167916d94181b2dc36",
+      "outputSha": "86c3a941f4be08de79c57975e58cab1ecaddf63f4ccf033880bd1b0c0269550b",
+      "assessment": "Closest to the original; skin texture remains and the cleanup is subtle.",
+      "tool": "built-in image_gen.imagegen",
+      "inputRole": "exact edit target",
+      "inputRepoPath": "assets/xiang-yu/warrior-close-v002.png",
+      "outputDimensions": [
+        1672,
+        941
+      ],
+      "userReview": "approved",
+      "userFeedback": "项羽近景选择 A 轻度",
+      "argumentsNormalizedForRepository": {
+        "referenced_image_paths": [
+          "assets/xiang-yu/warrior-close-v002.png"
+        ],
+        "prompt": "Use case: identity-preserve.\nImage 1 is the exact, already-approved 1672 by 941 pixel-art frame and the ONLY edit target. This is an extremely conservative restoration, not beauty retouching and not a redraw. Inspect the warrior's cheek and neck at original size and remove only a few high-contrast isolated pinprick noise marks which do not form part of the existing purposeful pixel texture. Leave all other details alone.\nCRITICAL: retain the exact face geometry and expression, including the slightly downturned neutral mouth, nose shape, jaw contour, eye placement, eyebrow angle and all existing linework. Preserve the original subtle irregular skin texture, dark pixel clusters, shading gradients, highlights, edge stepping, wrinkles, and natural ruggedness. The skin must NOT become a flat, smooth, younger, airbrushed or plastic patch. Preserve the same pixel clusters and colors everywhere outside those few isolated noise specks, including hair, armor ornament, hands, background, lamp, river, composition, costume and lighting.\nNo style change, no smoothing filter, no global cleanup or change to the palette, no extra objects, text or watermarks. Produce the same 16:9 pixel-art composition at comparable resolution, using subtle corrections that remain difficult to notice at thumbnail size.",
+        "transparent_background": false
+      }
+    }
+  ],
+  "sampleReview": {
+    "date": "2026-11-08",
+    "verbatim": "1. 项羽近景 A轻度即可\n2 B\n3 缺失变化很小，按建议走",
+    "decision": "批准项羽轻度与双人样图；江边维持原图及红绸动效。其余图片待单独审阅。"
+  },
+  "repositoryPrivacyNote": "Input paths are repository-relative and private original output paths are omitted; original call records are retained locally. Prompts, non-path arguments, and recorded checksums remain unchanged."
+}

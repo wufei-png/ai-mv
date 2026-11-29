@@ -1,0 +1,36 @@
+{
+  "created": "2026-11-06",
+  "tool": "Built-in image generation",
+  "assets": [
+    {
+      "file": "spring-plate-v002.png",
+      "references": ["spring-washing-v001.png"],
+      "transparent": false,
+      "prompt": "Edit the supplied original 16:9 pixel-art frame into a clean background plate for animation. Remove the kneeling woman, her arms, the cloth she holds, and her laundry basket completely; reconstruct the stream, bank, rocks, willows and spring flowers naturally behind them. Preserve the composition, colors, lighting, pixel-art style, landscape and dark lower fifth as closely as possible. No people, no objects floating in the water, no text, no watermark."
+    },
+    {
+      "file": "washing-cycle-v002.png",
+      "references": ["spring-washing-v001.png", "characters-v001.png"],
+      "transparent": true,
+      "prompt": "Use case: illustration-story. Produce an original transparent-background pixel-art animation sprite atlas for the SAME woman as the first reference: a young adult Yu Ji wearing the same blue-green robe, dark hair, gold ornaments and facial features, kneeling at a creek and holding the same light cloth in both hands. EXACTLY 4 equal columns by 2 equal rows, 8 discrete full-figure animation frames. All eight cells must contain the SAME character viewed from the SAME three-quarter side, same size and same ground line, with generous transparent empty space around each complete figure. The animation is a gentle continuous loop of washing: hands and cloth move down toward water, draw cloth a little inward, lift gently, then return; head and torso barely move, no identity or clothing changes. Frame 8 should flow naturally back to frame 1. Crisp visible painterly 16-bit pixel clusters matching the reference. Genuine transparent background and gaps, isolated sprites only, no water, no border, no lettering, no numbers, no watermark."
+    },
+    {
+      "file": "riding-plate-v002.png",
+      "references": ["riding-mist-v001.png"],
+      "transparent": false,
+      "prompt": "Edit the supplied original 16:9 pixel-art frame into a clean animation background. Remove only the distant warrior and the black horse he is riding, naturally reconstructing the misty path and hills behind them. Keep the woman in the red robe under the willow exactly where she is; preserve the dawn palette, composition, pixel-art style and dark lower fifth. No extra people, no text, no watermark."
+    },
+    {
+      "file": "horse-cycle-v002.png",
+      "references": ["riding-mist-v001.png", "characters-v001.png"],
+      "transparent": true,
+      "prompt": "Use case: illustration-story. Create a transparent-background 16-bit pixel-art sprite animation atlas matching the supplied reference. EXACTLY 4 equal columns by 2 equal rows, eight discrete consecutive frames of the SAME small black horse carrying the SAME warrior in dark blue-bronze armor and muted red sash, seen from a three-quarter rear view riding away toward the right. Each complete horse and rider is centered within its own equal cell, same size and same ground line, with clear transparent gaps, no clipping. The 8 cells represent successive phases of a gentle walking/trotting cycle: legs move in alternating forward/back positions, the horse's body and rider bob subtly, cloak trails consistently, last frame joins first. Keep character, saddle, horse anatomy and palette consistent across all eight frames. Isolated sprites only on genuinely transparent background, no scenery, no borders, no labels, no text, no watermark."
+    },
+    {
+      "file": "horse-cycle-alpha-v002.png",
+      "references": ["horse-cycle-v002.png"],
+      "transparent": true,
+      "prompt": "Edit the supplied 4-by-2 pixel-art sprite sheet. Remove the entire white and light-gray background between and behind the eight horse-and-rider sprites; output a real transparent alpha channel with fully transparent empty areas. Preserve every horse and rider, their exact positions, scale, palette, outlines, and the original 4-by-2 layout. No background, no ground, no shadows, no border, no labels or text."
+    }
+  ]
+}

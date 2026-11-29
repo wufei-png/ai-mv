@@ -6,6 +6,10 @@ renders/
 engines/remotion/public/
 engines/hyperframes/assets/runtime/
 .DS_Store
+__pycache__/
+*.py[cod]
+/output/rain-impact-v011/
+/output/rain-impact-v011-work/
 *.flac
 *.mp3
 *.wav

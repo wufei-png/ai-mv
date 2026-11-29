@@ -1,0 +1,11 @@
+{
+  "version": 13,
+  "status": "candidate-pending-user-review",
+  "composition": "XiangYuMotionV013",
+  "sameTimelineAs": "XiangYuMotionV011",
+  "discardedComposition": "XiangYuMotionV012",
+  "scarEffect": false,
+  "renderIsExactCopyOfV011": true,
+  "renderSha256": "2c2bcdce9803a19bd5f190e1bf14a39fe921ba6574d6b102325ecf1bc03c2d93",
+  "coverSha256": "c86d8960989cf456ed13cd0cbff4a69463d4bcd0468cb1da414010aef0681f7d"
+}

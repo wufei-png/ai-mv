@@ -1,0 +1,24 @@
+{
+  "version": 12,
+  "status": "rejected-by-user-scar-effect-removed",
+  "tool": "built-in image_gen",
+  "transparentBackground": true,
+  "output": "scar-sprite-v012.png",
+  "outputSha256": "a1e76925ff78e15c8c5b78ad5bd369538c52a43150a5d031ac230d49eb1b2bad",
+  "outputDimensions": [
+    1870,
+    841
+  ],
+  "prompt": "Use case: compositing.\nAsset type: an isolated, transparent pixel-art character detail for consistent use across frames of a music video.\nInput image 1 is the approved sample of a small old scar. Input image 2 is the previous isolated scar graphic; its hazy thick edge is rejected.\nCreate only ONE isolated, exceedingly fine, SHORT healed cheek scar in the exact same gentle upper-left-to-lower-right diagonal direction and faded reddish-brown color as the scar on the man's cheek in input 1.\nIt is a hairline, not a bruise or a stripe. Draw a single crisp pixel-art line with tapered ends: the main line's thickness is about ONE PERCENT of its length, with clean discrete pixels. The line should be slightly curved only as in input 1, not multiple parallel lines.\nThe entire rest of the canvas must be completely transparent. NO skin, no face, no skin-tone patch, no shadow, no blur, no halo, no vignette, no glow, no background texture and no other objects. No letters or watermark.\n\n",
+  "inputs": [
+    {
+      "role": "chosen-scar-reference",
+      "sha256": "8b616d6b3a6814689799d9734ae0680620a24ad8f7100567896ccacd43581b27"
+    },
+    {
+      "role": "rejected-thick-sprite-reference",
+      "sha256": "9907d114c5f867af11c4301bfba2886cda53eb668364a424763cd40956240a01"
+    }
+  ],
+  "notes": "Rendering crops the line within the transparent image and overlays it on unchanged source shots. Do not infer model or seed."
+}

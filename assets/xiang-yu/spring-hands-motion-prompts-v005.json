@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "date": "2026-11-08",
+  "userDecision": "审核通过，采用这组动作",
+  "scope": "The user approved the locally composited hands action, not the generated still outside the masked hand-and-cloth region.",
+  "keyframeGeneration": {
+    "name": "spring-hands-keyframe-v001.png",
+    "inputs": [
+      {
+        "path": "assets/xiang-yu/spring-mud-v001.png",
+        "role": "exact edit target",
+        "sha256": "db6c15126da9fa5fe72b4af54165d7a31568a6bfa8faeaa617f07bb970886aaf",
+        "dimensions": [
+          1672,
+          941
+        ]
+      }
+    ],
+    "prompt": "Use case: identity-preserve and precise-object-edit. Image 1 is the exact edit target and original frame of a 16:9 Chinese historical pixel-art music video. Produce ONE next animation keyframe of the same intimate creek scene, with no layout change. Change only the tiny hand-and-cloth gesture: the armored warrior gently draws the same cloth a short distance across the same fingertip of the woman's offered hand; the woman's hand remains naturally supported. Keep the same number of arms and fingers and coherent continuous contact between fingertips, cloth and both hands. Crucially keep BOTH faces, eyes, gazes, head poses, identities, hair, hair ornaments, costumes, scale, locations and expressions unchanged; lock the camera and preserve the entire stream, willow branches, rocks, lighting and colors. Exact same crisp, deliberate 16-bit pixel-art clusters, with clear facial and armor detail and no global smoothing, blur, distorted anatomy, extra limbs or arbitrary bright speckle. One full-frame image only, no collage, no captions or text.",
+    "output": {
+      "path": "assets/xiang-yu/spring-hands-keyframe-v005.png",
+      "role": "AI-generated source; only the composited hand-and-cloth region was approved as part of the reviewed animation",
+      "sha256": "2dd0bdd2f9175dc3128730931e966ce27dc748768e8bad9388c1601357be3937",
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    "reviewStatus": "approved_as_hand_region_in_reviewed_action",
+    "generator": "built-in imagegen",
+    "transparentBackground": false,
+    "userDecision": "审核通过，采用这组动作",
+    "approvedProjectAsset": "assets/xiang-yu/spring-hands-keyframe-v005.png"
+  },
+  "localInterpolation": {
+    "tool": "RIFE ncnn Vulkan",
+    "model": "rife-v4.6",
+    "modelSha256": "f334ed2260149ce0188a6dcf049844e8b0cdd912e01cbcfb63553157d2508958",
+    "inputs": [
+      {
+        "path": ".local/xiang-yu/motion-v005-candidates/hands-preview-5frames/000.png",
+        "sha256": "07081e3762aa4b4e43581a2b58be4a14dc8bdde7dc30fa6dd2b5c02d099c891a"
+      },
+      {
+        "path": ".local/xiang-yu/motion-v005-candidates/hands-preview-5frames/002.png",
+        "sha256": "512ee3055e47246f49411748ad36375f99601606dac8468bc7a5e2404d2574dd"
+      }
+    ],
+    "crop": [
+      530,
+      375,
+      1110,
+      775
+    ],
+    "polygon": [
+      [
+        620,
+        488
+      ],
+      [
+        670,
+        460
+      ],
+      [
+        820,
+        450
+      ],
+      [
+        902,
+        485
+      ],
+      [
+        967,
+        505
+      ],
+      [
+        1044,
+        550
+      ],
+      [
+        1044,
+        710
+      ],
+      [
+        1005,
+        760
+      ],
+      [
+        930,
+        764
+      ],
+      [
+        860,
+        744
+      ],
+      [
+        775,
+        748
+      ],
+      [
+        698,
+        728
+      ],
+      [
+        625,
+        683
+      ]
+    ],
+    "featherRadiusPixels": 8,
+    "outputFrames": 13,
+    "faces": "Outside crop and polygon; unchanged in pre-encode full-resolution frames.",
+    "preview": "Audio-bearing review preview is local only."
+  },
+  "approvedSilentClip": {
+    "path": ".local/xiang-yu/motion-v005/clips/spring-hands-local-v005.mp4",
+    "sha256": "1cb7ec6fda8d66d4ed5397bed957b35daa1012868eebe7c05ae75912496bafe2",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "frames": 68,
+    "audio": false,
+    "postAction": "Hold frame 67 until shot transition."
+  }
+}

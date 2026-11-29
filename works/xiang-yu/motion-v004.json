@@ -1,0 +1,27 @@
+{
+  "version": 4,
+  "baseEdit": "motion-v003.json",
+  "shotOverrides": {
+    "refrain-one-warrior": {"asset": "warrior-gentle-v004.png"},
+    "refrain-two-warrior": {"asset": "warrior-gentle-v004.png"},
+    "bind-hair": {"at": 136.03},
+    "refrain-two-camp": {"at": 184.25, "stage": "none"},
+    "refrain-two-farewell": {"at": 188.05}
+  },
+  "insertAfter": {
+    "bind-hair": [
+      {"id": "bind-hair-reaction", "at": 137.53, "asset": "warrior-gentle-v004.png", "motion": "push", "tone": "warm", "beat": "He pauses with his hair tied, before leaving."},
+      {"id": "bind-hair-ribbon", "at": 139.7, "asset": "ribbon-river-v001.png", "motion": "left", "tone": "cool", "beat": "The red ribbon moves beside the moonlit river."}
+    ]
+  },
+  "scenes": [
+    {"shotId": "refrain-one-farewell", "kind": "video", "video": "farewell-seedance-v004.mp4", "videoDir": "seedance-v004", "videoDurationSeconds": 4.0416666667, "freezeAtFrame": 120},
+    {"shotId": "bind-hair", "kind": "video", "video": "hair-binding-seedance-v004.mp4", "videoDir": "seedance-v004", "videoDurationSeconds": 4.0416666667, "freezeAtFrame": 44},
+    {"shotId": "refrain-two-camp", "kind": "video", "video": "camp-bow-seedance-v004.mp4", "videoDir": "seedance-v004", "videoDurationSeconds": 4.0416666667, "freezeAtFrame": 120},
+    {"shotId": "bind-hair-ribbon", "kind": "ribbon-cycle", "plate": "ribbon-plate-v002.png", "atlas": "ribbon-cycle-v002.png", "columns": 4, "rows": 2, "frameHold": 6, "placement": {"left": 1000, "top": 210, "width": 500, "height": 500}}
+  ],
+  "transitions": {
+    "bind-hair-reaction": {"type": "warm", "frames": 12},
+    "bind-hair-ribbon": {"type": "ribbon", "frames": 12}
+  }
+}

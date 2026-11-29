@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "status": "pass",
+  "deliverable_ready": true,
+  "artifact_scope": "package_source",
+  "policy_overrides": [],
+  "artifact_fingerprint": "a0ed4787342df1c256dc7aa9d3925d91bb61b912267f2d3ec4a61c973f7b0ce4",
+  "technical_validation": {
+    "status": "pass",
+    "checks": {
+      "frame_count_in_default_range": true,
+      "source_frames_are_rgba": true,
+      "all_frames_match_expected_size": true,
+      "all_borders_transparent": true,
+      "all_frames_have_visible_pixels": true,
+      "all_frames_are_unique": true,
+      "duration_in_default_range": true,
+      "sticker_is_webp": true,
+      "sticker_matches_expected_size": true,
+      "sticker_frame_count_matches_source": true,
+      "sticker_loop_matches_motion": true,
+      "sticker_transparency_preserved": true,
+      "sticker_durations_match_source": true
+    }
+  },
+  "visual_validation": {
+    "status": "pass",
+    "required": [
+      "identity",
+      "meaning",
+      "loop",
+      "alpha",
+      "small_size"
+    ],
+    "notes": {
+      "identity": "The encoded frames retain the transparent cool-silver water subject; the inspected new crown is its impact state.",
+      "meaning": "The drop approaches, becomes one low crown, then fades as a small ripple.",
+      "loop": "Inspected the encoded WebP in native Quick Look and compared all decoded frames across its loop boundary; each restart represents a new drop.",
+      "alpha": "Inspected decoded frames against checkerboard, light, and dark exposures; no visible solid background or edge contact.",
+      "small_size": "The main splash remains recognizable at 50 px; the falling trail is intentionally very fine and should be used at film scale."
+    }
+  },
+  "canvas": [
+    1024,
+    1024
+  ],
+  "frame_count": 4,
+  "total_duration_ms": 1400,
+  "resampling": "lanczos",
+  "webp_encoding": {
+    "lossless": false,
+    "alpha_guard_applied": false
+  },
+  "reference": {
+    "filename": "reference.png",
+    "sha256": "332116e99631019b15472198ebff2c08cadd3d624f8565442ad0571eb9db0f00",
+    "bytes": 25499,
+    "format": "PNG",
+    "mode": "RGBA",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "included_path": null
+  },
+  "render_track": null,
+  "frames": [
+    {
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        487,
+        151,
+        538,
+        431
+      ],
+      "transparent_pixels": 1041737,
+      "partial_alpha_pixels": 6839,
+      "border_is_transparent": true,
+      "pixel_sha256": "4c58232c1e1bf27aae416c549036a25bd6b962beeeb1f4a7faff8691656f36a7"
+    },
+    {
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        487,
+        269,
+        538,
+        551
+      ],
+      "transparent_pixels": 1041737,
+      "partial_alpha_pixels": 6839,
+      "border_is_transparent": true,
+      "pixel_sha256": "3bcb00a848189c8f8d8bf78a4d8a7d73c40b12e936210d1b01ceb9cc747ed495"
+    },
+    {
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        296,
+        429,
+        718,
+        599
+      ],
+      "transparent_pixels": 1008651,
+      "partial_alpha_pixels": 39925,
+      "border_is_transparent": true,
+      "pixel_sha256": "78b8d586c3cd8b6d5e28ab9d06c554d19416553250e1c3a45d174bcc9a76b493"
+    },
+    {
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "alpha_bbox": [
+        304,
+        509,
+        711,
+        592
+      ],
+      "transparent_pixels": 1030695,
+      "partial_alpha_pixels": 17881,
+      "border_is_transparent": true,
+      "pixel_sha256": "3883703ffad6edebdc6081544ccfce6ea00cd29c28de77c893e887f53dd47df6"
+    }
+  ]
+}

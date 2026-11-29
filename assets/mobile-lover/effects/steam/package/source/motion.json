@@ -1,0 +1,73 @@
+{
+  "schema_version": 2,
+  "id": "steam",
+  "prompt": "one connected translucent pale-gray wisp rising gently from a cup",
+  "canvas": [
+    1024,
+    1024
+  ],
+  "resampling": "lanczos",
+  "loop": true,
+  "identity_lock": {
+    "subject": "cup steam",
+    "fixed": [
+      "thin translucent S-shaped wisp",
+      "warm gray hue",
+      "fixed cup-facing base"
+    ],
+    "flexible": [
+      "slight change of curl",
+      "soft upper edge"
+    ],
+    "forbidden": [
+      "opaque patches",
+      "extra objects",
+      "isolated bright sparks"
+    ]
+  },
+  "generation_plan": {
+    "anchors": [
+      "original imagegen transparent atlas quadrant 1",
+      "original imagegen transparent atlas quadrant 2",
+      "original imagegen transparent atlas quadrant 3",
+      "original imagegen transparent atlas quadrant 4"
+    ],
+    "deterministic": [
+      "aligned transparent canvas",
+      "timed crossfades in MV",
+      "exact film placement"
+    ]
+  },
+  "transparency": {
+    "strategy": "existing-alpha",
+    "work_color": null
+  },
+  "frames": [
+    {
+      "file": "frames/000.png",
+      "duration_ms": 260,
+      "description": "anticipation"
+    },
+    {
+      "file": "frames/001.png",
+      "duration_ms": 300,
+      "description": "changing"
+    },
+    {
+      "file": "frames/002.png",
+      "duration_ms": 580,
+      "description": "clearest hold"
+    },
+    {
+      "file": "frames/003.png",
+      "duration_ms": 360,
+      "description": "recovery"
+    }
+  ],
+  "semantic_hold_frame": "frames/002.png",
+  "reference": {
+    "filename": "reference.png",
+    "sha256": "3bf5e634268dac40184e09fcbb0a64a46cbb5bd50572b063a1d38d42d98f5b3e",
+    "included_path": null
+  }
+}

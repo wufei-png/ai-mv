@@ -1,0 +1,12 @@
+{
+  "filename": "reference.png",
+  "sha256": "3bf5e634268dac40184e09fcbb0a64a46cbb5bd50572b063a1d38d42d98f5b3e",
+  "bytes": 169696,
+  "format": "PNG",
+  "mode": "RGBA",
+  "dimensions": [
+    1024,
+    1024
+  ],
+  "included_path": null
+}

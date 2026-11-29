@@ -1,0 +1,15 @@
+{
+  "version": 14,
+  "status": "preview-approved-full-render-verified",
+  "baseComposition": "XiangYuMotionV013",
+  "squareParticles": {
+    "countFactor": 0.7,
+    "opacityFactor": 0.7
+  },
+  "affectedKinds": ["mote", "snow"],
+  "preview": {
+    "startFrame": 3690,
+    "endFrameInclusive": 3929,
+    "fps": 30
+  }
+}

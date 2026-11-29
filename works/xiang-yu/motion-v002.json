@@ -1,0 +1,193 @@
+{
+  "version": 2,
+  "baseTimeline": "full-v001.json",
+  "scenes": [
+    {
+      "shotId": "spring-creek",
+      "kind": "washing-cycle",
+      "plate": "spring-plate-v002.png",
+      "atlas": "washing-cycle-v002.png",
+      "columns": 4,
+      "rows": 2,
+      "frameHold": 5,
+      "video": "wan-spring-v001.mp4",
+      "videoDurationSeconds": 4.0416666667,
+      "placement": {"left": 850, "top": 35, "width": 900, "height": 900}
+    },
+    {
+      "shotId": "morning-ride",
+      "kind": "riding-cycle",
+      "plate": "riding-plate-v002.png",
+      "atlas": "horse-cycle-alpha-v002.png",
+      "columns": 4,
+      "rows": 2,
+      "frameHold": 4,
+      "video": "wan-ride-v001.mp4",
+      "videoDurationSeconds": 4.0416666667,
+      "placement": {"left": 1130, "top": 370, "width": 440, "height": 440}
+    },
+    {
+      "shotId": "spring-pause",
+      "kind": "washing-cycle",
+      "plate": "spring-plate-v002.png",
+      "atlas": "washing-cycle-v002.png",
+      "columns": 4,
+      "rows": 2,
+      "frameHold": 5,
+      "video": "wan-spring-short-v001.mp4",
+      "videoDurationSeconds": 2,
+      "placement": {"left": 850, "top": 35, "width": 900, "height": 900}
+    },
+    {
+      "shotId": "spring-hands",
+      "kind": "video",
+      "video": "wan-hands-stable-v001.mp4",
+      "videoDurationSeconds": 4.0416666667
+    },
+    {
+      "shotId": "mending",
+      "kind": "video",
+      "video": "wan-mending-stable-v001.mp4",
+      "videoDurationSeconds": 4.0416666667
+    },
+    {
+      "shotId": "concern",
+      "kind": "video",
+      "video": "wan-concern-stable-v001.mp4",
+      "videoDurationSeconds": 2.3333333333
+    },
+    {
+      "shotId": "remembered-promise",
+      "kind": "video",
+      "video": "wan-concern-stable-v001.mp4",
+      "videoDurationSeconds": 2.3333333333
+    },
+    {
+      "shotId": "refrain-one-farewell",
+      "kind": "video",
+      "video": "wan-farewell-stable-v001.mp4",
+      "videoDurationSeconds": 2.3333333333
+    },
+    {
+      "shotId": "refrain-two-farewell",
+      "kind": "video",
+      "video": "wan-farewell-stable-v001.mp4",
+      "videoDurationSeconds": 2.3333333333
+    },
+    {
+      "shotId": "turn-away",
+      "kind": "video",
+      "video": "wan-turn-stable-v001.mp4",
+      "videoDurationSeconds": 4.0416666667
+    },
+    {
+      "shotId": "refrain-two-turn",
+      "kind": "video",
+      "video": "wan-turn-stable-v001.mp4",
+      "videoDurationSeconds": 4.0416666667
+    },
+    {
+      "shotId": "snow-hairpin",
+      "kind": "video",
+      "video": "wan-hairpin-stable-v001.mp4",
+      "videoDurationSeconds": 2.6666666667
+    },
+    {
+      "shotId": "winter-two",
+      "kind": "video",
+      "video": "wan-hairpin-stable-v001.mp4",
+      "videoDurationSeconds": 2.6666666667
+    },
+    {
+      "shotId": "jiangnan-one",
+      "kind": "video",
+      "video": "wan-jiangnan-stable-v001.mp4",
+      "videoDurationSeconds": 4.0416666667
+    },
+    {
+      "shotId": "jiangnan-two",
+      "kind": "video",
+      "video": "wan-jiangnan-stable-v001.mp4",
+      "videoDurationSeconds": 4.0416666667
+    },
+    {
+      "shotId": "jiangnan-rain-two",
+      "kind": "video",
+      "video": "wan-jiangnan-stable-v001.mp4",
+      "videoDurationSeconds": 4.0416666667
+    },
+    {
+      "shotId": "outro-dream",
+      "kind": "video",
+      "video": "wan-jiangnan-stable-v001.mp4",
+      "videoDurationSeconds": 4.0416666667
+    },
+    {
+      "shotId": "shelter-one",
+      "kind": "video",
+      "video": "wan-rain-trim-v001.mp4",
+      "videoDurationSeconds": 2.3333333333
+    },
+    {
+      "shotId": "interlude-ribbon",
+      "kind": "ribbon-cycle",
+      "plate": "ribbon-plate-v002.png",
+      "atlas": "ribbon-cycle-v002.png",
+      "columns": 4,
+      "rows": 2,
+      "frameHold": 6,
+      "placement": {"left": 1000, "top": 210, "width": 500, "height": 500}
+    },
+    {
+      "shotId": "bind-hair",
+      "kind": "hair-cycle",
+      "plate": "hair-plate-v002.png",
+      "atlas": "hair-cycle-v002.png",
+      "columns": 4,
+      "rows": 2,
+      "frameHold": 6,
+      "video": "wan-hair-stable-v002.mp4",
+      "videoDurationSeconds": 2.9166666667,
+      "placement": {"left": 490, "top": 90, "width": 760, "height": 760}
+    },
+    {
+      "shotId": "willow-farewell",
+      "kind": "willow-cycle",
+      "plate": "willow-plate-v002.png",
+      "atlas": "willow-cycle-alpha-v002.png",
+      "columns": 4,
+      "rows": 2,
+      "frameHold": 6,
+      "playback": "once",
+      "video": "wan-willow-stable-v001.mp4",
+      "videoDurationSeconds": 3,
+      "placement": {"left": 385, "top": 70, "width": 1120, "height": 1120}
+    },
+    {
+      "shotId": "shelter-two",
+      "kind": "video",
+      "video": "wan-rain-trim-v001.mp4",
+      "videoDurationSeconds": 2.3333333333
+    },
+    {
+      "shotId": "outro-ribbon",
+      "kind": "ribbon-cycle",
+      "plate": "ribbon-plate-v002.png",
+      "atlas": "ribbon-cycle-v002.png",
+      "columns": 4,
+      "rows": 2,
+      "frameHold": 6,
+      "placement": {"left": 1000, "top": 210, "width": 500, "height": 500}
+    },
+    {
+      "shotId": "outro-last",
+      "kind": "ribbon-cycle",
+      "plate": "ribbon-plate-v002.png",
+      "atlas": "ribbon-cycle-v002.png",
+      "columns": 4,
+      "rows": 2,
+      "frameHold": 6,
+      "placement": {"left": 1000, "top": 210, "width": 500, "height": 500}
+    }
+  ]
+}

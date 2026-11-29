@@ -18,6 +18,7 @@ if (!sourceArg || !lyricsArg || process.argv.length !== 4) {
 const source = resolve(sourceArg);
 const lyrics = resolve(lyricsArg);
 const spec = JSON.parse(readFileSync(join(root, 'works/xiang-yu/storyboard.json'), 'utf8'));
+const edit = JSON.parse(readFileSync(join(root, 'works/xiang-yu/remotion-cut-v002.json'), 'utf8'));
 const sampleRate = 48000;
 assertStoryboardAlignment(spec, {sampleRate});
 const startSample = spec.sourceStartFrame * sampleRate / spec.fps;
@@ -90,6 +91,9 @@ for (const runtime of runtimeDirs) {
   mkdirSync(join(runtime, 'font'), {recursive: true});
   copyFileSync(join(fontSource, 'index.css'), join(runtime, 'font/index.css'));
   cpSync(join(fontSource, 'files'), join(runtime, 'font/files'), {recursive: true});
+}
+for (const file of new Set(edit.shots.map((shot) => shot.asset))) {
+  copyFileSync(join(root, 'assets/xiang-yu', file), join(runtimeDirs[0], file));
 }
 copyFileSync(join(root, 'node_modules/gsap/dist/gsap.min.js'), join(runtimeDirs[1], 'gsap.min.js'));
 writeFileSync(join(runtimeDirs[1], 'cues.js'), `window.__CUES = ${JSON.stringify(cues)};\n`);

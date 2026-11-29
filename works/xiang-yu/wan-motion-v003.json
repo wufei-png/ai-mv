@@ -1,0 +1,48 @@
+{
+  "version": 3,
+  "model": "hum-ma/Wan2.2-TI2V-5B-Turbo-GGUF/Wan2_2-TI2V-5B-Turbo-Q4_K_S.gguf",
+  "runtime": "stable-diffusion.cpp 77b72a2efed78f55de26892c7e909cee001e8b83, Metal",
+  "decoder": "madebyollin/taehv taew2_2.safetensors",
+  "width": 832,
+  "height": 480,
+  "fps": 24,
+  "frames": 97,
+  "steps": 4,
+  "cfgScale": 1,
+  "flowShift": 3,
+  "negativePrompt": "morphing, visual corruption, flicker, extra hands, deformed faces, duplicate people, text, blur",
+  "clips": [
+    {
+      "shotId": "jiangnan-eaves",
+      "file": "jiangnan-eaves-v003.mp4",
+      "source": "jiangnan-eaves-v003.png",
+      "seed": 4260,
+      "trim": {"frames": 72, "file": "jiangnan-eaves-trim-v003.mp4"},
+      "postProcess": {"file": "jiangnan-eaves-stable-v003.mp4", "filter": "deflicker=s=16:m=am,tmix=frames=3:weights='1 2 1'"},
+      "prompt": "A serene cinematic pixel art animation. Rain falls gently from the eaves onto the canal, making small natural ripples; the willow branches sway slightly in the breeze, and warm reflections shimmer on the water. Keep the cups, umbrella, bridge, buildings, camera and composition fixed. No new people or objects."
+    },
+    {
+      "shotId": "battle-banner",
+      "file": "battle-banner-v003.mp4",
+      "source": "battle-banner-v003.png",
+      "seed": 4261,
+      "prompt": "A restrained cinematic pixel art animation. The weathered crimson banner flutters slowly in the wind and the warrior's dark-blue cloak moves gently. Mist drifts across the distant river at dawn. Fixed camera, keep the flagpole, armor, mountains and composition steady; no new characters or action."
+    },
+    {
+      "shotId": "rain-cloak-detail",
+      "file": "rain-cloak-detail-v003.mp4",
+      "source": "rain-cloak-detail-v003.png",
+      "seed": 4262,
+      "trim": {"frames": 56, "file": "rain-cloak-trim-v003.mp4"},
+      "postProcess": {"file": "rain-cloak-stable-v003.mp4", "filter": "deflicker=s=16:m=am,tmix=frames=3:weights='1 2 1'"},
+      "prompt": "A tender pixel art close-up. Rain drops fall on the dark cloak and bronze armor, beading and running off the fabric; the warrior holds the cloak steady around the woman's red sleeve as the cloth flutters just slightly. Fixed camera, preserve the same two hands, clothing, armor and lighting. No new people, fingers, gestures or text."
+    },
+    {
+      "shotId": "spring-meeting",
+      "file": "spring-meeting-v003.mp4",
+      "source": "spring-meeting-v003.png",
+      "seed": 4263,
+      "prompt": "A gentle spring pixel art animation. The black horse blinks once and turns one ear slightly; willow leaves sway and the stream water flows, while the distant woman and the warrior remain still. Fixed camera, preserve horse anatomy, human identities, clothing, scenery and composition. No extra people or text."
+    }
+  ]
+}

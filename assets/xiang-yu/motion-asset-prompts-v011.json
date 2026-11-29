@@ -1,0 +1,16 @@
+{
+  "tool": "built-in imagegen",
+  "status": "candidate-pending-user-review",
+  "images": [
+    {
+      "output": "rain-umbrella-wide-v011.png",
+      "reference": "rain-umbrella-wide-v010.png",
+      "prompt": "Use case: precise-object-edit. Make a strictly localized correction to the rainwater under the oil-paper umbrella in the supplied image. The little vertical strings with large teardrops dangling from the umbrella edge look like hanging crystal decorations; remove ALL those long fixed vertical threads and hanging pendant shapes. Instead show only a few very small irregular water beads clinging directly to the lower edge, with no strings, tassels, chains, long trails or repeated hanging droplets. Wet realistic subtle rim, consistent with gravity and the rain. Keep the umbrella edge and ribs in their exact existing positions. Preserve the same two characters, their faces, hair, hands, eye contact, clothing, pose and silhouettes exactly, as well as the umbrella, shaft, flower painting, lantern, background, lighting, rainstorm, framing and pixel-art style. Do not change anything else. No new characters, hands, limbs, decorations, text, logos or watermarks. This is a 16:9 video frame; keep the dark bottom band empty and do not add any lettering."
+    },
+    {
+      "output": "rain-umbrella-close-v011.png",
+      "reference": "rain-umbrella-close-v010.png",
+      "prompt": "Use case: precise-object-edit. Make a strictly localized correction to the rainwater under the oil-paper umbrella in the supplied image. The little vertical strings with large teardrops dangling from the umbrella edge look like hanging crystal decorations; remove ALL those long fixed vertical threads and hanging pendant shapes. Instead show only a few very small irregular water beads clinging directly to the lower edge, with no strings, tassels, chains, long trails or repeated hanging droplets. Wet realistic subtle rim, consistent with gravity and the rain. Keep the umbrella edge and ribs in their exact existing positions. Preserve the same two characters, their faces, hair, hands, eye contact, clothing, pose and silhouettes exactly, as well as the umbrella, shaft, flower painting, lantern, background, lighting, rainstorm, framing and pixel-art style. Do not change anything else. No new characters, hands, limbs, decorations, text, logos or watermarks. This is the closer 16:9 video frame; keep the dark bottom band empty and do not add any lettering."
+    }
+  ]
+}
